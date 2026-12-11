@@ -14787,6 +14787,27 @@ You complete this battle tactic at the end of your turn if you control each obje
                 </profile>
               </profiles>
             </selectionEntry>
+            <selectionEntry name="Scorched Earth" id="4526-f9ef-4ddf-48dd" defaultAmount="0" hidden="false" import="true" sortIndex="7" type="upgrade">
+              <constraints>
+                <constraint id="196f-e627-e2db-284a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Scorched Earth" id="b04c-a580-f21d-7cb4" hidden="false" typeId="abf8-a239-9e66-54c1" typeName="Battle Tactic Card">
+                  <characteristics>
+                    <characteristic name="Card" typeId="67f1-ce6d-1cf4-a4df">You can use the following ability:
+**Set Ablaze** (Once Per Turn (Army), End of Your Turn)
+**Declare:** Pick up to 3 friendly units that have not used an **^^Attack^^** ability this turn. No more than 1 of those units can have been set up this turn. For each unit picked, pick 1 non-**^^Faction Terrain^^** terrain feature or objective which that unit is contesting to be a target.
+**Effect:** For the rest of the battle, you have set the target **ablaze**.</characteristic>
+                    <characteristic name="Affray" typeId="1047-3e43-674d-dc6c">Smoulder:
+You complete this battle tactic at the end of your turn if there are 3 different terrain features or objectives that you have set **ablaze** and at least 2 are not within friendly territory.</characteristic>
+                    <characteristic name="Strike" typeId="94d4-173e-0f65-c569">Ignite:
+You complete this battle tactic at the end of your turn if you control every Place of Power on the battlefield and you have used the &apos;Activate Place of Power&apos; ability this turn.</characteristic>
+                    <characteristic name="Domination" typeId="e1d7-1d3c-f001-62e0">Incinerate:
+You complete this battle tactic at the end of your turn if every non-**^^Faction Terrain^^** terrain feature and objective that is not within friendly territory has been set **ablaze** by you.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>

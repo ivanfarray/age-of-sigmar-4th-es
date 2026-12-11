@@ -14787,6 +14787,27 @@ Completas esta táctica de batalla al final de tu turno si controlas todos los m
                 </profile>
               </profiles>
             </selectionEntry>
+            <selectionEntry name="Tierra quemada" id="4526-f9ef-4ddf-48dd" defaultAmount="0" hidden="false" import="true" sortIndex="7" type="upgrade">
+              <constraints>
+                <constraint id="196f-e627-e2db-284a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Tierra quemada" id="b04c-a580-f21d-7cb4" hidden="false" typeId="abf8-a239-9e66-54c1" typeName="Battle Tactic Card">
+                  <characteristics>
+                    <characteristic name="Card" typeId="67f1-ce6d-1cf4-a4df">Puedes usar la siguiente habilidad:
+**Prender fuego** (Una vez por turno (ejército), final de tu turno)
+**Declara:** Designa hasta 3 unidades amigas que no hayan usado una habilidad **^^Attack^^** este turno. No más de 1 de esas unidades puede haber sido situada este turno. Por cada unidad designada, toma como blanco 1 elemento de terreno que no sea **^^Faction Terrain^^** o un objetivo que esa unidad esté disputando.
+**Efecto:** Durante el resto de la batalla, has prendido fuego al blanco y está **ardiendo**.</characteristic>
+                    <characteristic name="Affray" typeId="1047-3e43-674d-dc6c">Humear:
+Completas esta táctica de batalla al final de tu turno si hay 3 elementos de terreno u objetivos distintos a los que hayas prendido fuego y estén **ardiendo**, siempre que al menos 2 de ellos no estén en territorio amigo.</characteristic>
+                    <characteristic name="Strike" typeId="94d4-173e-0f65-c569">Prender:
+Completas esta táctica de batalla al final de tu turno si controlas cada Lugar de poder en el campo de batalla y has usado la habilidad "Activar lugar de poder" este turno.</characteristic>
+                    <characteristic name="Domination" typeId="e1d7-1d3c-f001-62e0">Incinerar:
+Completas esta táctica de batalla al final de tu turno si todos los elementos de terreno que no sean **^^Faction Terrain^^** y todos los objetivos fuera de territorio amigo están **ardiendo** después de que les hayas prendido fuego.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
