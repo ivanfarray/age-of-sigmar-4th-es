@@ -14,6 +14,18 @@ fork corrige mientras BSData no los publica. Cada una tiene su prueba en
   añadirla. Al integrar BSData, comprueba si ya la incluye; si es así, quita
   la corrección local y adopta su ID.
 
+## Battletome: Seraphon transcrito a mano (11 de diciembre de 2026)
+
+El repositorio de BSData ya no existe (`BSData/age-of-sigmar-4th` responde
+404), así que el battletome de Serafones y sus perfiles de noviembre de 2026
+se han escrito directamente en el fork. Afecta a `Seraphon.cat`,
+`Seraphon - Library.cat`, `Lores.cat` y al nuevo
+`Seraphon - Envoys of Tepok.cat`. Los nombres ingleses de las novedades
+(Tetaxi, formaciones, rasgos, artefactos, plegarias y Ejército de Renombre)
+son traducciones propias del texto español, porque no hay fuente inglesa.
+Si vuelve a haber una fuente inglesa oficial, sustituye estos nombres por los
+suyos y conserva los IDs.
+
 ## Reconciliación con BSData del 11 de noviembre de 2026
 
 El merge hasta `487e2d9` incorpora los seis costes pendientes de Pyrofane Cult,

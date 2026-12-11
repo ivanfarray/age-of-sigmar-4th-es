@@ -42,7 +42,7 @@ Las cadenas compartidas figuran en varios diccionarios; la suma de esta tabla no
 | Ossiarch Bonereapers | 94 | 87 |
 | Path to Glory | 46 | 46 |
 | Regiments of Renown | 18 | 16 |
-| Seraphon | 115 | 108 |
+| Seraphon | 129 | 121 |
 | Skaven | 176 | 167 |
 | Slaves to Darkness | 221 | 213 |
 | Sons of Behemat | 29 | 29 |

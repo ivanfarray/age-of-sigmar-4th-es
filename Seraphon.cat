@@ -628,10 +628,7 @@
             <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
           </conditions>
           <modifiers>
-            <modifier affects="self.entries.recursive.6d54-625c-d063-13e2" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
-            <modifier affects="self.entries.recursive.b224-8c8e-ca93-9860" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
-            <modifier affects="self.entries.recursive.f92c-bd1c-c488-79c0" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
-            <modifier affects="self.entries.recursive.33b4-c29b-45c8-7bf4" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
           </modifiers>
         </modifierGroup>
       </modifierGroups>
@@ -862,6 +859,48 @@
         </modifier>
       </modifiers>
     </entryLink>
+    <entryLink name="Tetaxi the Blessed, Prophet of Tepok" id="2d06-7345-1913-2c1e" hidden="false" import="true" targetId="dddc-0ed0-a1d9-d2d0" type="selectionEntry">
+      <costs>
+        <cost name="pts" typeId="points" value="220"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Battle Wounds + Scars" id="2cac-0a5c-17f8-44ec" hidden="false" import="true" targetId="c566-6b60-fe90-0b24" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.d252-534-cc7e-8040" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
     <entryLink name="Battle Traits: Seraphon" id="d56-72af-f9-3e05" hidden="false" import="true" targetId="3ac6-526e-bb2b-edd8" type="selectionEntry">
       <constraints>
         <constraint id="78ff-533c-3916-f26f" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
@@ -869,7 +908,7 @@
     </entryLink>
     <entryLink name="Aggradon Lancers" id="30e7-b18c-2abe-e02" hidden="false" import="true" targetId="e485-3d5d-84ae-6f08" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="190"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="d7d0-7a67-e4cb-6e6a" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -900,7 +939,7 @@
         <constraint id="8eff-9d36-5a78-c510" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="230"/>
+        <cost name="pts" typeId="points" value="220"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="db60-619f-155f-ad26" hidden="false" import="true" targetId="1571-5ff6-d10e-404f" type="selectionEntryGroup"/>
@@ -1114,7 +1153,7 @@
         <constraint id="9725-e869-d020-b81d" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="150"/>
+        <cost name="pts" typeId="points" value="200"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="6b15-0e04-6888-2098" hidden="false" import="true" targetId="1571-5ff6-d10e-404f" type="selectionEntryGroup"/>
@@ -1216,38 +1255,7 @@
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Hunters of Huanchi with Dartpipes" id="2f78-9b69-50ea-bd78" hidden="false" import="true" targetId="85bb-bb0c-b1e9-e870" type="selectionEntry">
-      <categoryLinks>
-        <categoryLink name="Non-Monster Skink" id="7af6-ab42-7ae9-d89d" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
-      </categoryLinks>
-      <costs>
-        <cost name="pts" typeId="points" value="80"/>
-      </costs>
-      <entryLinks>
-        <entryLink name="Reinforced" id="c48e-5875-0628-242d" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
-        <entryLink name="Paths" id="7155-0919-3df6-689b" hidden="false" import="true" targetId="1571-5ff6-d10e-404f" type="selectionEntryGroup"/>
-        <entryLink name="Battle Wounds + Scars" id="6696-2830-349f-5b7a" hidden="false" import="true" targetId="c566-6b60-fe90-0b24" type="selectionEntryGroup"/>
-        <entryLink name="Renown" id="847b-962d-64fa-6427" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
-      </entryLinks>
-      <modifiers>
-        <modifier field="points" type="multiply" value="2">
-          <conditions>
-            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
-          </conditions>
-        </modifier>
-        <modifier field="hidden" type="set" value="true">
-          <conditionGroups>
-            <conditionGroup type="and">
-              <conditions>
-                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
-                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
-              </conditions>
-            </conditionGroup>
-          </conditionGroups>
-        </modifier>
-      </modifiers>
-    </entryLink>
-    <entryLink name="Hunters of Huanchi with Starstone Bolas" id="319a-7694-9e4-faba" hidden="false" import="true" targetId="aeda-8cda-b49c-c295" type="selectionEntry">
+    <entryLink name="Hunters of Huanchi" id="319a-7694-9e4-faba" hidden="false" import="true" targetId="aeda-8cda-b49c-c295" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Non-Monster Skink" id="a2d4-4d47-d746-3bc4" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
       </categoryLinks>
@@ -1308,7 +1316,7 @@
     </entryLink>
     <entryLink name="Kroxigor Warspawned" id="b482-27ef-1654-560" hidden="false" import="true" targetId="a2e4-77e6-9246-b9f4" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="200"/>
+        <cost name="pts" typeId="points" value="220"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="941b-3e0b-aed2-85e4" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1340,7 +1348,7 @@
         <categoryLink name="Skink Cavalry" id="6a04-c2a9-5417-0e2a" hidden="false" primary="false" targetId="dd00-d0ba-418f-2053"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="140"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="31d3-d713-c715-68c9" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1372,7 +1380,7 @@
         <categoryLink name="Non-Monster Skink" id="5226-065e-724e-0c39" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="120"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="2f49-cef9-6af8-52a5" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1404,7 +1412,7 @@
         <categoryLink name="Non-Monster Skink" id="f6cd-8d67-e688-7900" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="9458-cb25-a80c-5357" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1473,7 +1481,7 @@
     </entryLink>
     <entryLink name="Saurus Guard" id="f524-12ee-36a6-32a9" hidden="false" import="true" targetId="e16-5c12-f381-3006" type="selectionEntry">
       <costs>
-        <cost name="pts" typeId="points" value="110"/>
+        <cost name="pts" typeId="points" value="120"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="7b2f-caab-8c01-f112" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1532,7 +1540,7 @@
         <categoryLink name="Non-Monster Skink" id="e65a-29b4-7e42-f80f" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="70"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="e129-e4cb-5044-a075" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1566,7 +1574,7 @@
         <constraint id="d1d8-6f28-d874-2388" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="100"/>
+        <cost name="pts" typeId="points" value="130"/>
       </costs>
       <entryLinks>
         <entryLink name="Paths" id="3bce-56a3-4843-47f8" hidden="false" import="true" targetId="1571-5ff6-d10e-404f" type="selectionEntryGroup"/>
@@ -1744,7 +1752,7 @@
         <categoryLink name="Non-Monster Skink" id="e64c-4161-c3fa-baca" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
       </categoryLinks>
       <costs>
-        <cost name="pts" typeId="points" value="90"/>
+        <cost name="pts" typeId="points" value="110"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="231-5231-e80a-81a" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1816,7 +1824,7 @@
         <constraint id="189b-a0d0-9a63-ab5c" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
       </constraints>
       <costs>
-        <cost name="pts" typeId="points" value="70"/>
+        <cost name="pts" typeId="points" value="80"/>
       </costs>
       <entryLinks>
         <entryLink name="Reinforced" id="0958-d1c6-38d4-c64d" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
@@ -1882,7 +1890,11 @@
         </modifier>
       </modifiers>
     </entryLink>
-    <entryLink name="Realmshaper Engine" id="2bf-d0f6-9e4d-b9e7" defaultAmount="1" hidden="false" import="true" targetId="dbb9-da98-e92e-b31e" type="selectionEntry"/>
+    <entryLink name="Realmshaper Engine" id="2bf-d0f6-9e4d-b9e7" defaultAmount="1" hidden="false" import="true" targetId="dbb9-da98-e92e-b31e" type="selectionEntry">
+      <costs>
+        <cost name="pts" typeId="points" value="20"/>
+      </costs>
+    </entryLink>
     <entryLink name="The Starblood Stalkers" id="db8f-706e-ca33-7169" hidden="false" import="true" targetId="04d2-230d-c311-024f" type="selectionEntry">
       <categoryLinks>
         <categoryLink name="Non-Monster Skink" id="808a-4625-5c6b-8fb8" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
@@ -2205,6 +2217,25 @@
         </modifier>
       </modifiers>
     </selectionEntry>
+    <selectionEntry name="Prayer Lore" id="51d0-6cb4-82b0-dadc" defaultAmount="1" hidden="true" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Army Composition" id="8a86-5a26-9f36-aa8a" hidden="false" primary="true" targetId="ac97-b27c-7e35-7ab9"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="a55b-7a50-1aab-fb78" field="selections" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="683f-d664-dcec-b7e8" field="selections" scope="self" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Prayer Lores" id="41d0-534c-e8a5-677c" collective="false" flatten="true" hidden="false" import="true" targetId="19c7-0d28-8f30-f734" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="any" field="de92-2099-fbf7-a156" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
   </selectionEntries>
   <sharedSelectionEntries>
     <selectionEntry name="Battle Traits: Seraphon" id="3ac6-526e-bb2b-edd8" hidden="false" import="true" type="upgrade">
@@ -2212,37 +2243,23 @@
         <categoryLink name="Reference" id="8f1c-9239-3eea-75f" hidden="false" primary="true" targetId="3360-1158-e879-9606"/>
       </categoryLinks>
       <profiles>
-        <profile name="Itzl the Tamer" id="360d-fd80-f153-269f" hidden="false" publicationId="e9d0-a23-6a15-1fcb" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Interpret the Great Plan" id="41e0-3422-a57c-4445" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
           <attributes>
-            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
-            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
             <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
           </attributes>
           <characteristics>
-            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e">**^^Asterism^^**</characteristic>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">**Companion** weapons used by friendly **^^Seraphon^^** units have **Crit (2 Hits)**.</characteristic>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">When you pick your army, you must pick 3 of the following **stages** of the Great Plan. Each **stage** has a condition; once a **stage** has been completed, it cannot be completed again.
+***Destroy the Evildoer:*** An enemy **^^Hero^^** has been destroyed this battle.
+***Restore the Astromatrix:*** There is a friendly **^^Seraphon^^** unit wholly within 12&quot; of each corner of the battlefield.
+***Awaken the Leylines:*** 5 or more spells have been cast and/or prayers answered by friendly **^^Seraphon^^** units this battle, in any combination.
+***Purge the Corruption:*** A friendly **^^Seraphon^^** unit is contesting a terrain feature you control that is in enemy territory and not in friendly territory.
+***Protect the Realmshaper:*** It is the third or a later battle round, a friendly **Realmshaper Engine** is on the battlefield and there are no enemy units within 6&quot; of it.</characteristic>
           </characteristics>
         </profile>
-        <profile name="Further the Great Plan" id="4d17-ddf6-7d2a-9889" hidden="false" publicationId="e9d0-a23-6a15-1fcb" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
-          <attributes>
-            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Black</attribute>
-            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
-            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
-          </attributes>
-          <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle Round, Start of Battle Round</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You cannot use this ability in the first battle round. Pick an
-**^^Asterism^^** that you have prophesied. You cannot pick an **^^Asterism^^** that you have previously picked this battle. If you do not meet the condition below that corresponds to that **^^Asterism^^**, this ability has no effect.
-***Itzl the Tamer:*** 3 or more enemy units have been destroyed.
-***Quetzl the Preserver:*** There are no enemy units wholly within friendly territory.
-***Sotek the Deliverer:*** The enemy general is in combat or has been destroyed.
-***Tepok the Seer:*** There are any friendly **^^Slann^^** units on the battlefield and no friendly **^^Slann^^** units are in combat or have been destroyed.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick an **^^Asterism^^** ability to be prophesied. Its effects apply in addition to those of all other prophesied **^^Asterism^^** abilities.</characteristic>
-            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
-            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
-          </characteristics>
-        </profile>
-        <profile name="The Great Plan" id="9db2-50c6-6181-fc51" hidden="false" publicationId="e9d0-a23-6a15-1fcb" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+        <profile name="Will of the Old Ones" id="fde8-5663-bb6f-2d33" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
             <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Black</attribute>
             <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
@@ -2250,43 +2267,83 @@
           </attributes>
           <characteristics>
             <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Deployment Phase</characteristic>
-            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You must use this ability. Pick an **^^Asterism^^** ability to be prophesied.</characteristic>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">That **^^Asterism^^** ability can be used for the rest of the battle, but the others cannot, unless prophesied by the &apos;Further the Great Plan&apos; ability</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick 1 **asterism** to contemplate: **Coils of Sotek**, **Rays of Chotec**, **Jaws of Itzl** or **Eye of Tepok**.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Quetzl the Preserver" id="5089-fe1e-4dd7-5eb4" hidden="false" publicationId="e9d0-a23-6a15-1fcb" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Heed the Stars" id="7fc7-e9ae-fc1a-36b5" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
-            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
-            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
-            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Black</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e">**^^Asterism^^**</characteristic>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from the Rend characteristic of melee weapons for attacks that target friendly **^^Seraphon^^** units that are wholly within friendly territory.</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Start of Any Turn</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You can use this ability if the condition of one of your **stages** of the Great Plan has been met and that **stage** has not been completed.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">That **stage** is completed. Then, pick 1 **asterism** you have not contemplated to contemplate.
+**Designer&apos;s Note:** This ability can be used more than once per turn.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Sotek the Deliverer" id="6960-effd-2a46-d7d4" hidden="false" publicationId="e9d0-a23-6a15-1fcb" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Coils of Sotek" id="c29c-1f82-2c12-5493" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
-            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Orange</attribute>
-            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
-            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e">**^^Asterism^^**</characteristic>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 2 to the Move characteristic of friendly **^^Seraphon^^** units.</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle Round (Army), Any Hero Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You can only use this ability if you have contemplated the **Coils of Sotek** asterism. Pick a friendly **^^Seraphon^^** unit to be the target. If you have contemplated 3 or more **asterisms**, you can pick 1 additional friendly **^^Seraphon^^** unit to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For each target, pick an enemy unit in combat with it. For the rest of the turn, subtract 1 from the Attacks characteristic of melee weapons used by those enemy units while they are in combat with any of the targets.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Asterism^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
-        <profile name="Tepok the Seer" id="90ae-3432-b3f3-4727" hidden="false" publicationId="e9d0-a23-6a15-1fcb" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+        <profile name="Rays of Chotec" id="a341-383a-2d7a-a9ec" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
           <attributes>
-            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Yellow</attribute>
-            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
-            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e">**^^Asterism^^**</characteristic>
-            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to casting rolls for friendly **^^Seraphon^^** units.</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle Round (Army), Any Movement Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You can only use this ability if you have contemplated the **Rays of Chotec** asterism. Pick a friendly **^^Seraphon^^** unit to be the target. If you have contemplated 3 or more **asterisms**, you can pick 1 additional friendly **^^Seraphon^^** unit to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn, the targets can use **^^Shoot^^** and/or **^^Charge^^** abilities even if they used a **^^Run^^** ability in the same turn.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Asterism^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+        <profile name="Jaws of Itzl" id="129b-0aae-2705-8314" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle Round (Army), Any Combat Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You can only use this ability if you have contemplated the **Jaws of Itzl** asterism. Pick a friendly **^^Seraphon^^** unit to be the target. If you have contemplated 3 or more **asterisms**, you can pick 1 additional friendly **^^Seraphon^^** unit to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the turn, while each target is within 6&quot; of any damaged enemy units:
+• Add 1 to the Attacks characteristic of the target&apos;s **Companion** weapons.
+• If the target is a **^^Monster^^**, add 1 to the Damage characteristic of its **Companion** weapons.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Asterism^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+        <profile name="Eye of Tepok" id="ab0e-08fc-c9db-05bb" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle Round (Army), Any Hero Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You can only use this ability if you have contemplated the **Eye of Tepok** asterism. Pick a friendly **^^Seraphon^^** unit to be the target. If you have contemplated 3 or more **asterisms**, you can pick 1 additional friendly **^^Seraphon^^** unit to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The next time each target uses a **^^Spell^^** or **^^Prayer^^** ability this turn, add 1 to the number of dice rolled when making the casting roll or chanting roll, to a maximum of 3. Then, remove 1 dice of your choice from that roll.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Asterism^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
           </characteristics>
         </profile>
       </profiles>
@@ -2317,21 +2374,21 @@
             </rule>
           </rules>
           <selectionEntries>
-            <selectionEntry name="Incandescent Rectrices" id="8512-c133-c055-2804" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
+            <selectionEntry name="Gilded Almanac" id="8512-c133-c055-2804" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
               <constraints>
                 <constraint id="8efb-22bc-2037-db8d" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Incandescent Rectrices" id="9326-d3d7-11ca-be2c" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                <profile name="Gilded Almanac" id="8a11-be9d-e123-a596" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
                   <attributes>
-                    <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
-                    <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
+                    <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+                    <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
                     <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
                   </attributes>
                   <characteristics>
-                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Hero Phase</characteristic>
-                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">**Heal (D3)** this unit.</characteristic>
+                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Your Movement Phase</characteristic>
+                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this unit is not in combat, you can pick a friendly **^^Seraphon^^** unit that is visible to this unit, wholly within 12&quot; of it and not in combat to be the target.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove this unit and the target (if any) from the battlefield. Then, set up this unit again on the battlefield wholly within 9&quot; of a battlefield edge and more than 9&quot; from all enemy units. Then, set up the target again wholly within 6&quot; of this unit and more than 9&quot; from all enemy units.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>
@@ -2343,7 +2400,7 @@
                 <constraint id="5a6f-d348-41cb-19d5" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <costs>
-                <cost name="pts" typeId="points" value="20"/>
+                <cost name="pts" typeId="points" value="0"/>
                 <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
                 <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
                 <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
@@ -2363,36 +2420,40 @@
                 </modifier>
               </modifiers>
               <profiles>
-                <profile name="Coatl Familiar" id="2302-6d4-c346-7bc6" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                <profile name="Coatl Familiar" id="b1de-c66a-bbe7-1a44" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
                   <attributes>
                     <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
                     <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
                     <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
                   </attributes>
                   <characteristics>
-                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Reaction: You declared a **^^Spell^^** ability for a friendly **^^Seraphon Wizard^^** within this unit&apos;s combat range</characteristic>
-                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Add D6 to the casting roll for that spell.</characteristic>
+                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Battle, Any Hero Phase</characteristic>
+                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Seraphon Wizard^^** or **^^Seraphon Priest^^** visible to this unit and wholly within 12&quot; of it to be the target.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The next time the target uses a **^^Prayer^^** or **^^Spell^^** ability this turn, instead of making the casting roll or chanting roll, you can use a value of 7 for that roll. That value cannot be modified.
+**Designer&apos;s Note:** If this is used for a chanting roll, ritual points cannot be added to it, and they are lost after the roll.</characteristic>
                     <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                     <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry name="Bloodrage Pendant" id="2d46-8a01-5cfe-e548" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
+            <selectionEntry name="Crest of Chotec" id="2d46-8a01-5cfe-e548" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
               <constraints>
                 <constraint id="b7ff-be63-2063-8134" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Bloodrage Pendant" id="44dc-e00b-4874-831a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                <profile name="Crest of Chotec" id="504c-2046-4b68-e4ee" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
                   <attributes>
-                    <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
-                    <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
-                    <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                    <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Blue</attribute>
+                    <attribute name="Type" typeId="6d16-c86b-2698-85a4">Shooting</attribute>
+                    <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
                   </attributes>
                   <characteristics>
-                    <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 1 to the Attacks characteristic of this unit&apos;s melee weapons. Add 2 instead if the number of damage points allocated to this unit is equal to or greater than half of this unit&apos;s Health characteristic (rounding up).</characteristic>
+                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Shooting Phase</characteristic>
+                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a point on the battlefield within 6&quot; of this unit, plus 2&quot; for each **asterism** you have contemplated.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Draw an imaginary straight line 1mm wide between that point and the closest part of this unit&apos;s base. Roll a D3 for each unit (friendly or enemy) that line passes across. On a 2+, inflict an amount of mortal damage on that unit equal to the roll.</characteristic>
+                    <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+                    <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>
                 </profile>
               </profiles>
@@ -2411,7 +2472,7 @@
             <constraint id="50ad-7ffb-6b7c-cea" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Scaly Monstrosities" id="cd60-e9a9-e00c-9116" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+            <profile name="Living Bulwarks" id="60ac-4d60-6b4a-78f6" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
               <attributes>
                 <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
                 <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
@@ -2419,28 +2480,25 @@
               </attributes>
               <characteristics>
                 <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 2 to the Health characteristic of friendly **^^Seraphon Monster^^** units</characteristic>
+                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Friendly **^^Seraphon^^** units have **^^Ward (6+)^^** while they are wholly within 12&quot; of any friendly **^^Seraphon Monsters^^**.</characteristic>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="Eternal Starhost" id="5cc-6d3e-8b37-912f" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
+        <selectionEntry name="Radiantfang Starhost" id="5cc-6d3e-8b37-912f" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
           <constraints>
             <constraint id="61fe-c623-6bb2-48af" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Celestial Translocation" id="cff3-3702-ebb0-2096" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+            <profile name="Expert Beast-tamers" id="7f2d-2d29-b15e-f6b0" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
               <attributes>
-                <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
-                <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
-                <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+                <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+                <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
               </attributes>
               <characteristics>
-                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Movement Phase</characteristic>
-                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Seraphon^^** unit wholly within 12&quot; of a friendly **^^Seraphon Wizard^^** to use this ability</characteristic>
-                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove that unit from the battlefield and set it up again on the battlefield more than 9&quot; from all enemy units.</characteristic>
-                <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
-                <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">**Companion** weapons used by friendly **^^Seraphon^^** units can be affected by **^^Spell^^** and **^^Prayer^^** abilities used by friendly **^^Seraphon^^** units.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -2450,39 +2508,37 @@
             <constraint id="79b2-5507-824f-2c30" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Nimble and Quick" id="ad6-40ed-51a7-3d20" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+            <profile name="Stealthy Stalkers" id="f4fc-df1a-8d6a-db36" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
               <attributes>
-                <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Blue</attribute>
-                <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+                <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+                <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
                 <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
               </attributes>
               <characteristics>
-                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Shooting Phase</characteristic>
-                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 friendly **^^Skink Infantry or Skink Cavalry^^** units that are not in combat to be the targets.</characteristic>
-                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Each target can move D6&quot;. Each target cannot move into combat during any part of that move.</characteristic>
+                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
+                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a terrain feature to be the target.</characteristic>
+                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Until the start of your next turn, while every model in a friendly non-**^^Monster^^** **^^Seraphon^^** unit is within 1&quot; of the target, that unit is not visible to enemy units unless they are within that unit&apos;s combat range.</characteristic>
                 <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                 <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="Sunclaw Starhost" id="8468-aa4c-c167-b4f4" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
+        <selectionEntry name="Swiftplume Starhost" id="8468-aa4c-c167-b4f4" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
           <constraints>
             <constraint id="e3da-a98-2fd4-711a" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Vengeance of Azyr" id="7c7e-3757-9881-5bd7" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+            <profile name="Agile Skirmishers" id="b1aa-a711-fa61-a72d" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
               <attributes>
                 <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
-                <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+                <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
                 <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
               </attributes>
               <characteristics>
-                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Any Turn</characteristic>
-                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 friendly **^^Saurus^^** or **^^Kroxigor^^** units that are in combat to be the targets.</characteristic>
-                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For each target:
-• Make a pile-in move.
-• Then, pick an enemy unit in combat with the target and roll a D3. On a 2+, inflict an amount of mortal damage on that enemy unit equal to the roll.</characteristic>
+                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), End of Your Turn</characteristic>
+                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick up to 3 friendly **^^Seraphon^^** units that are not in combat to be the targets.</characteristic>
+                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Each target can move up to D6&quot;. It cannot move into combat and cannot end that move in combat.</characteristic>
                 <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
                 <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
               </characteristics>
@@ -2520,7 +2576,7 @@
                 <constraint id="a550-87d0-248f-5d0f" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Being of the Stars" id="85e-a68a-6de9-2cc1" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                <profile name="Being of the Stars" id="3fd7-36fd-a001-611a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
                   <attributes>
                     <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
                     <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
@@ -2528,43 +2584,49 @@
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Ignore modifiers to save rolls for this unit (positive and negative).</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Ignore modifiers (positive and negative) to save rolls for this unit.</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry name="Reptilian Cunning" id="6b3b-52d3-4b70-71a8" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
+            <selectionEntry name="Arcane Receptivity" id="6b3b-52d3-4b70-71a8" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
               <constraints>
                 <constraint id="106-1b9d-c70f-7f49" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Reptilian Cunning" id="ec9-6cd1-3cd7-f94e" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                <profile name="Arcane Receptivity" id="e174-6bb0-0726-f9d9" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
                   <attributes>
-                    <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
-                    <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
+                    <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+                    <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
                     <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
                   </attributes>
                   <characteristics>
                     <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this unit charged this turn, if a friendly unit wholly within 12&quot; of this unit uses the &apos;All-out Attack&apos; command in the combat phase, no command points are spent.</characteristic>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time a friendly **^^Seraphon^^** unit wholly within 18&quot; of this unit uses a **^^Spell^^**, **^^Unbind^^** or **^^Banish^^** ability, you can measure range and visibility for that ability from this unit instead. If you do so, this unit is treated as the caster for the purposes of other abilities (e.g. &apos;Unbind&apos;).</characteristic>
                   </characteristics>
                 </profile>
               </profiles>
             </selectionEntry>
-            <selectionEntry name="Beastmaster" id="57-2ab5-758-806b" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
+            <selectionEntry name="Chosen Hunter" id="57-2ab5-758-806b" hidden="false" import="true" publicationId="e9d0-a23-6a15-1fcb" type="upgrade">
               <constraints>
                 <constraint id="f332-5cb8-f6f4-89bc" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
               </constraints>
               <profiles>
-                <profile name="Beastmaster" id="5e50-d938-39d2-19a6" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                <profile name="Chosen Hunter" id="b695-0ca6-5ef7-6e89" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
                   <attributes>
-                    <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Orange</attribute>
-                    <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
-                    <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                    <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Black</attribute>
+                    <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+                    <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
                   </attributes>
                   <characteristics>
-                    <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Add 2&quot; to the Move characteristic of friendly **^^Seraphon Cavalry^^** and **^^Seraphon Monster^^** units for the rest of the phase if they are wholly within 12&quot; of this unit at the start of the move.</characteristic>
+                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Deployment Phase</characteristic>
+                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit with a Health characteristic equal to or greater than this unit&apos;s Health characteristic to be the target.</characteristic>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">For the rest of the battle:
+• While the target has not been destroyed, add 2&quot; to the Move characteristic of friendly **^^Seraphon Infantry^^** units while they are wholly within 12&quot; of this unit.
+• If the target has been destroyed, this unit can be picked as an additional target of friendly **^^Asterism^^** abilities.
+**Designer&apos;s Note:** This is in addition to any other targets of those abilities.</characteristic>
+                    <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+                    <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
                   </characteristics>
                 </profile>
               </profiles>
@@ -2803,6 +2865,21 @@
           </constraints>
           <entryLinks>
             <entryLink name="Lore of Primal Jungles" id="4867-a950-bd1f-9053" hidden="false" import="true" targetId="5c8e-c35f-09a9-078c" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Prayer Lores" id="19c7-0d28-8f30-f734" flatten="true" hidden="false">
+      <constraints>
+        <constraint id="94b9-3b69-9740-2850" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry name="Prayers of the Old Ones" id="9a4e-8285-0077-a683" defaultAmount="1" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="f93c-b287-bad2-aa89" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Prayers of the Old Ones" id="bcb9-2892-c175-848e" hidden="false" import="true" targetId="531a-749a-4ad8-8318" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
       </selectionEntries>

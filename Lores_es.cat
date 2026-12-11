@@ -852,7 +852,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink name="Saber de la manipulación celestial" id="f107-c378-7bd0-f51c" collapsible="true" hidden="true" import="true" targetId="0984-90ee-155f-15cb" type="selectionEntryGroup">
+            <entryLink name="Saber de la Manipulación Celestial" id="f107-c378-7bd0-f51c" collapsible="true" hidden="true" import="true" targetId="0984-90ee-155f-15cb" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="false">
                   <conditionGroups>
@@ -6207,7 +6207,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink name="Saber de la manipulación celestial" id="41af-a9e3-71b9-9ae3" collapsible="true" hidden="true" import="true" targetId="0984-90ee-155f-15cb" type="selectionEntryGroup">
+            <entryLink name="Saber de la Manipulación Celestial" id="41af-a9e3-71b9-9ae3" collapsible="true" hidden="true" import="true" targetId="0984-90ee-155f-15cb" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="false">
                   <conditionGroups>
@@ -9967,7 +9967,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink name="Saber de la manipulación celestial" id="af86-170e-f075-218f" collapsible="true" hidden="true" import="true" targetId="0984-90ee-155f-15cb" type="selectionEntryGroup">
+            <entryLink name="Saber de la Manipulación Celestial" id="af86-170e-f075-218f" collapsible="true" hidden="true" import="true" targetId="0984-90ee-155f-15cb" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="false">
                   <conditionGroups>
@@ -12425,7 +12425,7 @@
                 </modifier>
               </modifiers>
             </entryLink>
-            <entryLink name="Saber de la manipulación celestial" id="1128-defa-47d9-f464" collapsible="true" hidden="true" import="true" targetId="0984-90ee-155f-15cb" type="selectionEntryGroup">
+            <entryLink name="Saber de la Manipulación Celestial" id="1128-defa-47d9-f464" collapsible="true" hidden="true" import="true" targetId="0984-90ee-155f-15cb" type="selectionEntryGroup">
               <modifiers>
                 <modifier field="hidden" type="set" value="false">
                   <conditionGroups>
@@ -18088,22 +18088,22 @@ Además, si la tirada de cántico fue de 11+, cada **^^Priests^^** enemigo a 18"
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
-    <selectionEntryGroup name="Saber de la manipulación celestial" id="0984-90ee-155f-15cb" hidden="false" publicationId="e9d0-a23-6a15-1fcb">
+    <selectionEntryGroup name="Saber de la Manipulación Celestial" id="0984-90ee-155f-15cb" hidden="false" publicationId="e9d0-a23-6a15-1fcb">
       <selectionEntries>
-        <selectionEntry name="Llamada del cometa" id="1fa1-1ca7-80b7-c487" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Celestita potenciada" id="f2ba-b742-480a-b2a0" hidden="false" import="true" type="upgrade">
           <constraints>
-            <constraint id="2173-bbbb-1572-86f0" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="bbe0-2152-2a9c-16b6" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="fb6b-6f71-1943-355c" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="83dd-2007-b7ba-2d4e" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <modifiers>
-            <modifier field="2173-bbbb-1572-86f0" type="set" value="1">
+            <modifier field="fb6b-6f71-1943-355c" type="set" value="1">
               <conditions>
                 <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
               </conditions>
             </modifier>
           </modifiers>
           <profiles>
-            <profile name="Llamada del cometa" id="78d-5a7e-a6c9-7674" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+            <profile name="Celestita potenciada" id="0c18-32cd-12a4-99a9" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
               <attributes>
                 <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
                 <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Offensive</attribute>
@@ -18111,65 +18111,251 @@ Además, si la tirada de cántico fue de 11+, cada **^^Priests^^** enemigo a 18"
               <characteristics>
                 <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
                 <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
-                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Elige un **^^Seraphon Wizard^^** amigo para lanzar este hechizo; elige como objetivo una unidad enemiga visible a 18" o menos de él; después, haz una tirada de lanzamiento de 2D6.</characteristic>
-                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Tira un dado por cada miniatura de la unidad objetivo. Por cada 5+, inflige 1 de daño mortal al objetivo.</characteristic>
-                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**</characteristic>
-              </characteristics>
-            </profile>
-          </profiles>
-        </selectionEntry>
-        <selectionEntry name="Desforja mística" id="6f17-ab11-bb10-e028" hidden="false" import="true" type="upgrade">
-          <constraints>
-            <constraint id="cad8-a553-b5c8-eae7" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="ced2-a518-f02a-9fda" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
-          </constraints>
-          <modifiers>
-            <modifier field="cad8-a553-b5c8-eae7" type="set" value="1">
-              <conditions>
-                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
-              </conditions>
-            </modifier>
-          </modifiers>
-          <profiles>
-            <profile name="Desforja mística" id="e0c2-6f59-3b19-9e51" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
-              <attributes>
-                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
-                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Defensive</attribute>
-              </attributes>
-              <characteristics>
-                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
-                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
-                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Elige un **^^Seraphon Wizard^^** amigo para lanzar este hechizo; elige como objetivo una unidad enemiga visible a 12" o menos de él; después, haz una tirada de lanzamiento de 2D6.</characteristic>
-                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Resta 1 a la característica de Rend de las armas del objetivo hasta el inicio de tu siguiente turno.</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Designa un **^^Seraphon Wizard^^** amigo para que lance este hechizo, toma como blanco una unidad **^^Saurus^^** o **^^Kroxigor^^** amiga, visible y completamente a 12" o menos de él, y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Durante el resto del turno, suma 1 al atributo Perforar de las armas de combate del blanco.</characteristic>
                 <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Ilimitada^^**</characteristic>
               </characteristics>
             </profile>
           </profiles>
         </selectionEntry>
-        <selectionEntry name="Velocidad de Huanchi" id="c9a3-1ae0-d75f-af62" hidden="false" import="true" type="upgrade">
+        <selectionEntry name="Refuerzos celestiales" id="fa53-025c-c39e-5731" hidden="false" import="true" type="upgrade">
           <constraints>
-            <constraint id="a9b4-cdb7-51ea-39b9" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
-            <constraint id="bc9a-7f53-f0d8-be4d" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="6365-ffaa-2a8d-74ec" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="0d28-e41b-27ec-a1c4" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <modifiers>
-            <modifier field="a9b4-cdb7-51ea-39b9" type="set" value="1">
+            <modifier field="6365-ffaa-2a8d-74ec" type="set" value="1">
               <conditions>
                 <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
               </conditions>
             </modifier>
           </modifiers>
           <profiles>
-            <profile name="Velocidad de Huanchi" id="6086-ce9b-38be-28b2" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+            <profile name="Refuerzos celestiales" id="02dc-8928-6eb7-949f" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
               <attributes>
                 <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
-                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Movement</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Rallying</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Cualquier fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Designa un **^^Seraphon Wizard^^** amigo para que lance este hechizo, toma como blanco una unidad **^^Seraphon^^** amiga que no sea **^^Hero^^** ni **^^Monster^^** y que haya sido eliminada, y haz una tirada de lanzamiento de 2D6. Resta 1 a la tirada de lanzamiento si no es tu turno.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Sitúa una unidad de reemplazo idéntica al blanco, con la mitad de miniaturas del blanco (redondeando hacia arriba), completamente a 12" o menos del lanzador y a más de 9" de toda unidad enemiga.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar cometa" id="1746-7876-5d96-967b" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="2121-e335-e235-6597" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="4d02-5cf0-def1-02a4" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="2121-e335-e235-6597" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar cometa" id="ebb8-0082-6333-0db7" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Offensive</attribute>
               </attributes>
               <characteristics>
                 <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
                 <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
-                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Elige un **^^Seraphon Wizard^^** amigo para lanzar este hechizo; elige como objetivo una unidad **^^Seraphon^^** amiga visible totalmente a 12" o menos de él; después, haz una tirada de lanzamiento de 2D6.</characteristic>
-                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Hasta el inicio de tu siguiente turno, el objetivo puede usar una habilidad **^^Correr^^** y seguir usando habilidades **^^Disparar^^** y/o **^^Cargar^^** más adelante en el turno.</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Designa un **^^Seraphon Wizard^^** amigo para que lance este hechizo, elige un punto del campo de batalla a 18" o menos de él y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Inflige 1D3 daños mortales a cada unidad enemiga a 3" o menos de ese punto.</characteristic>
                 <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Plegarias a los Ancestrales" id="531a-749a-4ad8-8318" hidden="false" publicationId="e9d0-a23-6a15-1fcb">
+      <selectionEntries>
+        <selectionEntry name="Mordisco de Chotec" id="9408-168c-97d4-fad4" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="a4ec-5ec9-48f2-2645" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="0573-2079-6380-dca7" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="a4ec-5ec9-48f2-2645" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Mordisco de Chotec" id="fab2-ff13-ca3e-70e6" hidden="false" typeId="5946-234-d7b4-6195" typeName="Ability (Prayer)">
+              <attributes>
+                <attribute name="Color" typeId="7564-4bf0-b34a-b143">Yellow</attribute>
+                <attribute name="Type" typeId="c63c-196d-34a7-cec3">Offensive</attribute>
+                <attribute name="Parent Node" typeId="5d25-63d6-3935-9312"/>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Tu fase de héroe</characteristic>
+                <characteristic name="Chanting Value" typeId="f192-6780-8138-9cef">4</characteristic>
+                <characteristic name="Declare" typeId="284c-90b2-245b-adf3">Designa un **^^Seraphon Priest^^** amigo para que entone esta plegaria, toma como blanco una unidad **^^Seraphon^^** amiga, visible y completamente a 12" o menos de él, y haz una tirada de cántico de 1D6.</characteristic>
+                <characteristic name="Effect" typeId="6219-6fcc-5ae2-a6b7">Si la tirada de cántico fue 8+, puedes tomar otra unidad válida como segundo blanco. Hasta el inicio de tu siguiente fase de héroe, las armas de combate de los blancos tienen **Crítico (2 impactos)**.</characteristic>
+                <characteristic name="Keywords" typeId="e3d8-f58b-e4e0-8e9d">**^^Plegaria^^**, **^^Ilimitada^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Velocidad de Huanchi" id="52e9-d6f1-4c23-d727" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="c478-47c6-fe39-807c" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="3ae5-50ce-54d0-e04d" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="c478-47c6-fe39-807c" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Velocidad de Huanchi" id="0a6d-0e24-247b-8137" hidden="false" typeId="5946-234-d7b4-6195" typeName="Ability (Prayer)">
+              <attributes>
+                <attribute name="Color" typeId="7564-4bf0-b34a-b143">Yellow</attribute>
+                <attribute name="Type" typeId="c63c-196d-34a7-cec3">Movement</attribute>
+                <attribute name="Parent Node" typeId="5d25-63d6-3935-9312"/>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Tu fase de héroe</characteristic>
+                <characteristic name="Chanting Value" typeId="f192-6780-8138-9cef">4</characteristic>
+                <characteristic name="Declare" typeId="284c-90b2-245b-adf3">Designa un **^^Seraphon Priest^^** amigo para que entone esta plegaria, toma como blanco una unidad **^^Eslizón^^** amiga, visible, completamente a 12" o menos de él, que no se haya situado en este turno y que no esté trabada, y haz una tirada de cántico de 1D6.</characteristic>
+                <characteristic name="Effect" typeId="6219-6fcc-5ae2-a6b7">El blanco puede moverse hasta 5" (u 8" si la tirada de cántico fue 7+). No puede entrar en combate en ningún momento de ese movimiento. Se considera que el blanco ha usado una habilidad **^^Correr^^** en este turno.</characteristic>
+                <characteristic name="Keywords" typeId="e3d8-f58b-e4e0-8e9d">**^^Plegaria^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Enseñanzas de Tepok" id="8a1f-8f18-7a10-d52b" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="150c-61ae-1adc-918d" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="d2de-dae1-58e1-e5ab" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="150c-61ae-1adc-918d" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Enseñanzas de Tepok" id="f9a4-916c-21ed-5457" hidden="false" typeId="5946-234-d7b4-6195" typeName="Ability (Prayer)">
+              <attributes>
+                <attribute name="Color" typeId="7564-4bf0-b34a-b143">Yellow</attribute>
+                <attribute name="Type" typeId="c63c-196d-34a7-cec3">Defensive</attribute>
+                <attribute name="Parent Node" typeId="5d25-63d6-3935-9312"/>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Tu fase de héroe</characteristic>
+                <characteristic name="Chanting Value" typeId="f192-6780-8138-9cef">3</characteristic>
+                <characteristic name="Declare" typeId="284c-90b2-245b-adf3">Designa un **^^Seraphon Priest^^** amigo para que entone esta plegaria, toma como blanco una unidad **^^Seraphon^^** amiga y haz una tirada de cántico de 1D6.</characteristic>
+                <characteristic name="Effect" typeId="6219-6fcc-5ae2-a6b7">Hasta el inicio del siguiente turno, mientras el blanco esté disputando un objetivo que controles, ignora la habilidad de arma **Carga (+1 Daño)** de los ataques que lo tomen como blanco. Si la tirada de cántico fue 7+, en su lugar ignora todas las habilidades de arma excepto **Compañero** de los ataques que lo tomen como blanco.</characteristic>
+                <characteristic name="Keywords" typeId="e3d8-f58b-e4e0-8e9d">**^^Plegaria^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Plegarias de los Enviados" id="4526-f9ef-4ddf-48dd" hidden="false" publicationId="e9d0-a23-6a15-1fcb">
+      <selectionEntries>
+        <selectionEntry name="Excoriación obsesiva" id="196f-e627-e2db-284a" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="b04c-a580-f21d-7cb4" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="a37e-8a9b-9dec-a5f9" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b04c-a580-f21d-7cb4" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Excoriación obsesiva" id="b879-bcef-a73e-2dbe" hidden="false" typeId="5946-234-d7b4-6195" typeName="Ability (Prayer)">
+              <attributes>
+                <attribute name="Color" typeId="7564-4bf0-b34a-b143">Yellow</attribute>
+                <attribute name="Type" typeId="c63c-196d-34a7-cec3">Offensive</attribute>
+                <attribute name="Parent Node" typeId="5d25-63d6-3935-9312"/>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Tu fase de héroe</characteristic>
+                <characteristic name="Chanting Value" typeId="f192-6780-8138-9cef">5</characteristic>
+                <characteristic name="Declare" typeId="284c-90b2-245b-adf3">Designa un **^^Envoys of Tepok Priest^^** amigo para que entone esta plegaria, toma como blanco una unidad enemiga visible a 18" o menos de él y haz una tirada de cántico de 1D6. Si un **^^Envoys of Tepok Priest^^** amigo ya ha entonado esta plegaria en este turno, debes tomar el mismo blanco.</characteristic>
+                <characteristic name="Effect" typeId="6219-6fcc-5ae2-a6b7">Elige 1 de los siguientes efectos para aplicarlo hasta el inicio de tu siguiente turno. Si la tirada de cántico fue 10+, en su lugar aplica todos:
+• Resta 1 a las tiradas para impactar de los ataques del blanco.
+• Resta 1 a las tiradas para herir de los ataques del blanco.
+• Resta 1 al atributo Perforar de las armas del blanco.
+Esta plegaria puede afectar al mismo blanco más de una vez, pero el mismo efecto no puede aplicársele más de una vez a la vez.</characteristic>
+                <characteristic name="Keywords" typeId="e3d8-f58b-e4e0-8e9d">**^^Plegaria^^**, **^^Ilimitada^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Matar a los heraldos" id="5dd3-be52-76df-3b5e" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="bdba-da52-7e15-eac0" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="d197-605d-4b75-9554" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="bdba-da52-7e15-eac0" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Matar a los heraldos" id="10ee-57c6-6053-a087" hidden="false" typeId="5946-234-d7b4-6195" typeName="Ability (Prayer)">
+              <attributes>
+                <attribute name="Color" typeId="7564-4bf0-b34a-b143">Yellow</attribute>
+                <attribute name="Type" typeId="c63c-196d-34a7-cec3">Offensive</attribute>
+                <attribute name="Parent Node" typeId="5d25-63d6-3935-9312"/>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Tu fase de héroe</characteristic>
+                <characteristic name="Chanting Value" typeId="f192-6780-8138-9cef">4</characteristic>
+                <characteristic name="Declare" typeId="284c-90b2-245b-adf3">Designa un **^^Envoys of Tepok Priest^^** amigo para que entone esta plegaria, toma como blanco una unidad enemiga visible a 12" o menos de él y haz una tirada de cántico de 1D6.</characteristic>
+                <characteristic name="Effect" typeId="6219-6fcc-5ae2-a6b7">Si no hay ningún **presagio de fatalidad** enemigo en el campo de batalla, el blanco se convierte en un **presagio de fatalidad** durante el resto de la batalla. Hasta el inicio de tu siguiente turno, suma 1 a las tiradas para impactar de los ataques de combate realizados por unidades **^^Envoys of Tepok^^** amigas que tomen como blanco al **presagio de fatalidad**. Si la tirada de cántico fue 8+, suma también 1 a las tiradas para herir de esos ataques.</characteristic>
+                <characteristic name="Keywords" typeId="e3d8-f58b-e4e0-8e9d">**^^Plegaria^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Que Tepok nos guíe" id="c781-7dc9-6eee-a8f2" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="445b-db1b-5507-4f9f" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+            <constraint id="93d6-1847-1741-cb75" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="445b-db1b-5507-4f9f" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Que Tepok nos guíe" id="ee86-20e4-ea8e-24a6" hidden="false" typeId="5946-234-d7b4-6195" typeName="Ability (Prayer)">
+              <attributes>
+                <attribute name="Color" typeId="7564-4bf0-b34a-b143">Yellow</attribute>
+                <attribute name="Type" typeId="c63c-196d-34a7-cec3">Movement</attribute>
+                <attribute name="Parent Node" typeId="5d25-63d6-3935-9312"/>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="76bf-8126-64d4-c709">Tu fase de héroe</characteristic>
+                <characteristic name="Chanting Value" typeId="f192-6780-8138-9cef">4</characteristic>
+                <characteristic name="Declare" typeId="284c-90b2-245b-adf3">Designa un **^^Envoys of Tepok Priest^^** amigo para que entone esta plegaria, toma como blanco una unidad **^^Envoys of Tepok^^** amiga, visible y completamente a 12" o menos de él, y haz una tirada de cántico de 1D6.</characteristic>
+                <characteristic name="Effect" typeId="6219-6fcc-5ae2-a6b7">Suma 2" al atributo Movimiento del blanco durante el resto del turno. Si la tirada de cántico fue 8+, el blanco también puede usar habilidades **^^Disparar^^** y/o **^^Cargar^^** en este turno aunque haya usado una habilidad **^^Correr^^** en el mismo turno.</characteristic>
+                <characteristic name="Keywords" typeId="e3d8-f58b-e4e0-8e9d">**^^Plegaria^^**</characteristic>
               </characteristics>
             </profile>
           </profiles>

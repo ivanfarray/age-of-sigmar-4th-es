@@ -1,0 +1,1064 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue name="Seraphon - Enviados de Tepok" id="d2d9-9ed9-96b2-e7a4" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="false" revision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <catalogueLinks>
+    <catalogueLink name="Seraphon - Biblioteca" id="3d2f-018c-1a52-eb00" targetId="18f-620a-1c2f-b6b2" type="catalogue"/>
+    <catalogueLink name="✦ Sendero a la Gloria - Costa Devastada" id="0320-1a2f-4295-1dda" importRootEntries="true" targetId="a434-b1ba-922b-7624" type="catalogue"/>
+    <catalogueLink name="❖ Saberes" id="2941-6822-6c7c-ffc7" importRootEntries="true" targetId="0a11-cd61-2a4e-8e04" type="catalogue"/>
+    <catalogueLink name="✦ Sendero a la Gloria - Ascensión" id="9c54-c50e-c431-42ba" importRootEntries="true" targetId="3a8b-7496-526f-feab" type="catalogue"/>
+    <catalogueLink name="✦ Sendero a la Gloria - Tierras Salvajes Corruptas" id="b2df-eb60-827c-8596" importRootEntries="true" targetId="e0ff-dc7c-8795-bfb9" type="catalogue"/>
+  </catalogueLinks>
+  <categoryEntries>
+    <categoryEntry name="ENVOYS OF TEPOK" id="f7b0-a788-c4c2-e18a" hidden="false"/>
+  </categoryEntries>
+  <entryLinks>
+    <entryLink name="Tetaxi el Bendecido, Profeta de Tepok" id="db71-0f02-0528-977a" hidden="false" import="true" targetId="dddc-0ed0-a1d9-d2d0" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="ENVOYS OF TEPOK" id="e84a-ba18-08f0-58e1" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="241f-0506-9ba6-426c" field="selections" includeChildSelections="true" scope="roster" shared="true" type="min" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="220"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Heridas de batalla + cicatrices" id="a017-ac3f-a2fc-4c33" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.d252-534-cc7e-8040" field="category" scope="force" type="add" value="8f4b-1fa6-3128-8405"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Sacerdote Estelar Eslizón" id="469f-3ff7-8489-4d34" hidden="false" import="true" targetId="abb5-c657-a20e-6e47" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Restrict General" id="e488-8d69-4d37-3c9c" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="768f-47a0-64f4-87d5" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="96a9-7d18-92dd-bc26" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="90"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Rasgos heroicos" id="6fbd-39de-e1aa-9614" hidden="false" import="true" targetId="2d74-d974-214b-8c13" type="selectionEntryGroup"/>
+        <entryLink name="Artefactos de poder" id="03d0-406b-f6f9-2742" hidden="false" import="true" targetId="88fc-0998-590f-22f8" type="selectionEntryGroup"/>
+        <entryLink name="Sendas" id="3fb4-ad2c-0c44-07fa" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="c7b6-fe63-6038-8e0d" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Caudillo" id="ac36-ca58-5cb9-0e78" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renombre" id="88ac-447d-f3c6-b48d" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Brebajes de Ghyran" id="2b83-b9b0-2ef6-ce3f" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.6d54-625c-d063-13e2" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.b224-8c8e-ca93-9860" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.f92c-bd1c-c488-79c0" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.33b4-c29b-45c8-7bf4" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="8f4b-1fa6-3128-8405" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="96a9-7d18-92dd-bc26" type="set" value="1">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <localConditionGroups>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="b137-2ba4-aec4-ee33" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="74bb-6987-d78-6035" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="59d9-5914-9644-497c" childName="Slann Starmaster (Scourge of Aqshy)" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+              </localConditionGroups>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Vidente Estelar Eslizón" id="cc4e-476b-3222-019e" hidden="false" import="true" targetId="cde3-25dc-fe17-858c" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Restrict General" id="513a-1281-76a2-6340" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="4a5a-78b4-77cc-649c" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="ed6b-2376-77c9-1f56" field="selections" includeChildSelections="true" scope="force" shared="true" type="max" value="-1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="140"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Rasgos heroicos" id="0fe4-2575-8e47-9a78" hidden="false" import="true" targetId="2d74-d974-214b-8c13" type="selectionEntryGroup"/>
+        <entryLink name="Artefactos de poder" id="539c-300e-2322-66b5" hidden="false" import="true" targetId="88fc-0998-590f-22f8" type="selectionEntryGroup"/>
+        <entryLink name="Sendas" id="bce4-b53e-ad74-0e36" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="be8c-537f-dcab-d037" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Caudillo" id="13d2-66b0-4017-a3d9" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renombre" id="8791-1a7e-d42c-0456" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Brebajes de Ghyran" id="eee6-9a7b-6672-9c49" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.9554-d069-a0dd-4f2d" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+                <condition childId="8f4b-1fa6-3128-8405" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="ed6b-2376-77c9-1f56" type="set" value="1">
+          <conditionGroups>
+            <conditionGroup type="or">
+              <localConditionGroups>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="b137-2ba4-aec4-ee33" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="74bb-6987-d78-6035" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+              </localConditionGroups>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="ed6b-2376-77c9-1f56" type="set" value="0">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <localConditionGroups>
+                    <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                      <conditions>
+                        <condition childId="b137-2ba4-aec4-ee33" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                      </conditions>
+                    </localConditionGroup>
+                    <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                      <conditions>
+                        <condition childId="74bb-6987-d78-6035" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                        <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                      </conditions>
+                    </localConditionGroup>
+                  </localConditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+              <localConditionGroups>
+                <localConditionGroup field="selections" includeChildForces="true" includeChildSelections="true" repeats="1" scope="force" type="atLeast" value="1">
+                  <conditions>
+                    <condition childId="4a6d-57cc-4f15-dd3a" field="selections" includeChildSelections="true" scope="self" shared="true" type="instanceOf" value="1"/>
+                    <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="self" shared="true" type="notInstanceOf" value="1"/>
+                  </conditions>
+                </localConditionGroup>
+              </localConditionGroups>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Oráculo Eslizón en Troglodón" id="5679-c4ce-cdff-2d1b" hidden="false" import="true" page="280" targetId="2d05-d5ba-8359-bb2" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Restrict General" id="4753-4003-475d-b1af" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="7f88-1ef3-0030-0615" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="200"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Rasgos heroicos" id="c2fc-0ed5-7959-0dbb" hidden="false" import="true" targetId="2d74-d974-214b-8c13" type="selectionEntryGroup"/>
+        <entryLink name="Artefactos de poder" id="ceea-87bf-eafa-db5c" hidden="false" import="true" targetId="88fc-0998-590f-22f8" type="selectionEntryGroup"/>
+        <entryLink name="Sendas" id="72cc-1c15-ccd8-14f1" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="a0a4-7baa-5503-dd7e" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Caudillo" id="4eba-b177-8453-ae3c" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renombre" id="ec88-5378-0ea5-c024" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Brebajes de Ghyran" id="453e-7c8a-4569-e9a2" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.6d54-625c-d063-13e2" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.b224-8c8e-ca93-9860" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.f92c-bd1c-c488-79c0" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.33b4-c29b-45c8-7bf4" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Cabecilla en Terradón" id="99a9-a437-c6b7-a596" hidden="false" import="true" targetId="767f-699-a82d-ca70" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Restrict General" id="69cf-cb04-9325-38d5" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="d4ac-702d-d4ec-e690" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="100"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Rasgos heroicos" id="7cba-70b2-b8a9-8986" hidden="false" import="true" targetId="2d74-d974-214b-8c13" type="selectionEntryGroup"/>
+        <entryLink name="Artefactos de poder" id="8b76-b48b-c09c-8fc0" hidden="false" import="true" targetId="88fc-0998-590f-22f8" type="selectionEntryGroup"/>
+        <entryLink name="Sendas" id="316c-9254-6436-a938" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="44be-010f-d4d3-1a1d" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Caudillo" id="39c1-8fa3-c86e-5060" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renombre" id="c135-e82f-0943-9c7e" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Brebajes de Ghyran" id="3986-e63b-ca91-3029" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.6d54-625c-d063-13e2" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.b224-8c8e-ca93-9860" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.dd00-d0ba-418f-2053" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Cabecilla en Rajadáctilo" id="e96a-066a-f19b-61a6" hidden="false" import="true" targetId="d8da-70c-5bcc-cf9e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Restrict General" id="dd05-613b-95a9-6b7f" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="930f-0ffa-d333-a1f2" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="110"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Rasgos heroicos" id="beb4-744e-1ac7-c00b" hidden="false" import="true" targetId="2d74-d974-214b-8c13" type="selectionEntryGroup"/>
+        <entryLink name="Artefactos de poder" id="94f0-5fcd-9564-836d" hidden="false" import="true" targetId="88fc-0998-590f-22f8" type="selectionEntryGroup"/>
+        <entryLink name="Sendas" id="f892-f253-bc36-fca2" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="5e8e-fe9a-8a6f-954c" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Caudillo" id="cade-9dfc-6f23-49aa" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renombre" id="2cbe-0fc2-bbdc-61fa" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Brebajes de Ghyran" id="88bc-13ac-fd76-96f0" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.6d54-625c-d063-13e2" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.b224-8c8e-ca93-9860" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.dd00-d0ba-418f-2053" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Cabecilla en Estegadón" id="d726-599f-d30f-2690" hidden="false" import="true" targetId="cd8a-43c6-6598-bd0a" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Restrict General" id="be54-b9b0-839c-e76c" hidden="false" primary="false" targetId="abcb-73d0-2b6c-4f17"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="3b8d-a22f-99f6-cda3" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="160"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Rasgos heroicos" id="6ea1-9c70-44d2-9aea" hidden="false" import="true" targetId="2d74-d974-214b-8c13" type="selectionEntryGroup"/>
+        <entryLink name="Artefactos de poder" id="2ebb-7f84-491b-d281" hidden="false" import="true" targetId="88fc-0998-590f-22f8" type="selectionEntryGroup"/>
+        <entryLink name="Sendas" id="233c-d3bd-ad75-0836" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="d195-20f5-557f-008a" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Caudillo" id="1034-0543-e6d7-95a9" hidden="false" import="true" targetId="bb28-fa4a-bf5f-f793" type="selectionEntry"/>
+        <entryLink name="Renombre" id="2c4f-0a75-946d-2ba4" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+        <entryLink name="Brebajes de Ghyran" id="459d-8559-e123-e880" hidden="false" import="true" targetId="17d6-baae-dbeb-3e2c" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifierGroups>
+        <modifierGroup type="and">
+          <conditions>
+            <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="instanceOf" value="1"/>
+          </conditions>
+          <modifiers>
+            <modifier affects="self.entries.recursive.6d54-625c-d063-13e2" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.b224-8c8e-ca93-9860" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.f92c-bd1c-c488-79c0" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+            <modifier affects="self.entries.recursive.33b4-c29b-45c8-7bf4" field="category" scope="force" type="add" value="db3a-7199-c92e-f3cf"/>
+          </modifiers>
+        </modifierGroup>
+      </modifierGroups>
+      <modifiers>
+        <modifier field="category" scope="root-entry" type="set-primary" value="d1f3-921c-b403-1106">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildForces="true" includeChildSelections="true" scope="force" shared="true" type="lessThan" value="1"/>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" includeChildSelections="true" scope="force" shared="true" type="atLeast" value="1"/>
+                <condition childId="d1f3-921c-b403-1106" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Eslizones" id="b74e-e602-b70b-c984" hidden="false" import="true" targetId="ffd6-47c8-4137-1f3a" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Non-Monster Skink" id="03ba-2ec7-8835-0ba9" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="9ab2-9bbe-cbf4-c667" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="80"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reforzado" id="45f9-9e0c-1863-51f4" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Sendas" id="e16b-2d69-312d-ea83" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="987f-0c66-a138-d4c5" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Renombre" id="d44f-a70a-722d-bedb" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Cazadores de Huanchi" id="d1b2-9808-9bc0-0d27" hidden="false" import="true" targetId="aeda-8cda-b49c-c295" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Non-Monster Skink" id="3b6e-bf40-a6ed-2442" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="bec8-0a2e-0a85-84f3" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="90"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reforzado" id="7a47-2244-07d6-d377" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Sendas" id="e0dd-a30c-99af-d3c4" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="8c20-908b-4bcc-e6f3" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Renombre" id="0495-ed71-68c3-66fe" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Jinetes de Rajadáctilo" id="40f3-b058-c0e8-b154" hidden="false" import="true" targetId="29dd-d95f-3d4a-5d4" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Skink Cavalry" id="9567-d83e-e64f-d218" hidden="false" primary="false" targetId="dd00-d0ba-418f-2053"/>
+        <categoryLink name="Non-Monster Skink" id="5d08-4f27-f9ed-8f85" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="2c38-9e54-267e-a288" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="110"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reforzado" id="622f-67bc-f5c6-626b" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Sendas" id="2871-39cb-20a5-2fe2" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="ca0f-46e7-05ee-78c5" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Renombre" id="bc4e-b0cc-de2b-e5ca" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Jinetes de Rajadáctilo" id="187f-d38d-bdce-cb2c" hidden="false" import="true" targetId="29dd-d95f-3d4a-5d4" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Undersize Unit" id="f78a-c452-0edf-bcf7" hidden="false" primary="false" targetId="c461-2ebb-5bbc-81a2"/>
+        <categoryLink name="Skink Cavalry" id="a6c1-2223-d711-766b" hidden="false" primary="false" targetId="dd00-d0ba-418f-2053"/>
+        <categoryLink name="Non-Monster Skink" id="c8e3-a705-3ac6-bda1" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="254e-e64d-08ed-20d5" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="40fc-147d-1b11-c3d3" field="selections" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="70"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Sendas" id="eeab-0141-d910-8cef" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="0c07-fb40-4f66-a864" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Renombre" id="455c-994d-ea82-91df" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="name" type="set" value="Jinetes de Rajadáctilo (2 miniaturas)"/>
+        <modifier field="40fc-147d-1b11-c3d3" type="increment" value="1">
+          <repeats>
+            <repeat childId="618f-175b-1ec1-f18d" field="selections" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Jinetes de Terradón" id="6418-b534-4372-33b4" hidden="false" import="true" targetId="66ed-4817-f929-7c3e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Skink Cavalry" id="ef28-f17d-097d-657d" hidden="false" primary="false" targetId="dd00-d0ba-418f-2053"/>
+        <categoryLink name="Non-Monster Skink" id="6aa1-6284-d994-229d" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="6221-c503-784d-3632" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="110"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reforzado" id="aa77-996d-d4ed-995b" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Sendas" id="fbe5-632c-3c46-8656" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="2865-8318-ac2e-5a0d" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Renombre" id="0783-0bf7-e539-709d" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Jinetes de Terradón" id="8211-cc1a-5463-b55d" hidden="false" import="true" targetId="66ed-4817-f929-7c3e" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Undersize Unit" id="4976-1d44-53a3-5aa3" hidden="false" primary="false" targetId="c461-2ebb-5bbc-81a2"/>
+        <categoryLink name="Skink Cavalry" id="6ad3-5498-0329-d546" hidden="false" primary="false" targetId="dd00-d0ba-418f-2053"/>
+        <categoryLink name="Non-Monster Skink" id="f504-8903-5f7c-d0c6" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="bfa6-48cb-3f65-680e" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="df6e-2f02-1235-1bb2" field="selections" scope="roster" shared="true" type="max" value="0"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="70"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Sendas" id="cdc2-998a-cad6-32cf" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="186b-49ec-2724-fbae" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Renombre" id="acd6-8f16-0a5a-bd47" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="name" type="set" value="Jinetes de Terradón (2 miniaturas)"/>
+        <modifier field="df6e-2f02-1235-1bb2" type="increment" value="1">
+          <repeats>
+            <repeat childId="5c64-36a1-f31e-e470" field="selections" repeats="1" roundUp="false" scope="roster" shared="true" value="1"/>
+          </repeats>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Asaltadores en Raptadón" id="9c9c-b55a-824e-bf75" hidden="false" import="true" targetId="4908-4322-32bb-8ee7" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Non-Monster Skink" id="538c-b4d1-75ed-8ce7" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
+        <categoryLink name="Skink Cavalry" id="f5a1-7169-3239-02d9" hidden="false" primary="false" targetId="dd00-d0ba-418f-2053"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="1c6f-2659-bd04-4984" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="120"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reforzado" id="a8e0-fab2-b51f-96ed" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Sendas" id="7d33-05fa-beda-e1b5" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="5a05-6eda-63f5-2531" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Renombre" id="8fe0-8526-7d6c-493e" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Cazadores en Raptadón" id="7cf2-7766-77e2-352b" hidden="false" import="true" targetId="dde-6a11-e8d6-ed5" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="Skink Cavalry" id="c14c-1e45-da1d-a27f" hidden="false" primary="false" targetId="dd00-d0ba-418f-2053"/>
+        <categoryLink name="Non-Monster Skink" id="cbbd-09e1-ed9b-8211" hidden="false" primary="false" targetId="33b4-c29b-45c8-7bf4"/>
+        <categoryLink name="ENVOYS OF TEPOK" id="3c44-5a91-8934-30de" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <costs>
+        <cost name="pts" typeId="points" value="130"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reforzado" id="cde5-44cf-5bc1-dc86" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Sendas" id="7ab2-127e-5c13-0c45" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="0f6a-222a-d39a-0111" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Renombre" id="702d-4c4a-0007-cc3e" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Kroxigor" id="1158-a9bc-6f6c-7e81" hidden="false" import="true" targetId="9544-33d8-1d69-2be9" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="ENVOYS OF TEPOK" id="e378-c2ca-2ffb-3b37" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="412d-3c0d-603e-92ff" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="200"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reforzado" id="803a-04a0-eab7-3f1b" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Sendas" id="1cf8-1c9e-7fd2-9a6b" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="41c3-0b8b-27b9-6b37" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Renombre" id="58ad-b614-c435-f991" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Kroxigor Prole de Guerra" id="049c-631b-2c6e-eb16" hidden="false" import="true" targetId="a2e4-77e6-9246-b9f4" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink name="ENVOYS OF TEPOK" id="3bf8-2f8f-a604-6640" hidden="false" primary="false" targetId="f7b0-a788-c4c2-e18a"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="6797-5ebf-051c-d3ad" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <costs>
+        <cost name="pts" typeId="points" value="220"/>
+      </costs>
+      <entryLinks>
+        <entryLink name="Reforzado" id="d6ca-e4cf-c55b-fdf0" hidden="false" import="true" targetId="1b37-82b8-c062-eb82" type="selectionEntry"/>
+        <entryLink name="Sendas" id="35e5-ef21-647b-e8c9" hidden="false" import="true" targetId="afc4-f07a-7fda-42fd" type="selectionEntryGroup"/>
+        <entryLink name="Heridas de batalla + cicatrices" id="8f4b-0b1a-f981-f9bd" hidden="false" import="true" targetId="7dba-c382-b695-cdd1" type="selectionEntryGroup"/>
+        <entryLink name="Renombre" id="43f5-71ee-de39-77ff" hidden="false" import="true" targetId="e7d5-5062-46d5-38dd" type="selectionEntry"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="points" type="multiply" value="2">
+          <conditions>
+            <condition childId="1b37-82b8-c062-eb82" field="selections" scope="self" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+        <modifier field="hidden" type="set" value="true">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="376a-6b97-8699-dd59" field="selections" scope="ancestor" shared="true" type="instanceOf" value="1"/>
+                <condition childId="db3a-7199-c92e-f3cf" field="selections" scope="self" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+    </entryLink>
+    <entryLink name="Rasgos de batalla: Enviados de Tepok" id="5e8c-e05b-a3b8-6890" hidden="false" import="true" targetId="6541-811a-33fc-edac" type="selectionEntry">
+      <constraints>
+        <constraint id="0656-c3b6-7e8e-e393" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+    </entryLink>
+  </entryLinks>
+  <selectionEntries>
+    <selectionEntry name="Saber de plegarias" id="e7d6-763b-2adb-0e20" defaultAmount="1" hidden="true" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Army Composition" id="fbf1-a77b-d705-ca10" hidden="false" primary="true" targetId="ac97-b27c-7e35-7ab9"/>
+      </categoryLinks>
+      <constraints>
+        <constraint id="8de6-7ae4-a295-c1d4" field="selections" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="11fe-196a-77e8-da4d" field="selections" scope="self" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Saberes de plegarias" id="8424-4eb7-5e47-faf7" collective="false" flatten="true" hidden="false" import="true" targetId="8a65-43f7-ccf0-9a96" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="any" field="de92-2099-fbf7-a156" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </selectionEntry>
+  </selectionEntries>
+  <sharedSelectionEntries>
+    <selectionEntry name="Rasgos de batalla: Enviados de Tepok" id="6541-811a-33fc-edac" hidden="false" import="true" type="upgrade">
+      <categoryLinks>
+        <categoryLink name="Reference" id="7639-d3a7-d2f5-4841" hidden="false" primary="true" targetId="3360-1158-e879-9606"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Fatalidad presagiada" id="f5f6-9e4c-da01-a857" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">**Tetaxi el Bendecido** está **profetizando la fatalidad**.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Prevenir la llegada de la oscuridad" id="f69b-d633-3b1b-1f8b" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Mientras una unidad amiga esté **profetizando la fatalidad**:
+• Suma 1 a sus tiradas de cántico.
+• Suma 1 a sus tiradas de correr.
+• Sus armas de combate (incluidas las armas **Compañero**) tienen **Crítico (herida automática)**.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="La ira de Tepok" id="152b-c010-6dac-52f9" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Siempre que hagas una tirada de cántico de 1 sin modificar para un **^^Envoys of Tepok Priest^^** amigo, tras resolver esa habilidad cada otra unidad **^^Envoys of Tepok Eslizón^^** amiga completamente a 12" o menos de ese **^^Priest^^** y que no esté trabada puede moverse hasta 1D6". Esas unidades no pueden terminar ese movimiento trabadas y deben terminarlo más lejos de ese **^^Priest^^** de lo que estaban antes.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Histeria creciente" id="1a5a-557f-5eba-c157" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Una vez por turno (ejército), final de cualquier turno</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Por cada unidad amiga que esté **profetizando la fatalidad**, puedes tomar como blanco otra unidad **^^Envoys of Tepok Eslizón^^** amiga a 3" o menos de ella.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Haz una tirada de **murmullos nerviosos** de 1D6 por cada blanco. Con 4+, ese blanco está **profetizando la fatalidad** durante el resto de la batalla.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+    </selectionEntry>
+  </sharedSelectionEntries>
+  <sharedSelectionEntryGroups>
+    <selectionEntryGroup name="Artefactos de poder" id="88fc-0998-590f-22f8" hidden="false">
+      <constraints>
+        <constraint id="5a0b-3fa8-44c5-b2aa" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="fcb8-6b9c-675a-723c" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Artefactos de poder" id="a91e-ca60-329b-35da" hidden="false" import="true" targetId="e1b2-cedf-56a5-6bb1" type="selectionEntryGroup"/>
+        <entryLink name="Artefactos de poder" id="5a3c-d7c8-d6f1-bf1c" hidden="false" import="true" targetId="d563-838a-a901-097e" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="5a0b-3fa8-44c5-b2aa" type="set" value="-1">
+          <conditions>
+            <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Artefactos de poder: Enviados de Tepok" id="14a9-15b7-f00a-5cc9" hidden="false">
+          <rules>
+            <rule name="Restricciones de mejoras" id="f084-41b9-fd36-46b9" hidden="true">
+              <description>solo **^^Hero^^**</description>
+            </rule>
+          </rules>
+          <selectionEntries>
+            <selectionEntry name="Yelmo de hoja estelar" id="474a-7ceb-d4a2-446d" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="d2c6-7566-f77e-5ec3" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Yelmo de hoja estelar" id="4f89-8639-8cdb-37f3" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+                  <attributes>
+                    <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+                    <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+                    <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                  </attributes>
+                  <characteristics>
+                    <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+                    <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Suma 1 a las tiradas de **murmullos nerviosos** de los blancos de la habilidad "Histeria creciente" mientras estén completamente a 12" o menos de esta unidad y sean visibles para ella.</characteristic>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Rasgos heroicos" id="2d74-d974-214b-8c13" hidden="false">
+      <constraints>
+        <constraint id="5143-16c9-8287-84ca" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+        <constraint id="80b6-df92-aed7-e216" field="selections" scope="root-entry" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Rasgos heroicos" id="b2b4-5621-fff0-d479" hidden="false" import="true" targetId="c437-e34c-5e1c-95e6" type="selectionEntryGroup"/>
+        <entryLink name="Rasgos heroicos" id="3576-5213-7c5f-a8aa" hidden="false" import="true" targetId="59df-5a5c-f4ee-ab6e" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="5143-16c9-8287-84ca" type="set" value="-1">
+          <conditions>
+            <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <selectionEntryGroups>
+        <selectionEntryGroup name="Rasgos heroicos: Enviados de Tepok" id="54df-6308-629c-ccb9" hidden="false">
+          <rules>
+            <rule name="Restricciones de mejoras" id="3e25-9cd9-0c2a-8260" hidden="true">
+              <description>solo **^^Hero^^**</description>
+            </rule>
+          </rules>
+          <selectionEntries>
+            <selectionEntry name="Favorecido por Tepok" id="4fce-3607-a8c9-215b" hidden="false" import="true" type="upgrade">
+              <constraints>
+                <constraint id="bfe3-b80e-bbed-b09d" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+              </constraints>
+              <profiles>
+                <profile name="Favorecido por Tepok" id="531a-3bff-6f7e-16a2" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+                  <attributes>
+                    <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+                    <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+                    <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+                  </attributes>
+                  <characteristics>
+                    <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Una vez por turno, Reacción: Declaraste una habilidad **^^Prayer^^** para un **^^Envoys of Tepok Priest^^** amigo a 3" o menos de esta unidad</characteristic>
+                    <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+                    <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Puedes repetir la tirada de cántico de esa habilidad.</characteristic>
+                    <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+                    <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+                  </characteristics>
+                </profile>
+              </profiles>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Heridas de batalla + cicatrices" id="7dba-c382-b695-cdd1" collapsible="true" hidden="true">
+      <entryLinks>
+        <entryLink name="Cicatrices de batalla de la Costa Devastada" id="4580-9476-3e16-4445" flatten="true" hidden="false" import="true" targetId="5559-80df-ba01-66a7" type="selectionEntryGroup"/>
+        <entryLink name="Cicatrices de batalla de las Tierras Salvajes Corruptas" id="4da3-b831-ed9c-50d0" hidden="false" import="true" targetId="374e-3b5e-1810-b56a" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditionGroups>
+            <conditionGroup type="and">
+              <conditions>
+                <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+                <condition childId="1bed-ddb5-0c50-16d2" field="selections" includeChildSelections="true" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </conditionGroup>
+          </conditionGroups>
+        </modifier>
+      </modifiers>
+      <selectionEntries>
+        <selectionEntry name="Heridas de batalla" id="075b-4961-ba6f-6a50" hidden="false" import="true" type="upgrade"/>
+        <selectionEntry name="Agotado" id="5b8a-3e98-a83e-5e5a" hidden="true" import="true" type="upgrade">
+          <constraints>
+            <constraint id="cf74-d51a-89ce-e81a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifiers>
+            <modifier field="hidden" type="set" value="false">
+              <conditions>
+                <condition childId="6e72-1656-d554-528a" field="selections" scope="root-entry" shared="true" type="instanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Sendas" id="afc4-f07a-7fda-42fd" hidden="true">
+      <constraints>
+        <constraint id="00dd-ef61-4a23-d3d7" field="selections" scope="parent" shared="true" type="max" value="1"/>
+      </constraints>
+      <entryLinks>
+        <entryLink name="Sendas de la Costa Devastada" id="d977-3f6a-9709-3e71" flatten="true" hidden="false" import="true" targetId="7bae-23cb-3977-3ece" type="selectionEntryGroup"/>
+        <entryLink name="Sendas" id="9954-f2dd-09ca-ef9d" hidden="false" import="true" targetId="72b1-d243-82e5-278b" type="selectionEntryGroup"/>
+        <entryLink name="Sendas de ascensión" id="9409-b5a0-3897-2fc3" flatten="true" hidden="false" import="true" targetId="9b2e-ad88-381f-5c49" type="selectionEntryGroup"/>
+        <entryLink name="Sendas de las Tierras Salvajes Corruptas" id="063d-9afc-d529-5da4" hidden="false" import="true" targetId="3f1b-26c1-aa71-73f8" type="selectionEntryGroup"/>
+      </entryLinks>
+      <modifiers>
+        <modifier field="hidden" type="set" value="false">
+          <conditions>
+            <condition childId="any" field="e63c-79ff-93ba-c5eb" includeChildForces="true" includeChildSelections="true" scope="roster" shared="true" type="atLeast" value="1"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Saberes de plegarias" id="8a65-43f7-ccf0-9a96" flatten="true" hidden="false">
+      <constraints>
+        <constraint id="fb19-6320-5d0f-e861" field="selections" includeChildSelections="true" scope="roster" shared="true" type="max" value="1"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry name="Plegarias de los Enviados" id="2838-3608-53dd-40aa" defaultAmount="1" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="37cc-8a7f-4a74-35ad" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Plegarias de los Enviados" id="e85c-b05c-7aed-ddc2" hidden="false" import="true" targetId="4526-f9ef-4ddf-48dd" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+  </sharedSelectionEntryGroups>
+</catalogue>

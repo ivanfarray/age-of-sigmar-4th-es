@@ -1,4 +1,27 @@
-# Estado de la traducción — 11 de noviembre de 2026
+# Estado de la traducción — 11 de diciembre de 2026
+
+## Battletome: Seraphon (diciembre de 2026)
+
+BSData ya no publica el repositorio original, así que el nuevo battletome de
+Serafones y sus perfiles de batalla de noviembre de 2026 se han transcrito a
+mano desde el libro en español y el PDF oficial de puntos:
+
+- Hojas de unidad nuevas para todas las unidades del libro, con sus atributos,
+  armas y habilidades. Nueva unidad: Tetaxi el Bendecido, Profeta de Tepok.
+- Los Cazadores de Huanchi pasan a ser una sola unidad; desaparece la versión
+  con cerbatanas.
+- Rasgos de batalla nuevos (el Gran Plan y los asterismos), formaciones
+  Golpetrueno, Colmillorradiante, Golpesombra y Plumaveloz, rasgos heroicos,
+  artefactos, Saber de la Manipulación Celestial y el nuevo saber de plegarias
+  Plegarias a los Ancestrales. Ingenio Reinoformador actualizado.
+- Nuevo Ejército de Renombre: `Seraphon - Envoys of Tepok.cat`.
+- Puntos del PDF de noviembre de 2026.
+- Los textos en español son los del libro oficial y los nombres siguen su
+  nomenclatura. Los nombres compartidos con otros ejércitos (por ejemplo,
+  «Daños de batalla») conservan la traducción común.
+
+Pendiente: los Regimientos de Renombre «Los Cuernos de Quetzl» y «El Faro de
+Zhanuax», porque aún no tenemos sus puntos.
 
 ## Sincronización con BSData
 
@@ -264,7 +287,7 @@ tras completar y verificar cada ejército.
 | Kruleboyz - Murkvast Menagerie.cat | 12 | 0 |
 | Kruleboyz.cat | 55 | 1 |
 | Legions of Nagash [LEGENDS].cat | 21 | 0 |
-| Lores.cat | 776 | 0 |
+| Lores.cat | 790 | 0 |
 | Lumineth Realm-lords - Aelementiri Conclave.cat | 17 | 0 |
 | Lumineth Realm-lords - Library.cat | 215 | 0 |
 | Lumineth Realm-lords - Vanari Paragons.cat | 21 | 0 |
@@ -295,8 +318,9 @@ tras completar y verificar cada ejército.
 | Path to Glory - Blighted Wilds.cat | 277 | 0 |
 | Path to Glory - Ravaged Coast.cat | 218 | 0 |
 | Regiments of Renown.cat | 328 | 0 |
-| Seraphon - Library.cat | 150 | 0 |
-| Seraphon.cat | 53 | 0 |
+| Seraphon - Envoys of Tepok.cat | 10 | 0 |
+| Seraphon - Library.cat | 166 | 0 |
+| Seraphon.cat | 64 | 0 |
 | Skaven - Library.cat | 290 | 4 |
 | Skaven - Thanquol's Mutated Menagerie.cat | 16 | 0 |
 | Skaven - The Great-grand Gnawhorde.cat | 13 | 0 |
