@@ -14353,6 +14353,152 @@ Las unidades **^^Cosechahuesos Ossiarch^^** amigas pueden verse afectadas por es
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup name="Maquinarias eterforjadas (Azote de Aqshy)" id="141a-4fb3-1617-c454" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Péndulo del vacío etéreo (Azote de Aqshy)" id="7a52-a1ca-c75b-b58d" hidden="false" import="true" targetId="8c38-13f9-9020-e3a0" type="selectionEntry">
+          <constraints>
+            <constraint id="81ce-2906-adb6-589b" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="baac-0c55-06f5-8887" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="ce20-f5ae-95cb-4c13" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="baac-0c55-06f5-8887" type="set" value="0"/>
+                <modifier field="81ce-2906-adb6-589b" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Engranajes cronománticos (Azote de Aqshy)" id="d546-3df7-4e0f-bf89" hidden="false" import="true" targetId="4e19-60b4-5b00-b588" type="selectionEntry">
+          <constraints>
+            <constraint id="3ca1-c346-c750-04c1" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b134-5f52-146c-2ebb" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="b869-cff0-4162-a58f" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="3ca1-c346-c750-04c1" type="set" value="0"/>
+                <modifier field="b134-5f52-146c-2ebb" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Espadas de azogue (Azote de Aqshy)" id="0749-cb38-c5af-bfd8" hidden="false" import="true" targetId="1a86-d92f-e69d-aee1" type="selectionEntry">
+          <constraints>
+            <constraint id="cffa-55db-568d-6d43" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="f773-4c75-2d69-c218" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="9fc5-ea12-b85e-f830" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="cffa-55db-568d-6d43" type="set" value="0"/>
+                <modifier field="f773-4c75-2d69-c218" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Invocar: Péndulo del vacío etéreo" id="ce20-f5ae-95cb-4c13" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="3b57-c004-eebc-4cbb" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="6582-5070-c89a-26cf" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="6582-5070-c89a-26cf" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Péndulo del vacío etéreo" id="49c8-cc82-ba77-7e19" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Elige un **^^Wizard^^** amigo para lanzar este hechizo; después, haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Si hay un **Péndulo del vacío etéreo** amigo visible totalmente a 12" o menos de esta unidad que no esté en combate con una unidad enemiga, puedes girar ese **Péndulo del vacío etéreo** amigo sobre su punto central para que mire en una nueva dirección. No puede terminar ese giro en combate con una unidad enemiga.
+Si no hay un **Péndulo del vacío etéreo** amigo en el campo de batalla, coloca un **Péndulo del vacío etéreo** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Engranajes cronománticos" id="b869-cff0-4162-a58f" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="48d4-1f5b-ee7d-1f90" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="46df-c38c-3bc0-d6e7" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="46df-c38c-3bc0-d6e7" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Engranajes cronománticos" id="15d0-11e8-3a87-0551" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Elige un **^^Wizard^^** amigo para lanzar este hechizo; después, haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Si no hay unos **Engranajes cronománticos** amigos en el campo de batalla, coloca unos **Engranajes cronománticos** totalmente a 12" o menos del lanzador y visibles para él.
+Si hay unos **Engranajes cronománticos** amigos visibles totalmente a 12" o menos de esta unidad, pueden usar su habilidad &apos;Mecanismos del tiempo&apos;, pero deben elegir a esta unidad como **fulcro** aunque no esté a 6" o menos de ellos.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Espadas de azogue" id="9fc5-ea12-b85e-f830" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="bba5-f1fe-68d4-66b7" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="3453-6dbe-a90c-1b0f" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="3453-6dbe-a90c-1b0f" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Espadas de azogue" id="240f-99d6-ef9b-5a46" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay unas **Espadas de azogue** amigas en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca unas **Espadas de azogue** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
     <selectionEntryGroup name="Poder prohibido" id="b514-45c2-5440-b84d" hidden="false">
       <entryLinks>
         <entryLink name="Espectro del horror" id="7390-46b7-8332-b2a4" hidden="false" import="true" targetId="f935-2383-94ba-3be2" type="selectionEntry">
@@ -14543,6 +14689,198 @@ Las unidades **^^Cosechahuesos Ossiarch^^** amigas pueden verse afectadas por es
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup name="Poder prohibido (Azote de Aqshy)" id="4bed-1297-8f30-e98d" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Espectro del horror (Azote de Aqshy)" id="d8f6-f21d-6b02-3546" hidden="false" import="true" targetId="13d2-41af-5f67-0a7f" type="selectionEntry">
+          <constraints>
+            <constraint id="ab5c-8c57-a22e-2ca9" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="271b-9dd0-4aa5-6fd6" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="ebf4-5e82-4a42-968a" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="ab5c-8c57-a22e-2ca9" type="set" value="0"/>
+                <modifier field="271b-9dd0-4aa5-6fd6" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Lauchon el Buscador de Almas (Azote de Aqshy)" id="467e-aa01-3109-2e99" hidden="false" import="true" targetId="1fb3-85c9-f99f-4a57" type="selectionEntry">
+          <constraints>
+            <constraint id="d1f0-4803-6b0e-37c8" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="798f-637a-acc2-b763" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="351d-2e7d-aad2-5fb8" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="d1f0-4803-6b0e-37c8" type="set" value="0"/>
+                <modifier field="798f-637a-acc2-b763" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Fragmentos de Valagharr (Azote de Aqshy)" id="7aa5-c647-7d5c-7505" hidden="false" import="true" targetId="3c58-efc3-763b-0cff" type="selectionEntry">
+          <constraints>
+            <constraint id="31fd-9e99-25f8-6d42" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="a0ed-d20f-300e-8e32" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="1455-ac2b-4251-cd4c" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="31fd-9e99-25f8-6d42" type="set" value="0"/>
+                <modifier field="a0ed-d20f-300e-8e32" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Puente del grito de las almas (Azote de Aqshy)" id="6dfa-dc8e-8499-bd81" hidden="false" import="true" targetId="7b79-ab99-0f37-3620" type="selectionEntry">
+          <constraints>
+            <constraint id="4784-b739-5feb-d0a2" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="cb21-8775-5d06-ee5b" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="d267-7a37-aea3-5515" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="4784-b739-5feb-d0a2" type="set" value="0"/>
+                <modifier field="cb21-8775-5d06-ee5b" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Invocar: Espectro del horror" id="ebf4-5e82-4a42-968a" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="b3b0-32ce-8e29-56ab" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="aaf2-5e91-df58-c005" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="aaf2-5e91-df58-c005" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Espectro del horror" id="9b75-ac61-28e3-e2a0" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay un **Espectro del horror** amigo en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca un **Espectro del horror** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Lauchon el Buscador de Almas" id="351d-2e7d-aad2-5fb8" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="affb-ed5f-9fb0-a2bc" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="0aa4-9137-4c5c-4725" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="0aa4-9137-4c5c-4725" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Lauchon el Buscador de Almas" id="d3c9-0e87-1658-c7bd" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay un **Lauchon el Buscador de Almas** amigo en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca a **Lauchon el Buscador de Almas** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Fragmentos de Valagharr" id="1455-ac2b-4251-cd4c" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="5584-ab04-92d4-0a7e" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="6994-ae41-c218-7ab5" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="6994-ae41-c218-7ab5" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Fragmentos de Valagharr" id="19ca-1f2f-5347-2c4f" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Elige un **^^Wizard^^** amigo para lanzar este hechizo; después, haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Si hay una parte de unos **Fragmentos de Valagharr** amigos visible totalmente a 18" o menos de esta unidad que no esté dentro del alcance de combate de una unidad enemiga, puedes retirar esa parte y volver a colocarla en el campo de batalla a más de 9" de la otra parte, pero totalmente a 18" o menos de ella.
+Si no hay unos **Fragmentos de Valagharr** amigos en el campo de batalla, coloca unos **Fragmentos de Valagharr** totalmente a 18" o menos del lanzador y visibles para él.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Puente del grito de las almas" id="d267-7a37-aea3-5515" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="152f-7548-12f1-9820" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="7ece-c062-c995-c165" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="7ece-c062-c995-c165" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Puente del grito de las almas" id="05c7-2ea4-2b16-2e24" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Elige un **^^Wizard^^** amigo para lanzar este hechizo; después, haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Si hay un **Puente del grito de las almas** amigo en el campo de batalla, retira 1 parte de ese **Puente del grito de las almas** y vuelve a colocarla en el campo de batalla totalmente a 18" o menos del lanzador, visible para él y a más de 9" de la otra parte de ese **Puente del grito de las almas** amigo.
+Si no hay un **Puente del grito de las almas** amigo en el campo de batalla, coloca un **Puente del grito de las almas** totalmente a 18" o menos del lanzador y visible para él.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
     <selectionEntryGroup name="Encarnación Krondspine" id="a7b0-4a3f-1bf9-d6cf" hidden="false">
       <entryLinks>
         <entryLink name="Encarnación Krondspine de Ghur" id="2585-f5a3-dadd-2b91" hidden="false" import="true" targetId="4ba0-e87-36e0-db58" type="selectionEntry">
@@ -14595,6 +14933,58 @@ Las unidades **^^Cosechahuesos Ossiarch^^** amigas pueden verse afectadas por es
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup name="Encarnación Krondspine (Azote de Aqshy)" id="67b5-f4da-b6bd-0309" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Encarnación Krondspine de Ghur (Azote de Aqshy)" id="e584-c141-2753-3d67" hidden="false" import="true" targetId="d7aa-24a8-8c31-7c8e" type="selectionEntry">
+          <constraints>
+            <constraint id="ea59-f1f6-fdb6-475f" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="49ac-4103-d2cd-c658" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="f081-cff6-cf76-0cf6" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="ea59-f1f6-fdb6-475f" type="set" value="0"/>
+                <modifier field="49ac-4103-d2cd-c658" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Invocar: Encarnación Krondspine de Ghur" id="f081-cff6-cf76-0cf6" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="c3e6-0422-eae2-68d8" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="1776-e168-08af-efd4" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="1776-e168-08af-efd4" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Encarnación Krondspine de Ghur" id="e22e-d47e-4e88-10ac" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay una **Encarnación Krondspine de Ghur** amiga en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca una **Encarnación Krondspine de Ghur** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
     <selectionEntryGroup name="Saberes de manifestaciones" id="748f-5d65-2d45-95c5" flatten="true" hidden="false">
       <selectionEntries>
         <selectionEntry name="Maquinarias eterforjadas" id="db7f-2a40-6ebc-907b" hidden="false" import="true" type="upgrade">
@@ -14603,6 +14993,14 @@ Las unidades **^^Cosechahuesos Ossiarch^^** amigas pueden verse afectadas por es
           </constraints>
           <entryLinks>
             <entryLink name="Maquinarias eterforjadas" id="5a00-b1a3-a238-ea29" hidden="false" import="true" targetId="3418-2751-2ef4-82e8" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Maquinarias eterforjadas (Azote de Aqshy)" id="d6a8-ea47-9678-1b72" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="d48d-14dc-40cf-ea75" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Maquinarias eterforjadas (Azote de Aqshy)" id="f940-639a-75c8-e7c4" hidden="false" import="true" targetId="141a-4fb3-1617-c454" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
         <selectionEntry name="Poder prohibido" id="9fd2-a506-6462-a6c8" hidden="false" import="true" type="upgrade">
@@ -14619,12 +15017,34 @@ Las unidades **^^Cosechahuesos Ossiarch^^** amigas pueden verse afectadas por es
             <entryLink name="Poder prohibido" id="158b-3b42-c2a4-4f1d" hidden="false" import="true" targetId="b514-45c2-5440-b84d" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
+        <selectionEntry name="Poder prohibido (Azote de Aqshy)" id="2fe6-9644-eabb-7223" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="ab77-b45b-e601-03a8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="20"/>
+            <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
+            <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
+            <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Poder prohibido (Azote de Aqshy)" id="1bf7-7218-3a91-59b7" hidden="false" import="true" targetId="4bed-1297-8f30-e98d" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
         <selectionEntry name="Encarnación Krondspine" id="93f1-1e9f-b52b-ff3c" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="785c-b8ec-1115-9c36" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
             <entryLink name="Encarnación Krondspine" id="12a5-7ec7-75c3-2cef" hidden="false" import="true" targetId="a7b0-4a3f-1bf9-d6cf" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Encarnación Krondspine (Azote de Aqshy)" id="859d-300a-5a86-8a07" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="a069-8dfb-5e81-5613" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Encarnación Krondspine (Azote de Aqshy)" id="c42b-3a9e-027b-08d4" hidden="false" import="true" targetId="67b5-f4da-b6bd-0309" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
         <selectionEntry name="Conjuración mórbida" id="b4d2-4178-ff43-a44b" hidden="false" import="true" type="upgrade">
@@ -14641,12 +15061,34 @@ Las unidades **^^Cosechahuesos Ossiarch^^** amigas pueden verse afectadas por es
             <entryLink name="Conjuración mórbida" id="f4a8-67aa-ff37-266e" hidden="false" import="true" targetId="e422-604d-4aea-ea7a" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
+        <selectionEntry name="Conjuración mórbida (Azote de Aqshy)" id="37ff-fcbc-d5d2-3b7d" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="7c92-50af-6c7f-9d7e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="20"/>
+            <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
+            <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
+            <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Conjuración mórbida (Azote de Aqshy)" id="b8b7-87e6-73b4-71b8" hidden="false" import="true" targetId="428f-7765-ec47-e3da" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
         <selectionEntry name="Hechicerías crepusculares" id="83f1-e447-c26-c5c" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="2d6b-ac10-56d-dd2d" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
             <entryLink name="Hechicerías crepusculares" id="e419-d78e-c334-2227" hidden="false" import="true" targetId="7a8c-65b7-0291-f144" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Hechicerías crepusculares (Azote de Aqshy)" id="abfd-4fd1-db90-a629" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="c35a-42f6-940e-edfc" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Hechicerías crepusculares (Azote de Aqshy)" id="7a58-84a8-9ee7-914e" hidden="false" import="true" targetId="1c88-552c-11a5-bd3f" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
         <selectionEntry name="Energía primigenia" id="7217-5951-aaf0-47e8" hidden="false" import="true" type="upgrade">
@@ -14661,6 +15103,20 @@ Las unidades **^^Cosechahuesos Ossiarch^^** amigas pueden verse afectadas por es
           </costs>
           <entryLinks>
             <entryLink name="Energía primigenia" id="933f-cdcd-c612-fb89" hidden="false" import="true" targetId="36b3-9761-dee2-bc1d" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+      <selectionEntry name="Energía primigenia (Azote de Aqshy)" id="daf1-b10a-9ce6-a689" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="823f-0418-c6f3-b395" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="10"/>
+            <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
+            <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
+            <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Energía primigenia (Azote de Aqshy)" id="c263-05db-0970-11ec" hidden="false" import="true" targetId="c8da-e930-2a07-ead1" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
       </selectionEntries>
@@ -14855,6 +15311,196 @@ Las unidades **^^Cosechahuesos Ossiarch^^** amigas pueden verse afectadas por es
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup name="Conjuración mórbida (Azote de Aqshy)" id="428f-7765-ec47-e3da" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Remolino malévolo (Azote de Aqshy)" id="71f4-0a48-64b5-c0c0" hidden="false" import="true" targetId="4ee5-0e9d-0c07-544b" type="selectionEntry">
+          <constraints>
+            <constraint id="9bc5-26c5-3dae-d682" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9be4-87ff-d9d9-910a" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="e6c1-7b96-f0a5-5a9a" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="9bc5-26c5-3dae-d682" type="set" value="0"/>
+                <modifier field="9be4-87ff-d9d9-910a" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Sol púrpura de Shyish (Azote de Aqshy)" id="a725-b7ca-e0c0-a90e" hidden="false" import="true" targetId="4eb3-99e0-e880-4018" type="selectionEntry">
+          <constraints>
+            <constraint id="0425-152c-7e8b-9b17" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="d301-4e76-c1a2-dcf5" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="d1d8-8207-7023-83bf" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="0425-152c-7e8b-9b17" type="set" value="0"/>
+                <modifier field="d301-4e76-c1a2-dcf5" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Grilletes atrapaalmas (Azote de Aqshy)" id="645f-7f78-c2e6-79c1" hidden="false" import="true" targetId="dc11-81af-e1a7-cb56" type="selectionEntry">
+          <constraints>
+            <constraint id="751b-cdf5-49c4-3fdd" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="85ab-4bd6-c862-96ce" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="e936-3522-de47-d97f" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="751b-cdf5-49c4-3fdd" type="set" value="0"/>
+                <modifier field="85ab-4bd6-c862-96ce" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Marea sepulcral asfixiante (Azote de Aqshy)" id="c036-f6a4-3db1-de9a" hidden="false" import="true" targetId="a570-1b80-4a14-e1a9" type="selectionEntry">
+          <constraints>
+            <constraint id="938a-da23-7031-0912" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="40b3-fa92-8896-01ad" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="c0ec-ea7f-58a3-28d7" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="938a-da23-7031-0912" type="set" value="0"/>
+                <modifier field="40b3-fa92-8896-01ad" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Invocar: Sol púrpura de Shyish" id="d1d8-8207-7023-83bf" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="36b0-2dc6-cf77-d3c4" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="061f-9c63-537b-42ce" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="061f-9c63-537b-42ce" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Sol púrpura de Shyish" id="5a13-32d8-faf6-3c4a" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">8</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay un **Sol púrpura de Shyish** amigo en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca un **Sol púrpura de Shyish** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Remolino malévolo" id="e6c1-7b96-f0a5-5a9a" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="2529-f035-f314-4707" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="cf93-a9d2-3ec8-400b" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="cf93-a9d2-3ec8-400b" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Remolino malévolo" id="1626-7ce9-7775-97d3" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay un **Remolino malévolo** amigo en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca un **Remolino malévolo** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Grilletes atrapaalmas" id="e936-3522-de47-d97f" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="e941-19ce-41e4-a7ce" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="5e4a-1f69-e3ab-8807" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="5e4a-1f69-e3ab-8807" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Grilletes atrapaalmas" id="1567-71ff-5949-c971" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay unos **Grilletes atrapaalmas** amigos en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca unos **Grilletes atrapaalmas** totalmente a 18" o menos del lanzador y visible para él.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Marea sepulcral asfixiante" id="c0ec-ea7f-58a3-28d7" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="7010-c54d-6c3f-1dd5" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="a9cf-8a14-1dd6-da82" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="a9cf-8a14-1dd6-da82" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Marea sepulcral asfixiante" id="c5d3-8069-1ef6-75c1" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay una **Marea sepulcral asfixiante** amiga en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca una **Marea sepulcral asfixiante** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
     <selectionEntryGroup name="Energía primigenia" id="36b3-9761-dee2-bc1d" hidden="false">
       <entryLinks>
         <entryLink name="Enjambre vital esmeralda" id="3268-17dd-d7e9-5180" hidden="false" import="true" targetId="3071-fc11-4eb8-bbcc" type="selectionEntry">
@@ -14992,6 +15638,150 @@ Las unidades **^^Cosechahuesos Ossiarch^^** amigas pueden verse afectadas por es
                 <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
                 <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay un hechizo permanente **Mandíbulas Rechinantes de Ravenak** amigo en el campo de batalla, elige un **^^Wizard^^** amigo para lanzar este hechizo; después, haz una tirada de lanzamiento de 2D6.</characteristic>
                 <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca un hechizo permanente **Mandíbulas Rechinantes de Ravenak** totalmente a 12" o menos del lanzador, visible para el lanzador y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Energía primigenia (Azote de Aqshy)" id="c8da-e930-2a07-ead1" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Enjambre vital esmeralda (Azote de Aqshy)" id="4bd8-44d0-4434-9c21" hidden="false" import="true" targetId="9a90-0a59-ba9b-1164" type="selectionEntry">
+          <constraints>
+            <constraint id="8486-9582-afee-540d" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1436-8af9-1b61-8852" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="fe81-b53b-3a1a-d6a7" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="8486-9582-afee-540d" type="set" value="0"/>
+                <modifier field="1436-8af9-1b61-8852" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Mandíbulas Rechinantes de Ravenak (Azote de Aqshy)" id="a7a5-71f7-3885-9b31" hidden="false" import="true" targetId="613c-70f2-48dc-ca45" type="selectionEntry">
+          <constraints>
+            <constraint id="2c1c-35e5-925d-28ab" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="55c3-afd9-d470-69b1" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="2ffd-04c5-05ec-41dc" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="2c1c-35e5-925d-28ab" type="set" value="0"/>
+                <modifier field="55c3-afd9-d470-69b1" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="La Cabeza Ardiente (Azote de Aqshy)" id="872d-3748-9e19-b0b0" hidden="false" import="true" targetId="6e3b-5b81-d13f-cdec" type="selectionEntry">
+          <constraints>
+            <constraint id="0093-413a-383e-904f" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b39f-b567-b7ea-3fdb" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="2117-393f-ea92-a372" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="0093-413a-383e-904f" type="set" value="0"/>
+                <modifier field="b39f-b567-b7ea-3fdb" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Invocar: La Cabeza Ardiente" id="2117-393f-ea92-a372" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="5c05-6ff1-dec8-6b5d" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="e02e-605c-ad82-6851" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="e02e-605c-ad82-6851" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: La Cabeza Ardiente" id="bd77-7e6d-514b-fd2a" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">5</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay una **Cabeza Ardiente** amiga en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca una **Cabeza Ardiente** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Enjambre vital esmeralda" id="fe81-b53b-3a1a-d6a7" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="9145-d48e-4db1-52b5" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="8c66-cd46-a922-5a60" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="8c66-cd46-a922-5a60" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Enjambre vital esmeralda" id="d0be-e4b9-38ed-eecd" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay un **Enjambre vital esmeralda** amigo en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca un **Enjambre vital esmeralda** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Mandíbulas Rechinantes de Ravenak" id="2ffd-04c5-05ec-41dc" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="dbb7-4d49-9cd3-0548" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="67f6-58b3-9d38-a207" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="67f6-58b3-9d38-a207" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Mandíbulas Rechinantes de Ravenak" id="4772-54ee-8007-67ff" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay unas **Mandíbulas Rechinantes de Ravenak** amigas en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca unas **Mandíbulas Rechinantes de Ravenak** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
                 <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
               </characteristics>
             </profile>
@@ -15137,6 +15927,151 @@ Las unidades **^^Cosechahuesos Ossiarch^^** amigas pueden verse afectadas por es
                 <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay un hechizo permanente **Portal de hechizos umbrío** amigo en el campo de batalla, elige un **^^Wizard^^** amigo para lanzar este hechizo; después, haz una tirada de lanzamiento de 2D6.</characteristic>
                 <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca un **Portal de hechizos umbrío** totalmente a 18" o menos del lanzador y visible para él.
 Un **Portal de hechizos umbrío** tiene 2 partes que deben colocarse a 9" o menos entre sí.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Hechicerías crepusculares (Azote de Aqshy)" id="1c88-552c-11a5-bd3f" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Gemínidas de Uhl-Gysh (Azote de Aqshy)" id="5be7-1440-eae0-518b" hidden="false" import="true" targetId="80e9-597d-0311-d8a7" type="selectionEntry">
+          <constraints>
+            <constraint id="53e3-4e08-133b-44ca" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3593-c8c3-8d5f-6e71" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="8f16-5cec-18ef-2b75" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="53e3-4e08-133b-44ca" type="set" value="0"/>
+                <modifier field="3593-c8c3-8d5f-6e71" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Empalizada prismática (Azote de Aqshy)" id="0fa1-fbef-e997-b7bc" hidden="false" import="true" targetId="98cd-99ad-9104-70bf" type="selectionEntry">
+          <constraints>
+            <constraint id="4641-1836-61e2-d0b4" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="4579-18fd-737a-60a6" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="2863-a28c-0920-4e71" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="4641-1836-61e2-d0b4" type="set" value="0"/>
+                <modifier field="4579-18fd-737a-60a6" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Portal de hechizos umbrío (Azote de Aqshy)" id="18f2-9672-4f42-e505" hidden="false" import="true" targetId="68b1-d48c-73d5-1c8c" type="selectionEntry">
+          <constraints>
+            <constraint id="40e6-747e-a9b3-14ac" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e0b1-0434-ad52-8e75" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="00bb-b2b2-cd01-c68c" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="40e6-747e-a9b3-14ac" type="set" value="0"/>
+                <modifier field="e0b1-0434-ad52-8e75" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Invocar: Gemínidas de Uhl-Gysh" id="8f16-5cec-18ef-2b75" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="5054-a355-260c-baff" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="c70f-0a7f-627c-2dbc" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="c70f-0a7f-627c-2dbc" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Gemínidas de Uhl-Gysh" id="3474-4442-b0cc-f73c" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay unas **Gemínidas de Uhl-Gysh** amigas en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca unas **Gemínidas de Uhl-Gysh** totalmente a 12" o menos del lanzador, visible para él y a más de 9" de todas las unidades enemigas.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Empalizada prismática" id="2863-a28c-0920-4e71" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="94ed-af41-2cc2-36c0" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="cc9f-586a-f5d2-3458" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="cc9f-586a-f5d2-3458" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Empalizada prismática" id="3ad8-694e-9294-01a4" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay una **Empalizada prismática** amiga en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca una **Empalizada prismática** totalmente a 18" o menos del lanzador y visible para él.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Invocar: Portal de hechizos umbrío" id="00bb-b2b2-cd01-c68c" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="bda7-5e43-4fbb-9a66" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="b19a-bc5a-bac7-c1b2" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b19a-bc5a-bac7-c1b2" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Invocar: Portal de hechizos umbrío" id="69b2-6bfd-5bf4-bbb5" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Tu fase de héroe</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Si no hay un **Portal de hechizos umbrío** amigo en el campo de batalla, elige un **^^Wizard^^** amigo para que lance este hechizo y haz una tirada de lanzamiento de 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Coloca un **Portal de hechizos umbrío** totalmente a 18" o menos del lanzador y visible para él. Un **Portal de hechizos umbrío** tiene 2 partes que deben colocarse a 12" o menos la una de la otra.
+Si no es tu fase de héroe, ese **Portal de hechizos umbrío** puede usar de inmediato su habilidad &apos;Pasaje arcano&apos;, pero solo puede elegir al lanzador como objetivo.</characteristic>
                 <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Hechizo^^**, **^^Invocación^^**</characteristic>
               </characteristics>
             </profile>

@@ -15504,6 +15504,97 @@ Completas esta táctica de batalla al final de tu turno si todos los elementos d
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Encarnación Krondspine de Ghur (Azote de Aqshy)" id="d7aa-24a8-8c31-7c8e" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="MANIFESTATION" id="d7fb-f18a-dd26-3835" primary="true" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="1fd2-3053-197f-af6e" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="WARD (6+)" id="ea8b-374f-a43f-1d22" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="FLY" id="73ae-ca39-fcb4-5e12" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+        <categoryLink name="INCARNATE" id="5ef3-2b9a-4a44-90bc" hidden="false" primary="false" targetId="a1b1-39d1-f6ed-bf2"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Encarnación Krondspine de Ghur (Azote de Aqshy)" id="7dc9-c723-c311-97c1" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">10&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">12</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">8+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Absorber poder" id="1d63-c772-036d-92e6" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Tu fase de movimiento</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Si esta **^^Manifestation^^** no se ha colocado este turno y está a 3" o menos de un **Lugar de poder**, elige 1 de los siguientes efectos:
+***Salvajismo de Ghur:*** Hasta el inicio de tu siguiente turno, puedes repetir las tiradas de carga de esta **^^Manifestation^^**.
+***Huesos de Ghur:*** Hasta el inicio de tu siguiente turno, esta **^^Manifestation^^** tiene **^^Ward (5+)^^**.
+***Indignación de Ghur:*** Retira esta **^^Manifestation^^** del campo de batalla y vuelve a colocarla a 3" o menos de un **Lugar de poder** y a más de 9" de todas las unidades enemigas.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+        <profile name="Forma salvaje" id="0972-a2a9-f2db-459b" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Cada vez que esta **^^Manifestation^^** sea objetivo de la habilidad &apos;Desterrar manifestación&apos;, si fuera a ser desterrada, no lo es. En su lugar, asígnale 6 puntos de daño (no pueden hacerse tiradas de salvaguardia contra esos puntos de daño).</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Ferocidad inspirada" id="3d02-dbde-7ae5-79d5" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Cualquier fase de combate</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Si el **nivel de furia** de tu oponente es mayor que el tuyo, aplica los siguientes efectos durante el resto del turno:
+• Suma 3 a la característica de Attacks de las armas cuerpo a cuerpo de esta **^^Manifestation^^**.
+• Por cada tirada de impactar sin modificar de 1 de los ataques de combate de esta **^^Manifestation^^**, asigna 2 puntos de daño a esta **^^Manifestation^^** después de resolver esa habilidad de **^^Combatir^^** (no pueden hacerse tiradas de salvaguardia contra esos puntos de daño).</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="897e-6259-e3e6-b087" hidden="true">
+          <description>130mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Garras y colmillos de hueso de ámbar" id="f616-a2ba-b252-d341" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="2828-9659-1042-dd2b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="2a26-a317-9586-de4c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Garras y colmillos de hueso de ámbar" id="8578-53b6-ea27-0d20" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" id="e46d-1f6f-4280-e74b" hidden="false" typeId="60e-35aa-31ed-e488">6</characteristic>
+                <characteristic name="Hit" id="b285-099a-3b24-e28d" hidden="false" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" id="bdab-f2cd-3a51-984b" hidden="false" typeId="61c1-22cc-40af-2847">2+</characteristic>
+                <characteristic name="Rnd" id="508b-6610-4af3-91ad" hidden="false" typeId="eccc-10fa-6958-fb73">2</characteristic>
+                <characteristic name="Dmg" id="c13a-6db7-09cf-cee4" hidden="false" typeId="e948-9c71-12a6-6be4">3</characteristic>
+                <characteristic name="Ability" id="6e81-956a-2ffc-d7e9" hidden="false" typeId="eda3-7332-5db1-4159">Anti-**^^Manifestación^^**(+1 Perforación)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Sol púrpura de Shyish" id="e7a5-e611-4c13-22d0" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="4dc8-eece-d5b7-2df3" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -15575,6 +15666,77 @@ Completas esta táctica de batalla al final de tu turno si todos los elementos d
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Sol púrpura de Shyish (Azote de Aqshy)" id="4eb3-99e0-e880-4018" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="64ca-87ec-b9a0-8b97" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="77cf-7eb9-6571-e888" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="2d42-bb03-baba-b5c9" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="722f-2723-a0da-e5a2" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Sol púrpura de Shyish (Azote de Aqshy)" id="38f2-0a03-8b01-b101" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">10</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Atracción del nadir" id="1a7d-165d-6e21-4cf9" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Resta 1 a las tiradas de salvación de las unidades (amigas y enemigas) mientras estén a 3" o menos de esta **^^Manifestation^^**.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="El fin hecho forma" id="3864-bb93-923b-d568" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Final de cualquier turno</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Debes usar esta habilidad. Elige como objetivo la unidad (amiga o enemiga) más cercana a 6" o menos de esta **^^Manifestation^^**.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Si el objetivo está a 3" o menos de esta **^^Manifestation^^**, inflígele 3 de daño mortal; en caso contrario, inflígele D3 de daño mortal.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="6702-f40f-3207-982b" hidden="true">
+          <description>100x70mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Rayos transmutadores" id="7210-be63-db7a-cf56" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="8616-9400-cf03-857e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5690-1e31-2fc4-611d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Rayos transmutadores" id="b4bd-b3e1-48bd-d4f6" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2D6</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">2</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crítico (mortal)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Grilletes atrapaalmas" id="dee3-92a0-27e7-252a" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="29ee-593-8425-f708" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -15627,6 +15789,56 @@ Completas esta táctica de batalla al final de tu turno si todos los elementos d
         </rule>
       </rules>
     </selectionEntry>
+    <selectionEntry name="Grilletes atrapaalmas (Azote de Aqshy)" id="dc11-81af-e1a7-cb56" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="8b18-712a-5efb-f367" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="b0f2-cb4f-1893-4ac6" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="d660-0082-91a4-2f8f" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="4b85-c2c4-2a50-6d00" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Grilletes atrapaalmas (Azote de Aqshy)" id="369e-87a1-3ca4-e27b" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Múltiples partes" id="65d8-4c74-8f4b-5094" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Esta **^^Manifestation^^** tiene 3 partes, y cada una debe colocarse a 3" o menos de al menos 1 de las otras. Cuando se le asigne una cantidad de puntos de daño igual a la característica de Salud de esta **^^Manifestation^^**, esta **^^Manifestation^^** es destruida y todas sus partes se retiran del juego.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Encadenados a los reinos" id="eeb9-879c-757c-29e6" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Mientras estén a 6" o menos de esta **^^Manifestation^^**:
+• Las unidades enemigas no pueden ser retiradas del campo de batalla por habilidades que les permitan colocarse en otro lugar del campo de batalla o en reserva.
+• Las unidades enemigas no pueden usar habilidades de **^^Correr^^**.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="6dea-3b5e-a003-2f74" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
     <selectionEntry name="Puente del grito de las almas" id="523f-bd78-e418-9922" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="318f-f7c-cd32-cab6" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -15673,6 +15885,56 @@ Completas esta táctica de batalla al final de tu turno si todos los elementos d
       </profiles>
       <rules>
         <rule name="Tamaño de peana" id="da7d-dc38-4ff8-5450" hidden="true">
+          <description>120x92mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Puente del grito de las almas (Azote de Aqshy)" id="7b79-ab99-0f37-3620" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="2337-0377-5403-9f98" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="afed-e2e1-3f2a-139f" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="9537-f3f4-80f7-7269" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Puente del grito de las almas (Azote de Aqshy)" id="76d7-36f9-9d18-5acf" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">12</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Múltiples partes" id="41a1-bc54-4634-82bb" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Esta **^^Manifestation^^** tiene 2 partes que deben colocarse a más de 9" la una de la otra y totalmente a 18" o menos la una de la otra. Cuando se le asigne una cantidad de puntos de daño igual a la característica de Salud de esta **^^Manifestation^^**, esta **^^Manifestation^^** es destruida y ambas partes se retiran del juego.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Pasaje mortal" id="7be8-ba3c-b9b1-b3d6" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Tu fase de movimiento</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Elige como objetivo una unidad amiga que esté totalmente a 7" o menos de una parte de esta **^^Manifestation^^**.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Retira el objetivo del campo de batalla y vuelve a colocarlo en el campo de batalla totalmente a 7" o menos de la otra parte de esta **^^Manifestation^^** y a más de 9" de todas las unidades enemigas.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="b687-13fd-6af5-2d4e" hidden="true">
           <description>120x92mm</description>
         </rule>
       </rules>
@@ -15728,6 +15990,58 @@ Completas esta táctica de batalla al final de tu turno si todos los elementos d
         </rule>
       </rules>
     </selectionEntry>
+    <selectionEntry name="Péndulo del vacío etéreo (Azote de Aqshy)" id="8c38-13f9-9020-e3a0" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="1870-de24-666b-c344" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="2d46-b4c8-0d58-f59f" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="4c0d-2556-0be8-1080" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="ee11-e3b6-bb3c-4882" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Péndulo del vacío etéreo (Azote de Aqshy)" id="1887-206b-f8b9-6bfb" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="El péndulo oscila" id="467f-0ef6-2418-ca6c" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Esta **^^Manifestation^^** no puede usar habilidades de **^^Cargar^^** ni de **^^Combatir^^**. Además, cuando esta **^^Manifestation^^** se mueva, debe moverse en línea recta en la dirección a la que apunta la punta de la hoja del péndulo o en la dirección opuesta.
+**Nota del diseñador:** *A efectos de esta regla, la hoja del péndulo está alineada con el eje largo de su peana.*</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Hoja segadora" id="f2d8-6ba1-bdd3-c459" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Cualquier fase de movimiento</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Esta **^^Manifestation^^** puede moverse una distancia de hasta su característica de Move en una dirección (consulta &apos;El péndulo oscila&apos;). Puede atravesar miniaturas durante ese movimiento y puede terminarlo en combate. Después, elige como objetivos hasta 3 unidades enemigas sobre las que esta **^^Manifestation^^** haya pasado durante ese movimiento o que estén a 1/2" o menos de ella. Tira un dado por cada objetivo. Con un 2+, inflige al objetivo una cantidad de daño mortal igual al resultado.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Básica^^**, **^^Movimiento^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="e0de-84b3-2260-ff00" hidden="true">
+          <description>64x42mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
     <selectionEntry name="Engranajes cronománticos" id="1aba-bc38-e988-d79f" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="70e7-b4bd-717a-1d6" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -15765,6 +16079,47 @@ Completas esta táctica de batalla al final de tu turno si todos los elementos d
       </profiles>
       <rules>
         <rule name="Tamaño de peana" id="b0e0-0c3f-c197-05a3" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Engranajes cronománticos (Azote de Aqshy)" id="4e19-60b4-5b00-b588" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="f35c-c656-2a39-f76e" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="24f9-5644-9f82-943b" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="395d-e7a2-b29c-3594" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Engranajes cronománticos (Azote de Aqshy)" id="4d0c-f997-27b0-5411" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Mecanismos del tiempo" id="e00d-0721-b3c8-2748" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Una vez por turno (ejército), tu fase de héroe</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Elige un **^^Wizard^^** amigo a 6" o menos de esta **^^Manifestation^^** para que sea el **fulcro**; después, retira esta **^^Manifestation^^** del campo de batalla y vuelve a colocarla a 6" o menos del **fulcro**. Después, elige 1 de los siguientes efectos:
+***Acelerar el flujo del tiempo:*** Hasta el inicio de tu siguiente turno, suma 2 a las tiradas de correr y suma 1 a las tiradas de carga de las unidades (amigas y enemigas) mientras estén totalmente a 12" o menos de esta **^^Manifestation^^**.
+***Ralentizar el flujo del tiempo:*** Hasta el inicio de tu siguiente turno, resta 1 a las tiradas de impactar de los ataques que tengan como objetivo al **fulcro** mientras esté totalmente a 12" o menos de esta **^^Manifestation^^**.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="1a78-47d6-1327-136c" hidden="true">
           <description>40mm</description>
         </rule>
       </rules>
@@ -15834,6 +16189,86 @@ Completas esta táctica de batalla al final de tu turno si todos los elementos d
           </constraints>
           <profiles>
             <profile name="Fauces flamígeras" id="64ae-5cff-df66-8a57" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2D6</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">2</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Anti-**^^MÁQUINA DE GUERRA^^** (+1 Perforación)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="La Cabeza Ardiente (Azote de Aqshy)" id="6e3b-5b81-d13f-cdec" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="da77-f870-1bb1-81e7" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="5609-577a-977f-1ab7" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="c331-bac9-6aeb-4aa7" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="f59e-f462-7e2a-f32b" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="La Cabeza Ardiente (Azote de Aqshy)" id="a85a-13b1-beea-f16e" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">6+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Alimentada por la furia" id="fc05-da2f-4146-5639" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Blue</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Shooting</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Mientras el **nivel de furia** de tu oponente sea mayor que el tuyo, se aplican los siguientes efectos:
+• Suma 1 a la característica de Damage de las armas a distancia de esta **^^Manifestation^^**.
+• Cada vez que esta **^^Manifestation^^** use una habilidad de **^^Disparar^^**, por cada tirada de impactar sin modificar de 1, después de resolver esa habilidad, asigna 1 punto de daño a esta **^^Manifestation^^** (no pueden hacerse tiradas de salvaguardia contra esos puntos de daño).</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="31f0-2e1b-b101-88e9" hidden="true">
+          <description>50mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Aliento ardiente" id="173c-4f05-a4d3-696e" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="1d85-0e6d-77c3-3f4a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="4478-e0da-289a-093a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Aliento ardiente" id="b01e-be42-5e3b-5116" hidden="false" typeId="1fd-a42f-41d3-fe05" typeName="Ranged Weapon">
+              <characteristics>
+                <characteristic name="Rng" typeId="c6b5-908c-a604-1a98">10&quot;</characteristic>
+                <characteristic name="Atk" typeId="aa17-4296-2887-e05d">D6</characteristic>
+                <characteristic name="Hit" typeId="194d-aeb6-5ba7-83b4">4+</characteristic>
+                <characteristic name="Wnd" typeId="d3d5-9dc6-13de-8d1">3+</characteristic>
+                <characteristic name="Rnd" typeId="d03f-a9ae-3eec-755">2</characteristic>
+                <characteristic name="Dmg" typeId="96c2-d0a5-ea1e-653b">1</characteristic>
+                <characteristic name="Ability" typeId="d793-3dd7-9c13-741e">Disparar en combate, Anti-**^^MÁQUINA DE GUERRA^^** (+1 Perforación)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Fauces flamígeras" id="3e35-1e7a-6995-a3fb" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="4c88-e0a4-80a8-6be8" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="d5d6-ea97-3f91-ba51" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="2f61-46a6-789c-b410" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="81be-56f4-f1b0-b65f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Fauces flamígeras" id="e9b2-1c16-fd25-a0c8" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
               <characteristics>
                 <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2D6</characteristic>
                 <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
@@ -15926,6 +16361,85 @@ Completas esta táctica de batalla al final de tu turno si todos los elementos d
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Espectro del horror (Azote de Aqshy)" id="13d2-41af-5f67-0a7f" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="eeaa-93fb-9ed4-09e8" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="338b-529d-7ac8-e69e" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="84bc-cf27-0947-7dc1" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="1acb-e78b-2bee-7817" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Espectro del horror (Azote de Aqshy)" id="8c17-f112-24ab-445b" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" id="1087-a709-237a-dee3" hidden="false" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" id="50b3-fdb7-ce9e-4fac" hidden="false" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" id="02b1-d1e6-7a3e-0a71" hidden="false" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" id="c387-291b-53fc-88c3" hidden="false" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Heraldo del horror" id="ee18-c6d0-24f3-6ce7" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Blue</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Tu fase de disparo</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Elige como objetivo una unidad enemiga que haya sido objetivo de los ataques de disparo de esta **^^Manifestation^^** en esta fase.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Tira un dado. Si el resultado es inferior al número de miniaturas de la unidad objetivo que han sido abatidas en esta fase, durante el resto del turno, cada vez que tu oponente declare una orden para el objetivo, a menos que gaste 1 punto de mando adicional para usarla, la orden no tiene efecto, sigue contando como usada y los puntos de mando gastados en ella se pierden igualmente.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="b157-ad09-0632-53c5" hidden="true">
+          <description>50mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Grito de terror" id="ec27-4b53-d73e-9a63" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="a078-acfb-5a12-f344" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="f8a0-f754-5828-c321" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Grito de terror" id="eea4-9a9f-c9ea-8d12" hidden="false" typeId="1fd-a42f-41d3-fe05" typeName="Ranged Weapon">
+              <characteristics>
+                <characteristic name="Rng" typeId="c6b5-908c-a604-1a98">10&quot;</characteristic>
+                <characteristic name="Atk" typeId="aa17-4296-2887-e05d">6</characteristic>
+                <characteristic name="Hit" typeId="194d-aeb6-5ba7-83b4">4+</characteristic>
+                <characteristic name="Wnd" typeId="d3d5-9dc6-13de-8d1">3+</characteristic>
+                <characteristic name="Rnd" typeId="d03f-a9ae-3eec-755">2</characteristic>
+                <characteristic name="Dmg" typeId="96c2-d0a5-ea1e-653b">1</characteristic>
+                <characteristic name="Ability" typeId="d793-3dd7-9c13-741e">Disparar en combate, Anti-**^^INFANTERÍA^^** (+1 Perforación)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Toque mortal" id="3318-0c49-9a71-81ee" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="6f07-3de6-53d6-ec2f" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e465-0bc4-4a8a-2951" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Toque mortal" id="28d7-1e90-2306-6125" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" id="bfb6-392b-fb42-c6a9" hidden="false" typeId="60e-35aa-31ed-e488">4</characteristic>
+                <characteristic name="Hit" id="1fa9-de14-f9e1-2b54" hidden="false" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" id="35e4-8ceb-3c98-3c04" hidden="false" typeId="61c1-22cc-40af-2847">4+</characteristic>
+                <characteristic name="Rnd" id="c368-18fc-ca9a-3f13" hidden="false" typeId="eccc-10fa-6958-fb73">-</characteristic>
+                <characteristic name="Dmg" id="5e8f-f634-4277-513d" hidden="false" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" id="4f2d-3403-bc24-73e6" hidden="false" typeId="eda3-7332-5db1-4159">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Remolino malévolo" id="e699-49b7-d2b8-d5fc" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="f445-f6f0-e0dd-8aac" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16001,6 +16515,81 @@ Esta **^^Manifestation^^** puede tener un máximo de 6 **puntos de vorágine** a
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Remolino malévolo (Azote de Aqshy)" id="4ee5-0e9d-0c07-544b" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="05fc-1e6d-451e-ba69" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="0f5e-adba-b75a-6cc8" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="74f5-a9a8-6576-1057" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="ff45-4ba7-8886-0806" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Remolino malévolo (Azote de Aqshy)" id="3ba4-8087-4a18-758d" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" id="20e8-b9de-1617-c754" hidden="false" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" id="5729-0579-6201-baf1" hidden="false" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" id="80a6-71b8-2c19-1956" hidden="false" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" id="6d84-9b42-5687-46fe" hidden="false" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Vórtice necrótico" id="3540-f3ca-44e7-20ac" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Da a esta **^^Manifestation^^** 1 **punto de vorágine** cada vez que:
+• Esta **^^Manifestation^^** se coloque.
+• Una unidad lance con éxito un hechizo mientras esté a 12" o menos de esta **^^Manifestation^^**.
+• Una miniatura sea abatida a 12" o menos de esta **^^Manifestation^^**.
+Esta **^^Manifestation^^** puede tener un máximo de 6 **puntos de vorágine** a la vez.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Detonación mórbida" id="fd04-a08c-2ddb-620e" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Final de cualquier turno</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Debes usar esta habilidad, y solo puedes usarla, si esta unidad tiene 6 **puntos de vorágine**. Elige como objetivos todas las unidades (amigas y enemigas) a 9" o menos de ella.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Tira un dado por cada objetivo. Con un 2+, inflige al objetivo una cantidad de daño mortal igual al resultado. Después, esta **^^Manifestation^^** es destruida.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="8089-164e-af7a-c137" hidden="true">
+          <description>50mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Zarcillos azotadores de energía" id="7962-2b91-afc8-9ef6" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="f11e-adc0-4524-e770" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="14bc-a4e7-caa2-06cf" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Zarcillos azotadores de energía" id="ecc2-1341-9ef5-f45f" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2D6</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crítico (2 impactos)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Fragmentos de Valagharr" id="94f6-4321-fd80-f20e" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="d1dd-7035-e029-1d70" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16058,6 +16647,53 @@ Esta **^^Manifestation^^** puede tener un máximo de 6 **puntos de vorágine** a
       </profiles>
       <rules>
         <rule name="Tamaño de peana" id="ccd9-0845-c53b-7080" hidden="true">
+          <description>105x70mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Fragmentos de Valagharr (Azote de Aqshy)" id="3c58-efc3-763b-0cff" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="d2b0-46a4-9fd8-c675" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="1207-cd9f-35ad-30d3" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="d623-d8e8-94c8-18ba" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Fragmentos de Valagharr (Azote de Aqshy)" id="dd84-089c-85c8-f552" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">6+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Múltiples partes" id="1491-c59c-6527-08a4" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Esta **^^Manifestation^^** tiene 2 partes que deben colocarse a más de 9" la una de la otra, pero totalmente a 18" o menos la una de la otra. Cuando se le asigne una cantidad de puntos de daño igual a la característica de Salud de esta **^^Manifestation^^**, esta **^^Manifestation^^** es destruida y ambas partes se retiran del juego.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Drenaje de almas atrapador" id="e927-83b4-d2d9-44b2" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Las unidades enemigas no pueden colocarse a 9" o menos de ninguna de las dos partes de esta **^^Manifestation^^**.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="810e-dcb4-88b8-056c" hidden="true">
           <description>105x70mm</description>
         </rule>
       </rules>
@@ -16122,6 +16758,77 @@ Esta **^^Manifestation^^** puede tener un máximo de 6 **puntos de vorágine** a
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Lauchon el Buscador de Almas (Azote de Aqshy)" id="1fb3-85c9-f99f-4a57" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="f427-ee1b-ac5b-53b2" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="9723-5f15-5c3a-f18f" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="aa60-9daf-a129-6dc4" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="7a6c-f769-ba50-1500" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Lauchon el Buscador de Almas (Azote de Aqshy)" id="d646-1925-d042-5853" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">12&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Vínculo roto" id="aaa2-36af-3f54-a457" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Si esta **^^Manifestation^^** es desterrada o destruida y hay un **espíritu retornado** amigo, este es destruido automáticamente.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Atravesar las mareas de la muerte" id="c6c5-cbcf-f930-4820" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Tu fase de movimiento</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Elige como objetivo una unidad (amiga o enemiga) sobre la que esta unidad haya pasado este turno. Después, si no hay ningún **espíritu retornado** amigo, elige un **^^Infantry Hero^^** amigo que no sea **^^Unique^^** y que haya sido destruido.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Inflige D3 de daño mortal al objetivo. Si esta habilidad ha asignado algún punto de daño al objetivo, puedes colocar una unidad de reemplazo de ese **^^Infantry Hero^^** amigo que no sea **^^Unique^^** con **X** puntos de daño asignados, donde **X** es igual a la mitad de su característica de Salud. Debe colocarse a 1" o menos de la **^^Manifestation^^** y no puede colocarse en combate. Esa unidad de reemplazo es un **espíritu retornado** hasta que sea destruida.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="1ae5-9285-6cec-a544" hidden="true">
+          <description>90x52mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Remo segador" id="b206-d1a1-594f-cd30" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="0283-ef7c-7ec9-aba9" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b03b-1df6-88c2-f3d6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Remo segador" id="bb50-eaa0-ec7d-b3c7" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" id="9a6f-de7a-a8f5-d877" hidden="false" typeId="60e-35aa-31ed-e488">3</characteristic>
+                <characteristic name="Hit" id="d916-ee73-d550-11c5" hidden="false" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" id="541d-1c53-40c9-d06a" hidden="false" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" id="f1c2-f876-5cd4-c86c" hidden="false" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                <characteristic name="Dmg" id="5a34-7378-2edc-5d11" hidden="false" typeId="e948-9c71-12a6-6be4">D3</characteristic>
+                <characteristic name="Ability" id="aac3-6e86-e9ef-cb28" hidden="false" typeId="eda3-7332-5db1-4159">Crítico (2 impactos)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Espadas de azogue" id="8cde-fafe-2b2a-ced5" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="daa3-b5c-6bd9-9ca7" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16166,6 +16873,64 @@ Esta **^^Manifestation^^** puede tener un máximo de 6 **puntos de vorágine** a
           </constraints>
           <profiles>
             <profile name="Hojas de azogue" id="76bf-d02-c7d-3778" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">12</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crítico (mortal)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Espadas de azogue (Azote de Aqshy)" id="1a86-d92f-e69d-aee1" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="595e-98a6-9d99-0062" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="0b2c-c9b2-2f46-ec42" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="e126-1707-c7be-763c" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="efc4-f672-14ae-ee6a" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Espadas de azogue (Azote de Aqshy)" id="deea-e3af-a3ce-d0b2" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Hojas danzantes" id="ba3f-acee-6277-de7a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">No pueden hacerse tiradas de salvaguardia contra los puntos de daño infligidos por los ataques de esta **^^Manifestation^^**.
+No puedes retirar de la reserva de daño con la habilidad &apos;Combatir pese al dolor&apos; los puntos de daño infligidos por los ataques de esta **^^Manifestation^^**.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="61cd-f465-5d61-ff71" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Hojas de azogue" id="f0d2-190c-cc79-218c" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="9aad-d5f2-f3a0-ecde" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8267-c891-65ef-1312" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Hojas de azogue" id="04e7-0872-54f7-1da5" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
               <characteristics>
                 <characteristic name="Atk" typeId="60e-35aa-31ed-e488">12</characteristic>
                 <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
@@ -16356,6 +17121,82 @@ Esta **^^Manifestation^^** puede tener un máximo de 6 **puntos de vorágine** a
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Enjambre vital esmeralda (Azote de Aqshy)" id="9a90-0a59-ba9b-1164" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="74b2-5c2d-8cff-8d70" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="203e-e493-9210-cdd9" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="000c-b0ac-75e4-52af" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="6a6d-5b62-06f3-6da7" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Enjambre vital esmeralda (Azote de Aqshy)" id="db08-1ee6-8a35-16af" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">5</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Curación abundante" id="51d2-2b1f-7bbe-914f" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Tu fase de movimiento</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Elige como objetivo una unidad amiga visible a 6" o menos de esta **^^Manifestation^^**.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Elige 1 de las siguientes opciones:
+• **Heal (3)** el objetivo.
+• Devuelve al objetivo miniaturas abatidas cuya característica de Salud combinada sea de hasta 3.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+        <profile name="Vigor restaurado" id="ce02-53d6-8d5d-5288" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Final de cualquier turno</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">**Heal (3)** esta **^^Manifestation^^**.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="7ac0-b4b0-6b22-8388" hidden="true">
+          <description>64x42mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Mordiscos del enjambre" id="066d-cbae-4965-43df" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="bac5-a60c-1f1a-6c16" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9766-0cdb-ed98-25f5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Mordiscos del enjambre" id="3320-1391-2578-b6bb" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2D6</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Mandíbulas Rechinantes de Ravenak" id="41c4-2f6a-0d3c-a23e" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="9011-7f76-7af6-a7f0" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16402,6 +17243,66 @@ Esta **^^Manifestation^^** puede tener un máximo de 6 **puntos de vorágine** a
           </constraints>
           <profiles>
             <profile name="Mandíbulas rechinantes" id="44ec-0340-a597-8bc5" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">10</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">2+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Carga (+1 Daño)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Mandíbulas Rechinantes de Ravenak (Azote de Aqshy)" id="613c-70f2-48dc-ca45" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="83a9-cacd-831c-8e71" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="dd92-a0e8-51d0-6ac8" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="e260-5566-4266-8dbd" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="9cad-e00a-f38e-c381" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Mandíbulas Rechinantes de Ravenak (Azote de Aqshy)" id="037e-8dc0-20fc-111f" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">3D6"</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">10</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Hambre voraz" id="c04e-5b60-643d-bcfc" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Orange</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Tu fase de carga</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Si esta **^^Manifestation^^** ha cargado este turno, elige como objetivo una unidad enemiga a 1" o menos de ella.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Tira 10 dados. Suma 1 a cada resultado si tu **nivel de furia** es mayor que el de tu oponente. Por cada 5+, inflige 1 de daño mortal al objetivo.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="990f-e2b6-68d9-aba9" hidden="true">
+          <description>100x70mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Mandíbulas rechinantes" id="840a-b883-2622-0af9" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="ded2-251d-9d48-0425" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8562-ea10-a230-8630" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Mandíbulas rechinantes" id="863a-b882-698a-c8c0" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
               <characteristics>
                 <characteristic name="Atk" typeId="60e-35aa-31ed-e488">10</characteristic>
                 <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
@@ -16464,6 +17365,66 @@ Esta **^^Manifestation^^** puede tener un máximo de 6 **puntos de vorágine** a
             <profile name="Resaca espectral" id="c343-4a03-1aee-ad42" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
               <characteristics>
                 <characteristic name="Atk" typeId="60e-35aa-31ed-e488">8</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Carga (+1 Daño)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Marea sepulcral asfixiante (Azote de Aqshy)" id="a570-1b80-4a14-e1a9" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="f773-3cdc-873f-098a" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="5c28-18ed-6830-95c8" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="6003-0a46-a17f-8875" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="1070-1ff6-07a7-6d17" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Marea sepulcral asfixiante (Azote de Aqshy)" id="b5ae-4d03-6cfd-aea6" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">12&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arrastrado a la tumba" id="ce24-15cd-8599-763b" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Tu fase de movimiento</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Esta **^^Manifestation^^** puede moverse una distancia de hasta su característica de Move. No puede terminar ese movimiento en combate. Después, puedes elegir como objetivo una unidad enemiga sobre la que esta **^^Manifestation^^** haya pasado durante ese movimiento. Tira un dado por cada miniatura de la unidad objetivo. Por cada 5+, inflige 1 de daño mortal al objetivo.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Básica^^**, **^^Movimiento^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="c8d7-fa04-eb05-8e04" hidden="true">
+          <description>Usa la miniatura</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Resaca espectral" id="67df-40ec-d2bb-b7fd" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="6ec8-0ab7-8b85-728a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="44b1-2f84-c7c3-5622" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Resaca espectral" id="1786-adbf-1365-6580" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">10</characteristic>
                 <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                 <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
                 <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
@@ -16545,6 +17506,80 @@ Cada parte de esta **^^Manifestation^^** está armada con **Zarcillos de luz y s
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Gemínidas de Uhl-Gysh (Azote de Aqshy)" id="80e9-597d-0311-d8a7" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="9794-9d05-8218-8213" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="3455-683b-f4b0-ea60" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="105a-4412-90dd-46f8" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="31d4-cff0-e78f-4482" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Gemínidas de Uhl-Gysh (Azote de Aqshy)" id="d8d8-ead0-bec1-24e1" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">6+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Esferas en órbita" id="1be4-1a12-d123-cee3" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Un hechizo perpetuo **Gemínidas de Uhl-Gysh** tiene 2 partes que deben colocarse a 1/2" o menos la una de la otra.
+Cuando se le asigne una cantidad de puntos de daño igual a la característica de Salud de esta **^^Manifestation^^**, esta **^^Manifestation^^** es destruida y ambas partes se retiran del juego.
+Cada vez que esta **^^Manifestation^^** se mueva, ambas partes deben terminar ese movimiento a 1/2" o menos la una de la otra.
+Cada parte de esta **^^Manifestation^^** va armada con **Zarcillos de luz y sombra**.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Zarcillos de luz y sombra" id="83a6-8bdc-b000-4329" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Cuando esta **^^Manifestation^^** se coloque en el campo de batalla, debes elegir si el **Zarcillo de luz** o el **Zarcillo de sombra** está **creciente**. El otro está **menguante**.
+Al inicio de cada ronda de batalla, el zarcillo **creciente** pasa a estar **menguante** y el zarcillo **menguante** pasa a estar **creciente**.
+Mientras el **Zarcillo de luz** esté **creciente**, resta 1 a las tiradas de disipar y de destierro de las unidades enemigas mientras estén a 12" o menos de esta **^^Manifestation^^** y sean visibles para ella.
+Mientras el **Zarcillo de oscuridad** esté **creciente**, resta 1 a las tiradas de lanzamiento y de cántico de las unidades enemigas mientras estén a 12" o menos de esta **^^Manifestation^^**.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="268f-cc0b-c711-53ad" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Nueva entrada" id="23cd-0500-0007-a46e" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="3516-8345-faa7-4b38" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3437-6e77-4ba1-1527" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Zarcillos de luz y sombra" id="0782-1c9c-542c-4e81" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">4</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">D3</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Portal de hechizos umbrío" id="0552-183c-1b2a-d117" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="3957-427a-8722-4dcc" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16595,6 +17630,57 @@ Cada parte de esta **^^Manifestation^^** está armada con **Zarcillos de luz y s
         </rule>
       </rules>
     </selectionEntry>
+    <selectionEntry name="Portal de hechizos umbrío (Azote de Aqshy)" id="68b1-d48c-73d5-1c8c" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="3ae1-40b1-0049-b5b4" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="6cab-8aab-710d-922c" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="5c45-4c7c-93d6-e7dc" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Portal de hechizos umbrío (Azote de Aqshy)" id="8c23-c60e-c6c1-16d7" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">5+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">6+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Espejo de doble sentido" id="2cfa-f412-836b-c62a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Un **Portal de hechizos umbrío** tiene 2 partes que deben colocarse a 12" o menos la una de la otra.
+Cuando se le asigne una cantidad de puntos de daño igual a la característica de Salud de esta **^^Manifestation^^**, esta **^^Manifestation^^** es destruida y ambas partes se retiran del juego.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Pasaje arcano" id="0cd8-959b-9794-9efc" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Una vez por turno (ejército), tu fase de héroe</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Elige como objetivo un **^^Wizard^^** amigo a 3" o menos de esta **^^Manifestation^^**.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">La próxima vez que el objetivo use una habilidad de **^^Hechizo^^** que no sea de **^^Summon^^** en esta fase, al elegir objetivos para ese hechizo, debes medir el alcance y la visibilidad desde esta **^^Manifestation^^** en lugar de desde el lanzador, y tu oponente puede medir el alcance y la visibilidad hasta esa parte de esta **^^Manifestation^^** en lugar de hasta el lanzador a efectos de la habilidad &apos;Desvincular&apos;. Esa habilidad de **^^Hechizo^^** no cuenta para el número de habilidades de **^^Hechizo^^** que el objetivo puede usar en esta fase.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="b7dd-4d57-ce98-4fbd" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
     <selectionEntry name="Empalizada prismática" id="015a-4e4f-322f-ccff" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="1f3f-0573-29ad-a5e0" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16627,6 +17713,42 @@ Cada parte de esta **^^Manifestation^^** está armada con **Zarcillos de luz y s
       </profiles>
       <rules>
         <rule name="Tamaño de peana" id="89e2-e07f-520b-f0b3" hidden="true">
+          <description>Usa la miniatura</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Empalizada prismática (Azote de Aqshy)" id="98cd-99ad-9104-70bf" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="4392-ab51-8689-d350" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="70c7-829e-dfe2-0fe5" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="4f04-1904-2c43-f182" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Empalizada prismática (Azote de Aqshy)" id="1896-d4d4-b17c-e7b6" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Iluminación deslumbrante" id="0dfb-64b4-69fd-9a7e" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Blue</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Resta 1 a las tiradas de impactar de los ataques de disparo que tengan como objetivo a esta **^^Manifestation^^** o a unidades (amigas o enemigas) totalmente a 7" o menos de esta **^^Manifestation^^**.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Tamaño de peana" id="07bd-9f50-47db-5a78" hidden="true">
           <description>Usa la miniatura</description>
         </rule>
       </rules>

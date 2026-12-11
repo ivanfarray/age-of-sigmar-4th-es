@@ -14354,6 +14354,152 @@ Friendly **^^Ossiarch Bonereapers^^** units can be affected by this ability mult
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup name="Aetherwrought Machineries (Scourge of Aqshy)" id="141a-4fb3-1617-c454" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Aethervoid Pendulum (Scourge of Aqshy)" id="7a52-a1ca-c75b-b58d" hidden="false" import="true" targetId="8c38-13f9-9020-e3a0" type="selectionEntry">
+          <constraints>
+            <constraint id="81ce-2906-adb6-589b" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="baac-0c55-06f5-8887" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="ce20-f5ae-95cb-4c13" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="baac-0c55-06f5-8887" type="set" value="0"/>
+                <modifier field="81ce-2906-adb6-589b" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Chronomantic Cogs (Scourge of Aqshy)" id="d546-3df7-4e0f-bf89" hidden="false" import="true" targetId="4e19-60b4-5b00-b588" type="selectionEntry">
+          <constraints>
+            <constraint id="3ca1-c346-c750-04c1" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b134-5f52-146c-2ebb" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="b869-cff0-4162-a58f" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="3ca1-c346-c750-04c1" type="set" value="0"/>
+                <modifier field="b134-5f52-146c-2ebb" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Quicksilver Swords (Scourge of Aqshy)" id="0749-cb38-c5af-bfd8" hidden="false" import="true" targetId="1a86-d92f-e69d-aee1" type="selectionEntry">
+          <constraints>
+            <constraint id="cffa-55db-568d-6d43" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="f773-4c75-2d69-c218" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="9fc5-ea12-b85e-f830" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="cffa-55db-568d-6d43" type="set" value="0"/>
+                <modifier field="f773-4c75-2d69-c218" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Summon Aethervoid Pendulum" id="ce20-f5ae-95cb-4c13" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="3b57-c004-eebc-4cbb" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="6582-5070-c89a-26cf" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="6582-5070-c89a-26cf" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Aethervoid Pendulum" id="49c8-cc82-ba77-7e19" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">If there is a visible friendly **Aethervoid Pendulum** wholly within 12&quot; of this unit that is not in combat with an enemy unit, you can rotate that friendly **Aethervoid Pendulum** around its centre point so that it faces a new direction. It cannot end that rotation in combat with an enemy unit.
+If there is not a friendly **Aethervoid Pendulum** on the battlefield, set up an **Aethervoid Pendulum** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Chronomantic Cogs" id="b869-cff0-4162-a58f" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="48d4-1f5b-ee7d-1f90" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="46df-c38c-3bc0-d6e7" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="46df-c38c-3bc0-d6e7" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Chronomantic Cogs" id="15d0-11e8-3a87-0551" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">If there is not a friendly **Chronomantic Cogs** on the battlefield, set up a **Chronomantic Cogs** wholly within 12&quot; of the caster and visible to them.
+If there is a visible friendly **Chronomantic Cogs** wholly within 12&quot; of this unit, it can use its &apos;Mechanisms of Time&apos; ability but must pick this unit as the **fulcrum** even if this unit is not within 6&quot; of it.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Quicksilver Swords" id="9fc5-ea12-b85e-f830" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="bba5-f1fe-68d4-66b7" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="3453-6dbe-a90c-1b0f" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="3453-6dbe-a90c-1b0f" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Quicksilver Swords" id="240f-99d6-ef9b-5a46" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Quicksilver Swords** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Quicksilver Swords** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
     <selectionEntryGroup name="Forbidden Power" id="b514-45c2-5440-b84d" hidden="false">
       <entryLinks>
         <entryLink name="Horrorghast" id="7390-46b7-8332-b2a4" hidden="false" import="true" targetId="f935-2383-94ba-3be2" type="selectionEntry">
@@ -14544,6 +14690,198 @@ Friendly **^^Ossiarch Bonereapers^^** units can be affected by this ability mult
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup name="Forbidden Power (Scourge of Aqshy)" id="4bed-1297-8f30-e98d" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Horrorghast (Scourge of Aqshy)" id="d8f6-f21d-6b02-3546" hidden="false" import="true" targetId="13d2-41af-5f67-0a7f" type="selectionEntry">
+          <constraints>
+            <constraint id="ab5c-8c57-a22e-2ca9" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="271b-9dd0-4aa5-6fd6" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="ebf4-5e82-4a42-968a" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="ab5c-8c57-a22e-2ca9" type="set" value="0"/>
+                <modifier field="271b-9dd0-4aa5-6fd6" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Lauchon the Soulseeker (Scourge of Aqshy)" id="467e-aa01-3109-2e99" hidden="false" import="true" targetId="1fb3-85c9-f99f-4a57" type="selectionEntry">
+          <constraints>
+            <constraint id="d1f0-4803-6b0e-37c8" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="798f-637a-acc2-b763" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="351d-2e7d-aad2-5fb8" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="d1f0-4803-6b0e-37c8" type="set" value="0"/>
+                <modifier field="798f-637a-acc2-b763" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Shards of Valagharr (Scourge of Aqshy)" id="7aa5-c647-7d5c-7505" hidden="false" import="true" targetId="3c58-efc3-763b-0cff" type="selectionEntry">
+          <constraints>
+            <constraint id="31fd-9e99-25f8-6d42" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="a0ed-d20f-300e-8e32" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="1455-ac2b-4251-cd4c" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="31fd-9e99-25f8-6d42" type="set" value="0"/>
+                <modifier field="a0ed-d20f-300e-8e32" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Soulscream Bridge (Scourge of Aqshy)" id="6dfa-dc8e-8499-bd81" hidden="false" import="true" targetId="7b79-ab99-0f37-3620" type="selectionEntry">
+          <constraints>
+            <constraint id="4784-b739-5feb-d0a2" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="cb21-8775-5d06-ee5b" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="d267-7a37-aea3-5515" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="4784-b739-5feb-d0a2" type="set" value="0"/>
+                <modifier field="cb21-8775-5d06-ee5b" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Summon Horrorghast" id="ebf4-5e82-4a42-968a" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="b3b0-32ce-8e29-56ab" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="aaf2-5e91-df58-c005" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="aaf2-5e91-df58-c005" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Horrorghast" id="9b75-ac61-28e3-e2a0" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Horrorghast** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Horrorghast** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Lauchon the Soulseeker" id="351d-2e7d-aad2-5fb8" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="affb-ed5f-9fb0-a2bc" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="0aa4-9137-4c5c-4725" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="0aa4-9137-4c5c-4725" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Lauchon the Soulseeker" id="d3c9-0e87-1658-c7bd" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Lauchon the Soulseeker** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Lauchon the Soulseeker** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Shards of Valagharr" id="1455-ac2b-4251-cd4c" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="5584-ab04-92d4-0a7e" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="6994-ae41-c218-7ab5" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="6994-ae41-c218-7ab5" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Shards of Valagharr" id="19ca-1f2f-5347-2c4f" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">If there is a visible friendly **Shards of Valagharr** part wholly within 18&quot; of this unit that is not within the combat range of an enemy unit, you can remove that part and set it up again on the battlefield more than 9&quot; from the other part but wholly within 18&quot; of it.
+If there is not a friendly **Shards of Valagharr** on the battlefield, set up a **Shards of Valagharr** wholly within 18&quot; of the caster and visible to them.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Soulscream Bridge" id="d267-7a37-aea3-5515" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="152f-7548-12f1-9820" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="7ece-c062-c995-c165" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="7ece-c062-c995-c165" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Soulscream Bridge" id="05c7-2ea4-2b16-2e24" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">Pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">If there is a friendly **Soulscream Bridge** on the battlefield, remove 1 part of that **Soulscream Bridge** and set it up again on the battlefield, wholly within 18&quot; of the caster and visible to them and more than 9&quot; from the other part of that friendly **Soulscream Bridge**.
+If there is not a friendly **Soulscream Bridge** on the battlefield, set up a **Soulscream Bridge** wholly within 18&quot; of the caster and visible to them.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
     <selectionEntryGroup name="Krondspine Incarnate" id="a7b0-4a3f-1bf9-d6cf" hidden="false">
       <entryLinks>
         <entryLink name="Krondspine Incarnate of Ghur" id="2585-f5a3-dadd-2b91" hidden="false" import="true" targetId="4ba0-e87-36e0-db58" type="selectionEntry">
@@ -14596,6 +14934,58 @@ Friendly **^^Ossiarch Bonereapers^^** units can be affected by this ability mult
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup name="Krondspine Incarnate (Scourge of Aqshy)" id="67b5-f4da-b6bd-0309" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Krondspine Incarnate of Ghur (Scourge of Aqshy)" id="e584-c141-2753-3d67" hidden="false" import="true" targetId="d7aa-24a8-8c31-7c8e" type="selectionEntry">
+          <constraints>
+            <constraint id="ea59-f1f6-fdb6-475f" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="49ac-4103-d2cd-c658" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="f081-cff6-cf76-0cf6" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="ea59-f1f6-fdb6-475f" type="set" value="0"/>
+                <modifier field="49ac-4103-d2cd-c658" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Summon Krondspine Incarnate of Ghur" id="f081-cff6-cf76-0cf6" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="c3e6-0422-eae2-68d8" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="1776-e168-08af-efd4" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="1776-e168-08af-efd4" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Krondspine Incarnate of Ghur" id="e22e-d47e-4e88-10ac" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Krondspine Incarnate of Ghur** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Krondspine Incarnate of Ghur** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
     <selectionEntryGroup name="Manifestation Lores" id="748f-5d65-2d45-95c5" flatten="true" hidden="false">
       <selectionEntries>
         <selectionEntry name="Aetherwrought Machineries" id="db7f-2a40-6ebc-907b" hidden="false" import="true" type="upgrade">
@@ -14604,6 +14994,14 @@ Friendly **^^Ossiarch Bonereapers^^** units can be affected by this ability mult
           </constraints>
           <entryLinks>
             <entryLink name="Aetherwrought Machineries" id="5a00-b1a3-a238-ea29" hidden="false" import="true" targetId="3418-2751-2ef4-82e8" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Aetherwrought Machineries (Scourge of Aqshy)" id="d6a8-ea47-9678-1b72" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="d48d-14dc-40cf-ea75" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Aetherwrought Machineries (Scourge of Aqshy)" id="f940-639a-75c8-e7c4" hidden="false" import="true" targetId="141a-4fb3-1617-c454" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
         <selectionEntry name="Forbidden Power" id="9fd2-a506-6462-a6c8" hidden="false" import="true" type="upgrade">
@@ -14620,12 +15018,34 @@ Friendly **^^Ossiarch Bonereapers^^** units can be affected by this ability mult
             <entryLink name="Forbidden Power" id="158b-3b42-c2a4-4f1d" hidden="false" import="true" targetId="b514-45c2-5440-b84d" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
+        <selectionEntry name="Forbidden Power (Scourge of Aqshy)" id="2fe6-9644-eabb-7223" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="ab77-b45b-e601-03a8" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="20"/>
+            <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
+            <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
+            <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Forbidden Power (Scourge of Aqshy)" id="1bf7-7218-3a91-59b7" hidden="false" import="true" targetId="4bed-1297-8f30-e98d" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
         <selectionEntry name="Krondspine Incarnate" id="93f1-1e9f-b52b-ff3c" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="785c-b8ec-1115-9c36" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
             <entryLink name="Krondspine Incarnate" id="12a5-7ec7-75c3-2cef" hidden="false" import="true" targetId="a7b0-4a3f-1bf9-d6cf" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Krondspine Incarnate (Scourge of Aqshy)" id="859d-300a-5a86-8a07" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="a069-8dfb-5e81-5613" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Krondspine Incarnate (Scourge of Aqshy)" id="c42b-3a9e-027b-08d4" hidden="false" import="true" targetId="67b5-f4da-b6bd-0309" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
         <selectionEntry name="Morbid Conjuration" id="b4d2-4178-ff43-a44b" hidden="false" import="true" type="upgrade">
@@ -14642,12 +15062,34 @@ Friendly **^^Ossiarch Bonereapers^^** units can be affected by this ability mult
             <entryLink name="Morbid Conjuration" id="f4a8-67aa-ff37-266e" hidden="false" import="true" targetId="e422-604d-4aea-ea7a" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
+        <selectionEntry name="Morbid Conjuration (Scourge of Aqshy)" id="37ff-fcbc-d5d2-3b7d" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="7c92-50af-6c7f-9d7e" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="20"/>
+            <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
+            <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
+            <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Morbid Conjuration (Scourge of Aqshy)" id="b8b7-87e6-73b4-71b8" hidden="false" import="true" targetId="428f-7765-ec47-e3da" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
         <selectionEntry name="Twilit Sorceries" id="83f1-e447-c26-c5c" hidden="false" import="true" type="upgrade">
           <constraints>
             <constraint id="2d6b-ac10-56d-dd2d" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <entryLinks>
             <entryLink name="Twilit Sorceries" id="e419-d78e-c334-2227" hidden="false" import="true" targetId="7a8c-65b7-0291-f144" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+        <selectionEntry name="Twilit Sorceries (Scourge of Aqshy)" id="abfd-4fd1-db90-a629" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="c35a-42f6-940e-edfc" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <entryLinks>
+            <entryLink name="Twilit Sorceries (Scourge of Aqshy)" id="7a58-84a8-9ee7-914e" hidden="false" import="true" targetId="1c88-552c-11a5-bd3f" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
         <selectionEntry name="Primal Energy" id="7217-5951-aaf0-47e8" hidden="false" import="true" type="upgrade">
@@ -14662,6 +15104,20 @@ Friendly **^^Ossiarch Bonereapers^^** units can be affected by this ability mult
           </costs>
           <entryLinks>
             <entryLink name="Primal Energy" id="933f-cdcd-c612-fb89" hidden="false" import="true" targetId="36b3-9761-dee2-bc1d" type="selectionEntryGroup"/>
+          </entryLinks>
+        </selectionEntry>
+      <selectionEntry name="Primal Energy (Scourge of Aqshy)" id="daf1-b10a-9ce6-a689" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="upgrade">
+          <constraints>
+            <constraint id="823f-0418-c6f3-b395" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <costs>
+            <cost name="pts" typeId="points" value="10"/>
+            <cost name="Destiny Points" typeId="bc33-05f5-8d3f-af43" value="0"/>
+            <cost name="Force Category - PTG" typeId="e63c-79ff-93ba-c5eb" value="0"/>
+            <cost name="Force Category - GHB" typeId="de92-2099-fbf7-a156" value="0"/>
+          </costs>
+          <entryLinks>
+            <entryLink name="Primal Energy (Scourge of Aqshy)" id="c263-05db-0970-11ec" hidden="false" import="true" targetId="c8da-e930-2a07-ead1" type="selectionEntryGroup"/>
           </entryLinks>
         </selectionEntry>
       </selectionEntries>
@@ -14856,6 +15312,196 @@ Friendly **^^Ossiarch Bonereapers^^** units can be affected by this ability mult
         </selectionEntry>
       </selectionEntries>
     </selectionEntryGroup>
+    <selectionEntryGroup name="Morbid Conjuration (Scourge of Aqshy)" id="428f-7765-ec47-e3da" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Malevolent Maelstrom (Scourge of Aqshy)" id="71f4-0a48-64b5-c0c0" hidden="false" import="true" targetId="4ee5-0e9d-0c07-544b" type="selectionEntry">
+          <constraints>
+            <constraint id="9bc5-26c5-3dae-d682" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9be4-87ff-d9d9-910a" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="e6c1-7b96-f0a5-5a9a" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="9bc5-26c5-3dae-d682" type="set" value="0"/>
+                <modifier field="9be4-87ff-d9d9-910a" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Purple Sun of Shyish (Scourge of Aqshy)" id="a725-b7ca-e0c0-a90e" hidden="false" import="true" targetId="4eb3-99e0-e880-4018" type="selectionEntry">
+          <constraints>
+            <constraint id="0425-152c-7e8b-9b17" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="d301-4e76-c1a2-dcf5" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="d1d8-8207-7023-83bf" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="0425-152c-7e8b-9b17" type="set" value="0"/>
+                <modifier field="d301-4e76-c1a2-dcf5" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Soulsnare Shackles (Scourge of Aqshy)" id="645f-7f78-c2e6-79c1" hidden="false" import="true" targetId="dc11-81af-e1a7-cb56" type="selectionEntry">
+          <constraints>
+            <constraint id="751b-cdf5-49c4-3fdd" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="85ab-4bd6-c862-96ce" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="e936-3522-de47-d97f" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="751b-cdf5-49c4-3fdd" type="set" value="0"/>
+                <modifier field="85ab-4bd6-c862-96ce" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Suffocating Gravetide (Scourge of Aqshy)" id="c036-f6a4-3db1-de9a" hidden="false" import="true" targetId="a570-1b80-4a14-e1a9" type="selectionEntry">
+          <constraints>
+            <constraint id="938a-da23-7031-0912" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="40b3-fa92-8896-01ad" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="c0ec-ea7f-58a3-28d7" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="938a-da23-7031-0912" type="set" value="0"/>
+                <modifier field="40b3-fa92-8896-01ad" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Summon Purple Sun of Shyish" id="d1d8-8207-7023-83bf" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="36b0-2dc6-cf77-d3c4" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="061f-9c63-537b-42ce" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="061f-9c63-537b-42ce" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Purple Sun of Shyish" id="5a13-32d8-faf6-3c4a" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">8</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Purple Sun of Shyish** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Purple Sun of Shyish** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Malevolent Maelstrom" id="e6c1-7b96-f0a5-5a9a" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="2529-f035-f314-4707" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="cf93-a9d2-3ec8-400b" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="cf93-a9d2-3ec8-400b" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Malevolent Maelstrom" id="1626-7ce9-7775-97d3" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Malevolent Maelstrom** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Malevolent Maelstrom** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Soulsnare Shackles" id="e936-3522-de47-d97f" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="e941-19ce-41e4-a7ce" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="5e4a-1f69-e3ab-8807" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="5e4a-1f69-e3ab-8807" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Soulsnare Shackles" id="1567-71ff-5949-c971" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Soulsnare Shackles** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Soulsnare Shackles** wholly within 18&quot; of the caster and visible to them.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Suffocating Gravetide" id="c0ec-ea7f-58a3-28d7" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="7010-c54d-6c3f-1dd5" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="a9cf-8a14-1dd6-da82" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="a9cf-8a14-1dd6-da82" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Suffocating Gravetide" id="c5d3-8069-1ef6-75c1" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Suffocating Gravetide** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Suffocating Gravetide** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
     <selectionEntryGroup name="Primal Energy" id="36b3-9761-dee2-bc1d" hidden="false">
       <entryLinks>
         <entryLink name="Emerald Lifeswarm" id="3268-17dd-d7e9-5180" hidden="false" import="true" targetId="3071-fc11-4eb8-bbcc" type="selectionEntry">
@@ -14993,6 +15639,150 @@ Friendly **^^Ossiarch Bonereapers^^** units can be affected by this ability mult
                 <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
                 <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Ravenak&apos;s Gnashing Jaws** endless spell on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
                 <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Ravenak&apos;s Gnashing Jaws** endless spell wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Primal Energy (Scourge of Aqshy)" id="c8da-e930-2a07-ead1" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Emerald Lifeswarm (Scourge of Aqshy)" id="4bd8-44d0-4434-9c21" hidden="false" import="true" targetId="9a90-0a59-ba9b-1164" type="selectionEntry">
+          <constraints>
+            <constraint id="8486-9582-afee-540d" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="1436-8af9-1b61-8852" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="fe81-b53b-3a1a-d6a7" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="8486-9582-afee-540d" type="set" value="0"/>
+                <modifier field="1436-8af9-1b61-8852" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Ravenak&apos;s Gnashing Jaws (Scourge of Aqshy)" id="a7a5-71f7-3885-9b31" hidden="false" import="true" targetId="613c-70f2-48dc-ca45" type="selectionEntry">
+          <constraints>
+            <constraint id="2c1c-35e5-925d-28ab" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="55c3-afd9-d470-69b1" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="2ffd-04c5-05ec-41dc" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="2c1c-35e5-925d-28ab" type="set" value="0"/>
+                <modifier field="55c3-afd9-d470-69b1" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="The Burning Head (Scourge of Aqshy)" id="872d-3748-9e19-b0b0" hidden="false" import="true" targetId="6e3b-5b81-d13f-cdec" type="selectionEntry">
+          <constraints>
+            <constraint id="0093-413a-383e-904f" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b39f-b567-b7ea-3fdb" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="2117-393f-ea92-a372" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="0093-413a-383e-904f" type="set" value="0"/>
+                <modifier field="b39f-b567-b7ea-3fdb" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Summon The Burning Head" id="2117-393f-ea92-a372" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="5c05-6ff1-dec8-6b5d" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="e02e-605c-ad82-6851" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="e02e-605c-ad82-6851" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon The Burning Head" id="bd77-7e6d-514b-fd2a" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">5</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **The Burning Head** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **The Burning Head** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Emerald Lifeswarm" id="fe81-b53b-3a1a-d6a7" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="9145-d48e-4db1-52b5" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="8c66-cd46-a922-5a60" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="8c66-cd46-a922-5a60" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Emerald Lifeswarm" id="d0be-e4b9-38ed-eecd" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Emerald Lifeswarm** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up an **Emerald Lifeswarm** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Ravenak&apos;s Gnashing Jaws" id="2ffd-04c5-05ec-41dc" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="dbb7-4d49-9cd3-0548" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="67f6-58b3-9d38-a207" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="67f6-58b3-9d38-a207" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Ravenak&apos;s Gnashing Jaws" id="4772-54ee-8007-67ff" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Ravenak&apos;s Gnashing Jaws** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Ravenak&apos;s Gnashing Jaws** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
                 <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
               </characteristics>
             </profile>
@@ -15139,6 +15929,151 @@ up within 9&quot; of each other.</characteristic>
                 <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Umbral Spellportal** endless spell on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
                 <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up an **Umbral Spellportal** wholly within 18&quot; of the caster and visible to them. 
 An **Umbral Spellportal** has 2 parts that must be set up within 9&quot; of each other.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntryGroup>
+    <selectionEntryGroup name="Twilit Sorceries (Scourge of Aqshy)" id="1c88-552c-11a5-bd3f" hidden="false" publicationId="9e18-bb03-7b60-d4ff">
+      <entryLinks>
+        <entryLink name="Geminids of Uhl-Gysh (Scourge of Aqshy)" id="5be7-1440-eae0-518b" hidden="false" import="true" targetId="80e9-597d-0311-d8a7" type="selectionEntry">
+          <constraints>
+            <constraint id="53e3-4e08-133b-44ca" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3593-c8c3-8d5f-6e71" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="8f16-5cec-18ef-2b75" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="53e3-4e08-133b-44ca" type="set" value="0"/>
+                <modifier field="3593-c8c3-8d5f-6e71" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Prismatic Palisade (Scourge of Aqshy)" id="0fa1-fbef-e997-b7bc" hidden="false" import="true" targetId="98cd-99ad-9104-70bf" type="selectionEntry">
+          <constraints>
+            <constraint id="4641-1836-61e2-d0b4" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="4579-18fd-737a-60a6" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="2863-a28c-0920-4e71" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="4641-1836-61e2-d0b4" type="set" value="0"/>
+                <modifier field="4579-18fd-737a-60a6" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+        <entryLink name="Umbral Spellportal (Scourge of Aqshy)" id="18f2-9672-4f42-e505" hidden="false" import="true" targetId="68b1-d48c-73d5-1c8c" type="selectionEntry">
+          <constraints>
+            <constraint id="40e6-747e-a9b3-14ac" automatic="true" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e0b1-0434-ad52-8e75" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <modifierGroups>
+            <modifierGroup type="and">
+              <conditions>
+                <condition childId="00bb-b2b2-cd01-c68c" field="selections" scope="parent" shared="true" type="lessThan" value="1"/>
+              </conditions>
+              <modifiers>
+                <modifier field="hidden" type="set" value="true"/>
+                <modifier field="40e6-747e-a9b3-14ac" type="set" value="0"/>
+                <modifier field="e0b1-0434-ad52-8e75" type="set" value="0"/>
+              </modifiers>
+            </modifierGroup>
+          </modifierGroups>
+        </entryLink>
+      </entryLinks>
+      <selectionEntries>
+        <selectionEntry name="Summon Geminids of Uhl-Gysh" id="8f16-5cec-18ef-2b75" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="5054-a355-260c-baff" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="c70f-0a7f-627c-2dbc" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="c70f-0a7f-627c-2dbc" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Geminids of Uhl-Gysh" id="3474-4442-b0cc-f73c" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Geminids of Uhl-Gysh** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Geminids of Uhl-Gysh** wholly within 12&quot; of the caster, visible to them and more than 9&quot; from all enemy units.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Prismatic Palisade" id="2863-a28c-0920-4e71" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="94ed-af41-2cc2-36c0" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="cc9f-586a-f5d2-3458" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="cc9f-586a-f5d2-3458" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Prismatic Palisade" id="3ad8-694e-9294-01a4" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">6</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Prismatic Palisade** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up a **Prismatic Palisade** wholly within 18&quot; of the caster and visible to them.</characteristic>
+                <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Summon Umbral Spellportal" id="00bb-b2b2-cd01-c68c" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="bda7-5e43-4fbb-9a66" automatic="true" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="b19a-bc5a-bac7-c1b2" automatic="true" field="selections" scope="parent" shared="true" type="min" value="0"/>
+          </constraints>
+          <modifiers>
+            <modifier field="b19a-bc5a-bac7-c1b2" type="set" value="1">
+              <conditions>
+                <condition childId="707c-1c04-9af6-2307" field="selections" scope="ancestor" shared="true" type="notInstanceOf" value="1"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <profiles>
+            <profile name="Summon Umbral Spellportal" id="69b2-6bfd-5bf4-bbb5" hidden="false" typeId="7312-8367-c171-f2ef" typeName="Ability (Spell)">
+              <attributes>
+                <attribute name="Color" typeId="16b6-0911-f549-a4bd">Yellow</attribute>
+                <attribute name="Parent Node" typeId="da27-8d61-f955-5031">Special</attribute>
+              </attributes>
+              <characteristics>
+                <characteristic name="Timing" typeId="de6f-d57b-248a-83be">Your Hero Phase</characteristic>
+                <characteristic name="Casting Value" typeId="9fc7-b0f6-d018-a608">7</characteristic>
+                <characteristic name="Declare" typeId="24f8-3803-4ab1-3b6c">If there is not a friendly **Umbral Spellportal** on the battlefield, pick a friendly **^^Wizard^^** to cast this spell, then make a casting roll of 2D6.</characteristic>
+                <characteristic name="Effect" typeId="1cb9-a-1345-907f">Set up an **Umbral Spellportal** wholly within 18&quot; of the caster and visible to them. An **Umbral Spellportal** has 2 parts that must be set up within 12&quot; of each other.
+If it is not your hero phase, that **Umbral Spellportal** can immediately use its &apos;Arcane Passage&apos; ability but can only pick the caster as the target.</characteristic>
                 <characteristic name="Keywords" typeId="353f-565e-c351-1cf2">**^^Spell^^**, **^^Summon^^**</characteristic>
               </characteristics>
             </profile>

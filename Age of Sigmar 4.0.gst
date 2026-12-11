@@ -15504,6 +15504,97 @@ You complete this battle tactic at the end of your turn if every non-**^^Faction
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Krondspine Incarnate of Ghur (Scourge of Aqshy)" id="d7aa-24a8-8c31-7c8e" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="MANIFESTATION" id="d7fb-f18a-dd26-3835" primary="true" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="1fd2-3053-197f-af6e" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="WARD (6+)" id="ea8b-374f-a43f-1d22" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="FLY" id="73ae-ca39-fcb4-5e12" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+        <categoryLink name="INCARNATE" id="5ef3-2b9a-4a44-90bc" hidden="false" primary="false" targetId="a1b1-39d1-f6ed-bf2"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Krondspine Incarnate of Ghur (Scourge of Aqshy)" id="7dc9-c723-c311-97c1" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">10&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">12</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">8+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Siphon Power" id="1d63-c772-036d-92e6" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Movement Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If this **^^Manifestation^^** was not set up this turn and is within 3&quot; of a **Place of Power**, pick 1 of the effects below:
+***Savagery of Ghur:*** Until the start of your next turn, you can re-roll charge rolls for this **^^Manifestation^^**.
+***Bones of Ghur:*** Until the start of your next turn, this **^^Manifestation^^** has **^^Ward (5+)^^**.
+***Indignation of Ghur:*** Remove this **^^Manifestation^^** from the battlefield, then set it up again within 3&quot; of a **Place of Power** and more than 9&quot; from all enemy units.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+        <profile name="Wild Form" id="0972-a2a9-f2db-459b" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Green</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Each time this **^^Manifestation^^** is targeted by the &apos;Banish Manifestation&apos; ability, if it would be banished, it is not banished. Instead, allocate 6 damage points to it (ward rolls cannot be made for those damage points).</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Inspired Ferocity" id="3d02-dbde-7ae5-79d5" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Combat Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If your opponent&apos;s **fury level** is higher than yours, apply the effects below for the rest of the turn:
+• Add 3 to the Attacks characteristic of this **^^Manifestation^^**&apos;s melee weapons.
+• For each unmodified hit roll of 1 made for this **^^Manifestation^^**&apos;s combat attacks, allocate 2 damage points to this **^^Manifestation^^** after that **^^Fight^^** ability has been resolved (ward rolls cannot be made for those damage points).</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="897e-6259-e3e6-b087" hidden="true">
+          <description>130mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Amberbone Claws and Fangs" id="f616-a2ba-b252-d341" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="2828-9659-1042-dd2b" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="2a26-a317-9586-de4c" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Amberbone Claws and Fangs" id="8578-53b6-ea27-0d20" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" id="e46d-1f6f-4280-e74b" hidden="false" typeId="60e-35aa-31ed-e488">6</characteristic>
+                <characteristic name="Hit" id="b285-099a-3b24-e28d" hidden="false" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" id="bdab-f2cd-3a51-984b" hidden="false" typeId="61c1-22cc-40af-2847">2+</characteristic>
+                <characteristic name="Rnd" id="508b-6610-4af3-91ad" hidden="false" typeId="eccc-10fa-6958-fb73">2</characteristic>
+                <characteristic name="Dmg" id="c13a-6db7-09cf-cee4" hidden="false" typeId="e948-9c71-12a6-6be4">3</characteristic>
+                <characteristic name="Ability" id="6e81-956a-2ffc-d7e9" hidden="false" typeId="eda3-7332-5db1-4159">Anti-**^^Manifestation^^**(+1 Rend)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Purple Sun of Shyish" id="e7a5-e611-4c13-22d0" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="4dc8-eece-d5b7-2df3" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -15575,6 +15666,77 @@ You complete this battle tactic at the end of your turn if every non-**^^Faction
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Purple Sun of Shyish (Scourge of Aqshy)" id="4eb3-99e0-e880-4018" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="64ca-87ec-b9a0-8b97" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="77cf-7eb9-6571-e888" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="2d42-bb03-baba-b5c9" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="722f-2723-a0da-e5a2" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Purple Sun of Shyish (Scourge of Aqshy)" id="38f2-0a03-8b01-b101" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">10</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Pull of the Nadir" id="1a7d-165d-6e21-4cf9" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from save rolls for units (friendly and enemy) while they are within 3&quot; of this **^^Manifestation^^**.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="End Given Form" id="3864-bb93-923b-d568" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">End of Any Turn</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You must use this ability. Pick the closest unit (friendly or enemy) within 6&quot; of this **^^Manifestation^^** to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">If the target is within 3&quot; of this **^^Manifestation^^**, inflict 3 mortal damage on the target, otherwise inflict D3 mortal damage on the target.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="6702-f40f-3207-982b" hidden="true">
+          <description>100x70mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Transmuting Rays" id="7210-be63-db7a-cf56" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="8616-9400-cf03-857e" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="5690-1e31-2fc4-611d" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Transmuting Rays" id="b4bd-b3e1-48bd-d4f6" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2D6</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">2</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (Mortal)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Soulsnare Shackles" id="dee3-92a0-27e7-252a" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="29ee-593-8425-f708" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -15627,6 +15789,56 @@ You complete this battle tactic at the end of your turn if every non-**^^Faction
         </rule>
       </rules>
     </selectionEntry>
+    <selectionEntry name="Soulsnare Shackles (Scourge of Aqshy)" id="dc11-81af-e1a7-cb56" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="8b18-712a-5efb-f367" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="b0f2-cb4f-1893-4ac6" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="d660-0082-91a4-2f8f" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="4b85-c2c4-2a50-6d00" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Soulsnare Shackles (Scourge of Aqshy)" id="369e-87a1-3ca4-e27b" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Multiple Parts" id="65d8-4c74-8f4b-5094" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">This **^^Manifestation^^** has 3 parts that must each be set up within 3&quot; of at least 1 other part. When a number of damage points equal to this **^^Manifestation^^**&apos;s Health characteristic are allocated to it, this **^^Manifestation^^** is destroyed and all its parts are removed from play.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Chained to the Realms" id="eeb9-879c-757c-29e6" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While they are within 6&quot; of this **^^Manifestation^^**:
+• Enemy units cannot be removed from the battlefield by abilities that would allow them to be set up elsewhere on the battlefield or in reserve.
+• Enemy units cannot use **^^Run^^** abilities.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="6dea-3b5e-a003-2f74" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
     <selectionEntry name="Soulscream Bridge" id="523f-bd78-e418-9922" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="318f-f7c-cd32-cab6" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -15673,6 +15885,56 @@ You complete this battle tactic at the end of your turn if every non-**^^Faction
       </profiles>
       <rules>
         <rule name="Base Size" id="da7d-dc38-4ff8-5450" hidden="true">
+          <description>120x92mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Soulscream Bridge (Scourge of Aqshy)" id="7b79-ab99-0f37-3620" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="2337-0377-5403-9f98" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="afed-e2e1-3f2a-139f" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="9537-f3f4-80f7-7269" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Soulscream Bridge (Scourge of Aqshy)" id="76d7-36f9-9d18-5acf" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">12</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Multiple Parts" id="41a1-bc54-4634-82bb" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">This **^^Manifestation^^** has 2 parts that must be set up more than 9&quot; of each other and wholly within 18&quot; of each other. When a number of damage points equal to this **^^Manifestation^^**&apos;s Health characteristic are allocated to it, this **^^Manifestation^^** is destroyed and both its parts are removed from play.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Deathly Passage" id="7be8-ba3c-b9b1-b3d6" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Movement Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly unit wholly within 7&quot; of one part of this **^^Manifestation^^** to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Remove the target from the battlefield and set it up again on the battlefield wholly within 7&quot; of the other part of this **^^Manifestation^^** and more than 9&quot; from all enemy units.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="b687-13fd-6af5-2d4e" hidden="true">
           <description>120x92mm</description>
         </rule>
       </rules>
@@ -15728,6 +15990,58 @@ You complete this battle tactic at the end of your turn if every non-**^^Faction
         </rule>
       </rules>
     </selectionEntry>
+    <selectionEntry name="Aethervoid Pendulum (Scourge of Aqshy)" id="8c38-13f9-9020-e3a0" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="1870-de24-666b-c344" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="2d46-b4c8-0d58-f59f" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="4c0d-2556-0be8-1080" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="ee11-e3b6-bb3c-4882" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Aethervoid Pendulum (Scourge of Aqshy)" id="1887-206b-f8b9-6bfb" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="The Pendulum Swings" id="467f-0ef6-2418-ca6c" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">This **^^Manifestation^^** cannot use **^^Charge^^** or **^^Fight^^** abilities. In addition, when this **^^Manifestation^^** moves, it must move in a straight line either in the direction in which the tip of the pendulum blade is pointing or in the opposite direction to the direction in which the tip of the pendulum blade is pointing.
+**Designer&apos;s Note:** *For the purposes of this rule, the blade of the pendulum aligns along the long axis of its base.*</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Scything Blade" id="f2d8-6ba1-bdd3-c459" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Any Movement Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">This **^^Manifestation^^** can move a distance up to its Move characteristic in one direction (see &apos;The Pendulum Swings&apos;). It can pass through models during that move and can end that move in combat. Then, pick up to 3 enemy units that this **^^Manifestation^^** passed across during that move or that are within 1/2&quot; of it to be the targets. Roll a dice for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Core^^**, **^^Move^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="e0de-84b3-2260-ff00" hidden="true">
+          <description>64x42mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
     <selectionEntry name="Chronomantic Cogs" id="1aba-bc38-e988-d79f" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="70e7-b4bd-717a-1d6" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -15765,6 +16079,47 @@ You complete this battle tactic at the end of your turn if every non-**^^Faction
       </profiles>
       <rules>
         <rule name="Base Size" id="b0e0-0c3f-c197-05a3" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Chronomantic Cogs (Scourge of Aqshy)" id="4e19-60b4-5b00-b588" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="f35c-c656-2a39-f76e" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="24f9-5644-9f82-943b" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="395d-e7a2-b29c-3594" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Chronomantic Cogs (Scourge of Aqshy)" id="4d0c-f997-27b0-5411" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Mechanisms of Time" id="e00d-0721-b3c8-2748" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick a friendly **^^Wizard^^** within 6&quot; of this **^^Manifestation^^** to be the **fulcrum**, then remove this **^^Manifestation^^** from the battlefield and set it up within 6&quot; of the **fulcrum**. Then, pick 1 of the following effects:
+***Increase Time Flow:*** Until the start of your next turn, add 2 to run rolls and add 1 to charge rolls for units (friendly and enemy) while they are wholly within 12&quot; of this **^^Manifestation^^**.
+***Decrease Time Flow:*** Until the start of your next turn, subtract 1 from hit rolls for attacks that target the **fulcrum** while it is wholly within 12&quot; of this **^^Manifestation^^**.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="1a78-47d6-1327-136c" hidden="true">
           <description>40mm</description>
         </rule>
       </rules>
@@ -15834,6 +16189,86 @@ You complete this battle tactic at the end of your turn if every non-**^^Faction
           </constraints>
           <profiles>
             <profile name="Flaming Maw" id="64ae-5cff-df66-8a57" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2D6</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">2</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Anti-**^^WAR MACHINE^^** (+1 Rend)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="The Burning Head (Scourge of Aqshy)" id="6e3b-5b81-d13f-cdec" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="da77-f870-1bb1-81e7" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="5609-577a-977f-1ab7" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="c331-bac9-6aeb-4aa7" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="f59e-f462-7e2a-f32b" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="The Burning Head (Scourge of Aqshy)" id="a85a-13b1-beea-f16e" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">6+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Fuelled by Fury" id="fc05-da2f-4146-5639" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Blue</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Shooting</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">While your opponent&apos;s **fury level** is higher than yours, the following effects apply:
+• Add 1 to the Damage characteristic of this **^^Manifestation^^**&apos;s ranged weapons.
+• Each time this **^^Manifestation^^** uses a **^^Shoot^^** ability, for each unmodified hit roll of 1, after that ability has been resolved, allocate 1 damage point to this **^^Manifestation^^** (ward rolls cannot be made for those damage points).</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="31f0-2e1b-b101-88e9" hidden="true">
+          <description>50mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Burning Breath" id="173c-4f05-a4d3-696e" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="1d85-0e6d-77c3-3f4a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="4478-e0da-289a-093a" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Burning Breath" id="b01e-be42-5e3b-5116" hidden="false" typeId="1fd-a42f-41d3-fe05" typeName="Ranged Weapon">
+              <characteristics>
+                <characteristic name="Rng" typeId="c6b5-908c-a604-1a98">10&quot;</characteristic>
+                <characteristic name="Atk" typeId="aa17-4296-2887-e05d">D6</characteristic>
+                <characteristic name="Hit" typeId="194d-aeb6-5ba7-83b4">4+</characteristic>
+                <characteristic name="Wnd" typeId="d3d5-9dc6-13de-8d1">3+</characteristic>
+                <characteristic name="Rnd" typeId="d03f-a9ae-3eec-755">2</characteristic>
+                <characteristic name="Dmg" typeId="96c2-d0a5-ea1e-653b">1</characteristic>
+                <characteristic name="Ability" typeId="d793-3dd7-9c13-741e">Shoot in Combat, Anti-**^^WAR MACHINE^^** (+1 Rend)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Flaming Maw" id="3e35-1e7a-6995-a3fb" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="4c88-e0a4-80a8-6be8" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="d5d6-ea97-3f91-ba51" field="selections" scope="parent" shared="true" type="max" value="1"/>
+            <constraint id="2f61-46a6-789c-b410" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="81be-56f4-f1b0-b65f" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Flaming Maw" id="e9b2-1c16-fd25-a0c8" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
               <characteristics>
                 <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2D6</characteristic>
                 <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
@@ -15926,6 +16361,85 @@ You complete this battle tactic at the end of your turn if every non-**^^Faction
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Horrorghast (Scourge of Aqshy)" id="13d2-41af-5f67-0a7f" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="eeaa-93fb-9ed4-09e8" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="338b-529d-7ac8-e69e" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="84bc-cf27-0947-7dc1" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="1acb-e78b-2bee-7817" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Horrorghast (Scourge of Aqshy)" id="8c17-f112-24ab-445b" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" id="1087-a709-237a-dee3" hidden="false" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" id="50b3-fdb7-ce9e-4fac" hidden="false" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" id="02b1-d1e6-7a3e-0a71" hidden="false" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" id="c387-291b-53fc-88c3" hidden="false" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Harbinger of Horror" id="ee18-c6d0-24f3-6ce7" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Blue</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Shooting Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick an enemy unit that was targeted by this **^^Manifestation^^**&apos;s shooting attacks this phase to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice. If the roll is less than the number of models in the target unit that were slain this phase, for the rest of the turn, each time your opponent declares a command for the target, unless your opponent spends 1 additional command point to use that command, the command has no effect, it still counts as having been used and the command points spent to use the command are still lost.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="b157-ad09-0632-53c5" hidden="true">
+          <description>50mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Scream of Terror" id="ec27-4b53-d73e-9a63" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="a078-acfb-5a12-f344" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="f8a0-f754-5828-c321" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Scream of Terror" id="eea4-9a9f-c9ea-8d12" hidden="false" typeId="1fd-a42f-41d3-fe05" typeName="Ranged Weapon">
+              <characteristics>
+                <characteristic name="Rng" typeId="c6b5-908c-a604-1a98">10&quot;</characteristic>
+                <characteristic name="Atk" typeId="aa17-4296-2887-e05d">6</characteristic>
+                <characteristic name="Hit" typeId="194d-aeb6-5ba7-83b4">4+</characteristic>
+                <characteristic name="Wnd" typeId="d3d5-9dc6-13de-8d1">3+</characteristic>
+                <characteristic name="Rnd" typeId="d03f-a9ae-3eec-755">2</characteristic>
+                <characteristic name="Dmg" typeId="96c2-d0a5-ea1e-653b">1</characteristic>
+                <characteristic name="Ability" typeId="d793-3dd7-9c13-741e">Shoot in Combat, Anti-**^^INFANTRY^^** (+1 Rend)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+        <selectionEntry name="Deathly Touch" id="3318-0c49-9a71-81ee" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="6f07-3de6-53d6-ec2f" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="e465-0bc4-4a8a-2951" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Deathly Touch" id="28d7-1e90-2306-6125" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" id="bfb6-392b-fb42-c6a9" hidden="false" typeId="60e-35aa-31ed-e488">4</characteristic>
+                <characteristic name="Hit" id="1fa9-de14-f9e1-2b54" hidden="false" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" id="35e4-8ceb-3c98-3c04" hidden="false" typeId="61c1-22cc-40af-2847">4+</characteristic>
+                <characteristic name="Rnd" id="c368-18fc-ca9a-3f13" hidden="false" typeId="eccc-10fa-6958-fb73">-</characteristic>
+                <characteristic name="Dmg" id="5e8f-f634-4277-513d" hidden="false" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" id="4f2d-3403-bc24-73e6" hidden="false" typeId="eda3-7332-5db1-4159">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Malevolent Maelstrom" id="e699-49b7-d2b8-d5fc" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="f445-f6f0-e0dd-8aac" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16001,6 +16515,81 @@ This **^^Manifestation^^** can have a maximum of 6 **maelstrom points** at once
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Malevolent Maelstrom (Scourge of Aqshy)" id="4ee5-0e9d-0c07-544b" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="05fc-1e6d-451e-ba69" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="0f5e-adba-b75a-6cc8" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="74f5-a9a8-6576-1057" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="ff45-4ba7-8886-0806" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Malevolent Maelstrom (Scourge of Aqshy)" id="3ba4-8087-4a18-758d" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" id="20e8-b9de-1617-c754" hidden="false" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" id="5729-0579-6201-baf1" hidden="false" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" id="80a6-71b8-2c19-1956" hidden="false" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" id="6d84-9b42-5687-46fe" hidden="false" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Necrotic Vortex" id="3540-f3ca-44e7-20ac" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Give this **^^Manifestation^^** 1 **maelstrom point** each time:
+• This **^^Manifestation^^** is set up.
+• A unit successfully casts a spell while it is within 12&quot; of this **^^Manifestation^^**.
+• A model is slain within 12&quot; of this **^^Manifestation^^**.
+This **^^Manifestation^^** can have a maximum of 6 **maelstrom points** at once.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Morbid Detonation" id="fd04-a08c-2ddb-620e" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">End of Any Turn</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">You must, and can only, use this ability if this unit has 6 **maelstrom points**. Pick each unit (friendly and enemy) within 9&quot; of it to be the targets.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll a dice for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll. Then, this **^^Manifestation^^** is destroyed.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="8089-164e-af7a-c137" hidden="true">
+          <description>50mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Lashing Tendrils of Energy" id="7962-2b91-afc8-9ef6" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="f11e-adc0-4524-e770" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="14bc-a4e7-caa2-06cf" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Lashing Tendrils of Energy" id="ecc2-1341-9ef5-f45f" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2D6</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (2 Hits)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Shards of Valagharr" id="94f6-4321-fd80-f20e" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="d1dd-7035-e029-1d70" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16058,6 +16647,53 @@ This **^^Manifestation^^** can have a maximum of 6 **maelstrom points** at once
       </profiles>
       <rules>
         <rule name="Base Size" id="ccd9-0845-c53b-7080" hidden="true">
+          <description>105x70mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Shards of Valagharr (Scourge of Aqshy)" id="3c58-efc3-763b-0cff" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="d2b0-46a4-9fd8-c675" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="1207-cd9f-35ad-30d3" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="d623-d8e8-94c8-18ba" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Shards of Valagharr (Scourge of Aqshy)" id="dd84-089c-85c8-f552" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">6+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Multiple Parts" id="1491-c59c-6527-08a4" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">This **^^Manifestation^^** has 2 parts that must be set up more than 9&quot; from each other but wholly within 18&quot; of each other. When a number of damage points equal to this **^^Manifestation^^**&apos;s Health characteristic are allocated to it, this **^^Manifestation^^** is destroyed and both its parts are removed from play.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Ensnaring Soul-drain" id="e927-83b4-d2d9-44b2" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Enemy units cannot be set up within 9&quot; of either part of this **^^Manifestation^^**.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="810e-dcb4-88b8-056c" hidden="true">
           <description>105x70mm</description>
         </rule>
       </rules>
@@ -16122,6 +16758,77 @@ This **^^Manifestation^^** can have a maximum of 6 **maelstrom points** at once
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Lauchon the Soulseeker (Scourge of Aqshy)" id="1fb3-85c9-f99f-4a57" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="f427-ee1b-ac5b-53b2" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="9723-5f15-5c3a-f18f" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="aa60-9daf-a129-6dc4" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="7a6c-f769-ba50-1500" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Lauchon the Soulseeker (Scourge of Aqshy)" id="d646-1925-d042-5853" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">12&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Broken Link" id="aaa2-36af-3f54-a457" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">If this **^^Manifestation^^** is banished or destroyed, if there is a friendly **returned spirit**, it is automatically destroyed.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Traverse the Tides of Death" id="c6c5-cbcf-f930-4820" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Movement Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a unit (friendly or enemy) that this unit has passed across this turn to be the target. Then, if there is no friendly **returned spirit**, pick a friendly non-**^^Unique^^** **^^Infantry Hero^^** that has been destroyed.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Inflict D3 mortal damage on the target. If any damage points were allocated to the target by this ability, you can set up a replacement unit of that friendly non-**^^Unique^^** **^^Infantry Hero^^** with **X** damage points allocated to it, where **X** is equal to half its Health characteristic. It must be set up within 1&quot; of the **^^Manifestation^^** and cannot be set up in combat. That replacement unit is a **returned spirit** until it is destroyed.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="1ae5-9285-6cec-a544" hidden="true">
+          <description>90x52mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Scything Oar" id="b206-d1a1-594f-cd30" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="0283-ef7c-7ec9-aba9" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="b03b-1df6-88c2-f3d6" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Scything Oar" id="bb50-eaa0-ec7d-b3c7" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" id="9a6f-de7a-a8f5-d877" hidden="false" typeId="60e-35aa-31ed-e488">3</characteristic>
+                <characteristic name="Hit" id="d916-ee73-d550-11c5" hidden="false" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" id="541d-1c53-40c9-d06a" hidden="false" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" id="f1c2-f876-5cd4-c86c" hidden="false" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                <characteristic name="Dmg" id="5a34-7378-2edc-5d11" hidden="false" typeId="e948-9c71-12a6-6be4">D3</characteristic>
+                <characteristic name="Ability" id="aac3-6e86-e9ef-cb28" hidden="false" typeId="eda3-7332-5db1-4159">Crit (2 Hits)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Quicksilver Swords" id="8cde-fafe-2b2a-ced5" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="daa3-b5c-6bd9-9ca7" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16166,6 +16873,64 @@ This **^^Manifestation^^** can have a maximum of 6 **maelstrom points** at once
           </constraints>
           <profiles>
             <profile name="Quicksilver Blades" id="76bf-d02-c7d-3778" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">12</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Crit (Mortal)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Quicksilver Swords (Scourge of Aqshy)" id="1a86-d92f-e69d-aee1" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="595e-98a6-9d99-0062" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="0b2c-c9b2-2f46-ec42" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="e126-1707-c7be-763c" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="efc4-f672-14ae-ee6a" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Quicksilver Swords (Scourge of Aqshy)" id="deea-e3af-a3ce-d0b2" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">6</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Dancing Blades" id="ba3f-acee-6277-de7a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Ward rolls cannot be made for damage points inflicted by this **^^Manifestation^^**&apos;s attacks.
+You cannot remove damage points that were inflicted by this **^^Manifestation^^**&apos;s attacks from the damage pool with the &apos;Fight Through the Pain&apos; ability.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="61cd-f465-5d61-ff71" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Quicksilver Blades" id="f0d2-190c-cc79-218c" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="9aad-d5f2-f3a0-ecde" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8267-c891-65ef-1312" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Quicksilver Blades" id="04e7-0872-54f7-1da5" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
               <characteristics>
                 <characteristic name="Atk" typeId="60e-35aa-31ed-e488">12</characteristic>
                 <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
@@ -16356,6 +17121,82 @@ This **^^Manifestation^^** can have a maximum of 6 **maelstrom points** at once
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Emerald Lifeswarm (Scourge of Aqshy)" id="9a90-0a59-ba9b-1164" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="74b2-5c2d-8cff-8d70" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="203e-e493-9210-cdd9" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="000c-b0ac-75e4-52af" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="6a6d-5b62-06f3-6da7" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Emerald Lifeswarm (Scourge of Aqshy)" id="db08-1ee6-8a35-16af" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">5</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Bounteous Healing" id="51d2-2b1f-7bbe-914f" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Movement Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a visible friendly unit within 6&quot; of this **^^Manifestation^^** to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Pick 1 of the following:
+• **Heal (3)** the target.
+• Return a number of slain models to the target with a combined Health characteristic of up to 3.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+        <profile name="Restored Vigour" id="ce02-53d6-8d5d-5288" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Defensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">End of Any Turn</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">**Heal (3)** this **^^Manifestation^^**.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="7ac0-b4b0-6b22-8388" hidden="true">
+          <description>64x42mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Swarming Bites" id="066d-cbae-4965-43df" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="bac5-a60c-1f1a-6c16" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="9766-0cdb-ed98-25f5" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Swarming Bites" id="3320-1391-2578-b6bb" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">2D6</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">4+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">-</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Ravenak&apos;s Gnashing Jaws" id="41c4-2f6a-0d3c-a23e" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="9011-7f76-7af6-a7f0" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16402,6 +17243,66 @@ This **^^Manifestation^^** can have a maximum of 6 **maelstrom points** at once
           </constraints>
           <profiles>
             <profile name="Gnashing Jaws" id="44ec-0340-a597-8bc5" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">10</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">2+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Charge (+1 Damage)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Ravenak&apos;s Gnashing Jaws (Scourge of Aqshy)" id="613c-70f2-48dc-ca45" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="83a9-cacd-831c-8e71" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="dd92-a0e8-51d0-6ac8" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="e260-5566-4266-8dbd" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="9cad-e00a-f38e-c381" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Ravenak&apos;s Gnashing Jaws (Scourge of Aqshy)" id="037e-8dc0-20fc-111f" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">3D6&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">10</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Ravening Hunger" id="c04e-5b60-643d-bcfc" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Orange</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Charge Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">If this **^^Manifestation^^** charged this turn, pick an enemy unit within 1&quot; of it to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Roll 10 dice. Add 1 to each roll if your **fury level** is higher than your opponent&apos;s. For each 5+, inflict 1 mortal damage on the target.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="990f-e2b6-68d9-aba9" hidden="true">
+          <description>100x70mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Gnashing Jaws" id="840a-b883-2622-0af9" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="ded2-251d-9d48-0425" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="8562-ea10-a230-8630" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Gnashing Jaws" id="863a-b882-698a-c8c0" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
               <characteristics>
                 <characteristic name="Atk" typeId="60e-35aa-31ed-e488">10</characteristic>
                 <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
@@ -16464,6 +17365,66 @@ This **^^Manifestation^^** can have a maximum of 6 **maelstrom points** at once
             <profile name="Spectral Riptide" id="c343-4a03-1aee-ad42" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
               <characteristics>
                 <characteristic name="Atk" typeId="60e-35aa-31ed-e488">8</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">1</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">Charge (+1 Damage)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
+    <selectionEntry name="Suffocating Gravetide (Scourge of Aqshy)" id="a570-1b80-4a14-e1a9" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="f773-3cdc-873f-098a" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="5c28-18ed-6830-95c8" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="6003-0a46-a17f-8875" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="1070-1ff6-07a7-6d17" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Suffocating Gravetide (Scourge of Aqshy)" id="b5ae-4d03-6cfd-aea6" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">12&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Pulled to the Grave" id="ce24-15cd-8599-763b" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Gray</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Your Movement Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">This **^^Manifestation^^** can move a distance up to its Move characteristic. It cannot end that move in combat. Then, you can pick an enemy unit that this **^^Manifestation^^** passed across during that move to be the target. Roll a dice for each model in the target unit. For each 5+, inflict 1 mortal damage on the target.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f">**^^Core^^**, **^^Move^^**</characteristic>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="c8d7-fa04-eb05-8e04" hidden="true">
+          <description>Use model</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="Spectral Riptide" id="67df-40ec-d2bb-b7fd" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="6ec8-0ab7-8b85-728a" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="44b1-2f84-c7c3-5622" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Spectral Riptide" id="1786-adbf-1365-6580" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">10</characteristic>
                 <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
                 <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
                 <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
@@ -16545,6 +17506,80 @@ Each part of this **^^Manifestation^^** is armed with **Tendrils of Light and S
         </selectionEntry>
       </selectionEntries>
     </selectionEntry>
+    <selectionEntry name="Geminids of Uhl-Gysh (Scourge of Aqshy)" id="80e9-597d-0311-d8a7" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="9794-9d05-8218-8213" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="3455-683b-f4b0-ea60" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="105a-4412-90dd-46f8" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+        <categoryLink name="FLY" id="31d4-cff0-e78f-4482" hidden="false" primary="false" targetId="b979-4c3e-7d0e-6921"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Geminids of Uhl-Gysh (Scourge of Aqshy)" id="d8d8-ead0-bec1-24e1" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">8&quot;</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">6+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Circling Spheres" id="1be4-1a12-d123-cee3" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">A **Geminids of Uhl-Gysh** endless spell has 2 parts that must be set up within 1/2&quot; of each other.
+When a number of damage points equal to this **^^Manifestation^^**&apos;s Health characteristic are allocated to it, this **^^Manifestation^^** is destroyed and both its parts are removed from play.
+Each time this **^^Manifestation^^** moves, both its parts must end that move within 1/2&quot; of each other.
+Each part of this **^^Manifestation^^** is armed with **Tendrils of Light and Shadow**.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Tendrils of Light and Shadow" id="83a6-8bdc-b000-4329" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">When this **^^Manifestation^^** is set up on the battlefield, you must pick whether the **Tendril of Light** or the **Tendril of Shadow** is **waxing**. The other is **waning**.
+At the start of each battle round, the **waxing** tendril becomes **waning** and the **waning** tendril becomes **waxing**.
+While the **Tendril of Light** is **waxing**, subtract 1 from unbinding rolls and banishment rolls for enemy units while they are within 12&quot; of and visible to this **^^Manifestation^^**.
+While the **Tendril of Darkness** is **waxing**, subtract 1 from casting rolls and chanting rolls for enemy units while they are within 12&quot; of this **^^Manifestation^^**.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="268f-cc0b-c711-53ad" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
+      <selectionEntries>
+        <selectionEntry name="New Entry" id="23cd-0500-0007-a46e" hidden="false" import="true" type="upgrade">
+          <constraints>
+            <constraint id="3516-8345-faa7-4b38" field="selections" scope="parent" shared="true" type="min" value="1"/>
+            <constraint id="3437-6e77-4ba1-1527" field="selections" scope="parent" shared="true" type="max" value="1"/>
+          </constraints>
+          <profiles>
+            <profile name="Tendrils of Light and Shadow" id="0782-1c9c-542c-4e81" hidden="false" typeId="9074-76b6-9e2f-81e3" typeName="Melee Weapon">
+              <characteristics>
+                <characteristic name="Atk" typeId="60e-35aa-31ed-e488">4</characteristic>
+                <characteristic name="Hit" typeId="26dc-168-b2fd-cb93">4+</characteristic>
+                <characteristic name="Wnd" typeId="61c1-22cc-40af-2847">3+</characteristic>
+                <characteristic name="Rnd" typeId="eccc-10fa-6958-fb73">1</characteristic>
+                <characteristic name="Dmg" typeId="e948-9c71-12a6-6be4">D3</characteristic>
+                <characteristic name="Ability" typeId="eda3-7332-5db1-4159">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+        </selectionEntry>
+      </selectionEntries>
+    </selectionEntry>
     <selectionEntry name="Umbral Spellportal" id="0552-183c-1b2a-d117" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="3957-427a-8722-4dcc" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16595,6 +17630,57 @@ Each part of this **^^Manifestation^^** is armed with **Tendrils of Light and S
         </rule>
       </rules>
     </selectionEntry>
+    <selectionEntry name="Umbral Spellportal (Scourge of Aqshy)" id="68b1-d48c-73d5-1c8c" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="3ae1-40b1-0049-b5b4" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="6cab-8aab-710d-922c" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="5c45-4c7c-93d6-e7dc" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Umbral Spellportal (Scourge of Aqshy)" id="8c23-c60e-c6c1-16d7" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">5+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">6+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Two-way Mirror" id="2cfa-f412-836b-c62a" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Black</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">An **Umbral Spellportal** has 2 parts that must be set up within 12&quot; of each other.
+When a number of damage points equal to this **^^Manifestation^^**&apos;s Health characteristic are allocated to it, this **^^Manifestation^^** is destroyed and both its parts are removed from play.</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Arcane Passage" id="0cd8-959b-9794-9efc" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
+          <attributes>
+            <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+            <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+            <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Once Per Turn (Army), Your Hero Phase</characteristic>
+            <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Pick a friendly **^^Wizard^^** within 3&quot; of this **^^Manifestation^^** to be the target.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">The next time the target uses a non-**^^Summon^^** **^^Spell^^** ability this phase, when picking targets for that spell, you must measure range and visibility from this **^^Manifestation^^** instead of from the caster, and your opponent can measure range and visibility to that part of this **^^Manifestation^^** instead of to the caster for the purposes of the &apos;Unbind&apos; ability. That **^^Spell^^** ability does not count towards the number of **^^Spell^^** abilities the target can use this phase.</characteristic>
+            <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+            <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="b7dd-4d57-ce98-4fbd" hidden="true">
+          <description>40mm</description>
+        </rule>
+      </rules>
+    </selectionEntry>
     <selectionEntry name="Prismatic Palisade" id="015a-4e4f-322f-ccff" hidden="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink name="WARD (6+)" id="1f3f-0573-29ad-a5e0" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
@@ -16627,6 +17713,42 @@ Each part of this **^^Manifestation^^** is armed with **Tendrils of Light and S
       </profiles>
       <rules>
         <rule name="Base Size" id="89e2-e07f-520b-f0b3" hidden="true">
+          <description>Use model</description>
+        </rule>
+      </rules>
+    </selectionEntry>
+    <selectionEntry name="Prismatic Palisade (Scourge of Aqshy)" id="98cd-99ad-9104-70bf" hidden="false" import="true" publicationId="9e18-bb03-7b60-d4ff" type="unit">
+      <categoryLinks>
+        <categoryLink name="WARD (6+)" id="4392-ab51-8689-d350" hidden="false" primary="false" targetId="70a4-383f-421f-52cd"/>
+        <categoryLink name="MANIFESTATION" id="70c7-829e-dfe2-0fe5" hidden="false" primary="false" targetId="bff0-8be9-719f-4afc"/>
+        <categoryLink name="ENDLESS SPELL" id="4f04-1904-2c43-f182" hidden="false" primary="false" targetId="e7bc-543-4076-553c"/>
+      </categoryLinks>
+      <profiles>
+        <profile name="Prismatic Palisade (Scourge of Aqshy)" id="1896-d4d4-b17c-e7b6" hidden="false" typeId="1287-3a-9799-7e40" typeName="Manifestation">
+          <attributes>
+            <attribute name="Base Size" typeId="50db-066e-a3e7-696f"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Move" typeId="c28a-6000-2a0b-e7cf">-</characteristic>
+            <characteristic name="Health" typeId="d1b9-3068-515-131e">8</characteristic>
+            <characteristic name="Save" typeId="80c7-7691-b6ed-d6a6">6+</characteristic>
+            <characteristic name="Banishment" typeId="97a2-d412-9ac-6a37">7+</characteristic>
+          </characteristics>
+        </profile>
+        <profile name="Dazzling Illumination" id="0dfb-64b4-69fd-9a7e" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+          <attributes>
+            <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Blue</attribute>
+            <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Defensive</attribute>
+            <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+          </attributes>
+          <characteristics>
+            <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
+            <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Subtract 1 from hit rolls for shooting attacks that target this **^^Manifestation^^** or units (friendly or enemy) wholly within 7&quot; of this **^^Manifestation^^**.</characteristic>
+          </characteristics>
+        </profile>
+      </profiles>
+      <rules>
+        <rule name="Base Size" id="07bd-9f50-47db-5a78" hidden="true">
           <description>Use model</description>
         </rule>
       </rules>
