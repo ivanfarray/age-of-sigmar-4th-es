@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Idoneth de las Profundidades" id="40a4-1c1c-8a00-bb65" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="false" revision="43" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Idoneth de las Profundidades" id="40a4-1c1c-8a00-bb65" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="false" revision="44" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Idoneth de las Profundidades - Biblioteca" id="322c-4ee1-2b05-7370" targetId="d6ed-ac84-d78f-73e6" type="catalogue"/>
     <catalogueLink name="✦ Sendero a la Gloria - Costa Devastada" id="4d1b-56be-0d42-57ab" importRootEntries="true" targetId="a434-b1ba-922b-7624" type="catalogue"/>
@@ -1379,11 +1379,12 @@
             <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
           </attributes>
           <characteristics>
-            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Una vez por turno (ejército), Reacción: Has declarado una habilidad Attack para una unidad amiga **^^Akheliano^^**</characteristic>
+            <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Una vez por turno (ejército), cualquier fase de disparo o cualquier fase de combate, Reacción: Has declarado una habilidad Attack para una unidad amiga **^^Akheliano^^**</characteristic>
             <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
-            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Elige como objetivo una unidad amiga **^^Namarti^^** visible que no haya usado una habilidad de **^^Attack^^** esta fase.
-• Si esta unidad usó una habilidad de **^^Disparar^^**, inmediatamente después de resolver la habilidad de **^^Disparar^^** usada por esta unidad, el objetivo puede ser elegido para usar una habilidad de **^^Disparar^^** como si fuera tu fase de disparo.
-• Si esta unidad usó una habilidad de **^^Combatir^^**, inmediatamente después de resolver la habilidad de **^^Combatir^^** usada por esta unidad, el objetivo puede ser elegido para usar una habilidad de **^^Combatir^^**. Si lo hace, durante el resto de la fase, suma 1 a la característica de Attacks de sus armas, pero todos sus ataques deben tener como objetivo unidades enemigas que hayan recibido algún punto de daño asignado esta fase por los ataques de esta unidad.</characteristic>
+            <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Inmediatamente después de resolver esa habilidad de **^^Attack^^**, elige como objetivo una unidad amiga **^^Namarti^^** visible, totalmente a 12" o menos de esa unidad **^^Akheliano^^**, que no haya usado una habilidad de **^^Attack^^** esta fase.
+• Si esta unidad usó una habilidad de **^^Disparar^^**, el objetivo puede ser elegido para usar una habilidad de **^^Disparar^^** como si fuera tu fase de disparo.
+• Si esta unidad usó una habilidad de **^^Combatir^^**, el objetivo puede ser elegido para usar una habilidad de **^^Combatir^^**.
+Si el objetivo lo hace, durante el resto de la fase, suma 1 a la característica de Attacks de sus armas, pero todos sus ataques deben tener como objetivo unidades enemigas que hayan sido objetivo de los ataques de esa unidad **^^Akheliano^^** esta fase.</characteristic>
             <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
             <characteristic name="Used By" typeId="1b32-c9d6-3106-166b">La unidad amiga **^^Akheliano^^** que use esa habilidad de **^^Attack^^**.</characteristic>
           </characteristics>

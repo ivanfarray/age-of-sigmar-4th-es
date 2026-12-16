@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Señores de la Tumba Pudrealmas" id="405e-c5f4-8579-b05c" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="false" revision="47" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Señores de la Tumba Pudrealmas" id="405e-c5f4-8579-b05c" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="false" revision="48" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Señores de la Tumba Pudrealmas - Biblioteca" id="9d61-a38b-5735-d973" targetId="dff3-13f8-82b5-3347" type="catalogue"/>
     <catalogueLink name="✦ Sendero a la Gloria - Costa Devastada" id="ae9b-63a9-795a-6836" importRootEntries="true" targetId="a434-b1ba-922b-7624" type="catalogue"/>
@@ -2578,7 +2578,7 @@ Si es tu fase de movimiento, puedes colocar la unidad de reemplazo a más de 3" 
               </attributes>
               <characteristics>
                 <characteristic name="Keywords" id="f588-8e49-5163-62b4" hidden="false" typeId="b977-7c5e-33b2-428e"/>
-                <characteristic name="Effect" id="3e71-bbf8-9e84-56a8" hidden="false" typeId="fd7f-888d-3257-a12b">Suma 1 a la característica de Rend de las armas de cuerpo a cuerpo usadas por unidades amigas **^^Deathrattle^^** que hayan cargado en el mismo turno, para los ataques dirigidos contra una unidad que tenga menos miniaturas que la unidad atacante.</characteristic>
+                <characteristic name="Effect" id="3e71-bbf8-9e84-56a8" hidden="false" typeId="fd7f-888d-3257-a12b">Los ataques de las unidades amigas **^^Deathrattle^^** que hayan cargado en el mismo turno logran impactos críticos con tiradas de impacto sin modificar de 5+ si esos ataques tienen como objetivo una unidad enemiga en combate con otra unidad amiga **^^Deathrattle^^** que haya cargado en el mismo turno.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -2588,15 +2588,18 @@ Si es tu fase de movimiento, puedes colocar la unidad de reemplazo a más de 3" 
             <constraint id="cf6a-842b-6343-d23b" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Horror interminable" id="25c-9f-c164-4dce" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+            <profile name="Horror interminable" id="25c-9f-c164-4dce" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
               <attributes>
-                <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Yellow</attribute>
-                <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Special</attribute>
-                <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Yellow</attribute>
+                <attribute name="Type" typeId="6d16-c86b-2698-85a4">Special</attribute>
+                <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
               </attributes>
               <characteristics>
-                <characteristic name="Keywords" id="e1f-876c-164f-acb4" hidden="false" typeId="b977-7c5e-33b2-428e"/>
-                <characteristic name="Effect" id="a13-a881-f903-c7b8" hidden="false" typeId="fd7f-888d-3257-a12b">Puedes elegir 1 objetivo adicional al usar la habilidad &apos;Invocación mortal&apos;.</characteristic>
+                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Una vez por turno (ejército), tu fase de héroe</characteristic>
+                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Durante el resto del turno, cada vez que una unidad amiga sea elegida como objetivo de la habilidad &apos;Invocación mortal&apos;, devuelve una miniatura abatida a esa unidad (además de las que devuelva esa habilidad). Si esa unidad tiene una característica de Salud de 1, devuélvele D3 miniaturas abatidas en su lugar.</characteristic>
+                <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+                <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
               </characteristics>
             </profile>
           </profiles>

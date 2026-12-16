@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<catalogue name="Agusanados de Nurgle" id="5079-92b5-4879-69f8" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="false" revision="50" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogue name="Agusanados de Nurgle" id="5079-92b5-4879-69f8" battleScribeVersion="2.03" gameSystemId="e51d-b1a3-75fc-dc3g" gameSystemRevision="2" library="false" revision="51" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
   <catalogueLinks>
     <catalogueLink name="Agusanados de Nurgle - Biblioteca" id="5118-2b4-6e2-3504" targetId="7589-6d2-dadc-bc6" type="catalogue"/>
     <catalogueLink name="✦ Sendero a la Gloria - Costa Devastada" id="08b4-e92c-8190-9cc7" importRootEntries="true" targetId="a434-b1ba-922b-7624" type="catalogue"/>
@@ -2144,15 +2144,18 @@
             <constraint id="aada-ba6a-9a6e-c46" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Flores demoníacas cargadas de inmundicia" id="7469-2877-3da7-2d5f" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+            <profile name="Flores demoníacas cargadas de inmundicia" id="7469-2877-3da7-2d5f" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
               <attributes>
-                <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Grey</attribute>
-                <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Movement</attribute>
-                <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Grey</attribute>
+                <attribute name="Type" typeId="6d16-c86b-2698-85a4">Movement</attribute>
+                <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
               </attributes>
               <characteristics>
-                <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Cada vez que hagas una tirada de correr para una unidad amiga que no sea **^^Monster Agusanados de Nurgle Daemon^^**, puedes cambiar ese resultado a un 4.</characteristic>
+                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Reacción: Has declarado una habilidad de **^^Correr^^** para una unidad amiga **^^Agusanados de Nurgle^^**</characteristic>
+                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Si sacas un 1-3 al determinar la distancia que puede mover esa unidad, puedes usar un valor de 4 en su lugar.</characteristic>
+                <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+                <characteristic name="Used By" typeId="1b32-c9d6-3106-166b">La unidad que usa esa habilidad de **^^Correr^^**.</characteristic>
               </characteristics>
             </profile>
           </profiles>
@@ -2185,15 +2188,18 @@ Cada vez que el **progenitor de la plaga** sea elegido como objetivo del efecto 
             <constraint id="dff2-304b-e247-d3b8" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Moradores del jardín" id="e0f8-2573-5a85-5af6" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+            <profile name="Moradores del jardín" id="e0f8-2573-5a85-5af6" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
               <attributes>
-                <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Red</attribute>
-                <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Offensive</attribute>
-                <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Red</attribute>
+                <attribute name="Type" typeId="6d16-c86b-2698-85a4">Offensive</attribute>
+                <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
               </attributes>
               <characteristics>
-                <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Las armas **Compañero** usadas por unidades amigas **^^Agusanados de Nurgle^^** tienen **Crítico (2 impactos)**.</characteristic>
+                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Una vez por turno (ejército), Reacción: Has declarado la orden &apos;Power Trough&apos; para una unidad amiga **^^Agusanados de Nurgle^^**</characteristic>
+                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb"/>
+                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Elige una unidad amiga **^^Agusanados de Nurgle Cavalry^^** o **^^Bestia^^** para que esté **retozando**. Después de resolver esa orden &apos;Power Trough&apos;, la unidad que está **retozando** puede usar inmediatamente la orden &apos;Power Trough&apos; sin gastar puntos de orden. Cuando lo haga, el objetivo de esa orden no tiene que tener una característica de Salud menor.</characteristic>
+                <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+                <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
               </characteristics>
             </profile>
           </profiles>
@@ -2203,15 +2209,18 @@ Cada vez que el **progenitor de la plaga** sea elegido como objetivo del efecto 
             <constraint id="beeb-40fd-ee45-7e46" field="selections" scope="parent" shared="true" type="max" value="1"/>
           </constraints>
           <profiles>
-            <profile name="Vectores de contagio" id="d217-ccaa-75b1-7c7f" hidden="false" typeId="907f-a48-6a04-f788" typeName="Ability (Passive)">
+            <profile name="Vectores de contagio" id="d217-ccaa-75b1-7c7f" hidden="false" typeId="59b6-d47a-a68a-5dcc" typeName="Ability (Activated)">
               <attributes>
-                <attribute name="Color" typeId="50fe-4f29-6bc3-dcc6">Purple</attribute>
-                <attribute name="Type" typeId="bf11-4e10-3ab1-06f4">Control</attribute>
-                <attribute name="Parent Node" typeId="e2e1-15ca-d345-22b8"/>
+                <attribute name="Color" typeId="5a11-eab3-180c-ddf5">Purple</attribute>
+                <attribute name="Type" typeId="6d16-c86b-2698-85a4">Control</attribute>
+                <attribute name="Parent Node" typeId="2d74-4dcd-8468-87fa"/>
               </attributes>
               <characteristics>
-                <characteristic name="Keywords" typeId="b977-7c5e-33b2-428e"/>
-                <characteristic name="Effect" typeId="fd7f-888d-3257-a12b">Suma 5 a las puntuaciones de control de las unidades amigas que no sean **^^Hero Rotbringers^^** mientras estén totalmente a 12" o menos de cualquier unidad amiga **^^Agusanados de Nurgle Daemon^^**.</characteristic>
+                <characteristic name="Timing" typeId="652c-3d84-4e7-14f4">Una vez por turno (ejército), final de cualquier turno</characteristic>
+                <characteristic name="Declare" typeId="bad3-f9c5-ba46-18cb">Elige como objetivo una unidad enemiga **^^Diseased^^** que esté en combate tanto con una unidad amiga **^^Rotbringers^^** como con una unidad amiga **^^Agusanados de Nurgle Daemon^^**.</characteristic>
+                <characteristic name="Effect" typeId="b6f1-ba36-6cd-3b03">Durante el resto del turno, el objetivo tiene una puntuación de control máxima de 1.</characteristic>
+                <characteristic name="Keywords" typeId="12e8-3214-7d8f-1d0f"/>
+                <characteristic name="Used By" typeId="1b32-c9d6-3106-166b"/>
               </characteristics>
             </profile>
           </profiles>

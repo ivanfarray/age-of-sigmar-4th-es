@@ -26,6 +26,36 @@ son traducciones propias del texto español, porque no hay fuente inglesa.
 Si vuelve a haber una fuente inglesa oficial, sustituye estos nombres por los
 suyos y conserva los IDs.
 
+## Rules Updates de diciembre de 2026 (16 de diciembre de 2026)
+
+Documento acumulado de GW. Se aplica solo lo marcado como NEW o UPDATED
+(Darkflame Pendant, Brodd's Bellows, Glamourweave e Immortal Ego ya entraron
+con las reglas de Azote de Aqshy):
+
+- **Ossiarch Bonereapers**: Utterly Unquestioning y Elongated Tibias.
+- **Daughters of Khaine**: Paragon of Slaughter pasa a tu fase de combate.
+- **Disciples of Tzeentch**: Masters of the Silver Towers (las dos Gaunt
+  Summoner).
+- **Flesh-eater Courts**: Countless Servants sin tirada; Infected se puede usar
+  aunque la unidad haya sido destruida.
+- **Gloomspite Gitz**: Let's Get Bouncin'! suma 1 a herir.
+- **Idoneth Deepkin**: Twin Tides (UPDATED).
+- **Maggotkin of Nurgle**: Vectors of Contagion, Denizens of the Garden y
+  Filth-laden Daemonic Blooms pasan a ser habilidades activadas.
+- **Ogor Mawtribes**: Grub's Up, Mateys! cuenta 'Eat 'Em Alive' este turno
+  (UPDATED).
+- **Soulblight Gravelords**: Horror Unending (activada), Tide of Bones and
+  Blades y Gut-wrenching Howl.
+- **Sons of Behemat**: los cuatro rasgos de batalla suman la ronda de batalla
+  a la tirada; Quit Hogging Da Fun! en cualquier fase de combate; cualquier
+  número de unidades puede tener una Realm-shaking Rampage (se quita el máximo
+  de 1 por ejército del grupo).
+
+No se tocan: las erratas marcadas DELETED (Twilit Sorceries, Shards of
+Valagharr y el Faction Pack de Seraphon, ya sustituidos por las versiones
+actuales), las FAQ, la regla 4.1 del General's Handbook 2026-27 (Regiments of
+Renown) y el Slann de Path to Glory, que no están en los catálogos.
+
 ## Reglas de Azote de Aqshy de diciembre de 2026 (16 de diciembre de 2026)
 
 Nuevas versiones de las reglas de facción de Azote de Aqshy de Sons of

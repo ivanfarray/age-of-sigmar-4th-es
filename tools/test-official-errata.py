@@ -178,6 +178,21 @@ class OfficialErrataTests(unittest.TestCase):
         self.assertTrue(effect('Sylvaneth.cat', 'cafd-9cf1-871c-f47e').startswith('Each turn,'))
         self.assertTrue(effect('Soulblight Gravelords.cat', '827c-8389-7db8-275a').startswith('Each turn,'))
 
+    def test_december_2026_rules_updates(self):
+        char = lambda f, id, name: next(c.text or '' for c in by_id(f, id).iter()
+                                        if c.tag.endswith('characteristic') and c.get('name') == name)
+        for f in ('Maggotkin of Nurgle.cat', 'Maggotkin of Nurgle_es.cat'):
+            with self.subTest(file=f):
+                for id in ('d217-ccaa-75b1-7c7f', 'e0f8-2573-5a85-5af6', '7469-2877-3da7-2d5f'):
+                    self.assertEqual(by_id(f, id).get('typeName'), 'Ability (Activated)')
+        self.assertEqual(by_id('Soulblight Gravelords.cat', '25c-9f-c164-4dce').get('typeName'), 'Ability (Activated)')
+        self.assertEqual(char('Ossiarch Bonereapers.cat', '8bbf-eac3-b018-c9cb', 'Effect'), 'You can re-roll charge rolls for this unit.')
+        self.assertEqual(char('Daughters of Khaine - Library.cat', '5a00-c86a-30ba-19c0', 'Timing'), 'Once Per Turn (Army), Your Combat Phase')
+        self.assertIn('this turn', char('Ogor Mawtribes.cat', 'eb4f-7ba2-6a2d-988d', 'Declare'))
+        for id in ('7b0e-47f0-fa4e-8522', 'ef6c-2d70-85d1-eeb2', '800f-8fa4-8f5b-3bf1', '4e24-a4b2-a5e7-5e34'):
+            self.assertTrue(char('Sons of Behemat.cat', id, 'Effect').startswith('Roll a dice and add the current battle round number'))
+        self.assertNotIn('96b9-33d9-f523-ce98', open('Sons of Behemat.cat', encoding='utf-8').read())
+
 
 if __name__ == '__main__':
     unittest.main()
