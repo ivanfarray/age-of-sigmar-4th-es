@@ -26,6 +26,27 @@ son traducciones propias del texto español, porque no hay fuente inglesa.
 Si vuelve a haber una fuente inglesa oficial, sustituye estos nombres por los
 suyos y conserva los IDs.
 
+## Battle Profiles de diciembre de 2026 (16 de diciembre de 2026)
+
+Aplicados a mano desde el PDF oficial, porque BSData ya no publica. Se han
+tomado las 274 filas marcadas con ✹ (unidades, mejoras, formaciones, saberes,
+terreno de facción y Regimientos de Renombre) y se ha puesto su nuevo coste en
+todos los catálogos donde aparece cada entrada, en inglés y en español, con la
+revisión de cada catálogo incrementada. Las mejoras que pasan de 0 puntos a
+tener coste reciben su bloque `<costs>`.
+
+- **Diferencias previas.** Melusai Ironscale (100), Lord-Celestant on
+  Stardrake (490) y Ma Maegran (370) no estaban en el valor anterior que
+  indica el PDF; quedan en el nuevo (170, 450 y 350).
+- **Héroes de Serafones.** El PDF de diciembre da a once héroes de Serafones
+  puntos distintos de los transcritos el 11 de diciembre desde el PDF español
+  (por ejemplo, Lord Kroak 410 → 330 y Slann Starmaster 260 → 230), sin
+  marcarlos con ✹. Se adoptan los del PDF de diciembre, que es el más reciente.
+- **Sin aplicar.** El nuevo Grombrindal, the White Dwarf (Issue 530), del
+  Ejército de Renombre Wayfarers, no existe todavía en el fork.
+
+`tools/test-official-errata.py` comprueba una muestra de estos costes.
+
 ## Reconciliación con BSData del 11 de noviembre de 2026
 
 El merge hasta `487e2d9` incorpora los seis costes pendientes de Pyrofane Cult,

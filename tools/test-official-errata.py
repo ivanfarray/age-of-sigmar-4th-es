@@ -1,6 +1,7 @@
 """Regression checks for the official 23 September 2026 update.
 
-Expected values come from Battle Profiles and Rules Updates, September 2026.
+Expected values come from Battle Profiles and Rules Updates, September 2026,
+and points from the Battle Profiles of December 2026, which supersede them.
 These checks inspect the catalogue; they do not emulate a roster-building client.
 """
 import functools
@@ -26,21 +27,22 @@ def values(profile):
 
 
 class OfficialErrataTests(unittest.TestCase):
-    def test_ogor_points_and_paid_formation(self):
+    def test_ogor_points_and_free_formation(self):
+        # December 2026: Maw-cult Fanatics is free again.
         expected = {'Redd the Maw, High Slaughtermaster': 420,
-                    'Morga the Mighty, Overtyrant': 420, 'Gluttons': 210,
-                    'Hunters with Sabrefangs': 170, 'Maulbeast Raiders': 210}
+                    'Morga the Mighty, Overtyrant': 400, 'Gluttons': 220,
+                    'Hunters with Sabrefangs': 180, 'Maulbeast Raiders': 190}
         for name, cost in expected.items():
             with self.subTest(name=name):
                 self.assertEqual(float(named('Ogor Mawtribes.cat', name)
                                        .find('{*}costs/{*}cost').get('value')), cost)
         formation = by_id('Ogor Mawtribes.cat', 'ae26-07a1-9b69-4549')
-        self.assertEqual(formation.find('{*}costs/{*}cost').get('value'), '10')
+        self.assertEqual(formation.find('{*}costs/{*}cost').get('value'), '0')
 
     def test_single_model_stormdrakes_keep_separate_cost(self):
         file = 'Stormcast Eternals.cat'
-        self.assertEqual(by_id(file, '33e3-dae2-fe70-22a7').find('{*}costs/{*}cost').get('value'), '290')
-        self.assertEqual(by_id(file, '2ec3-5b38-8e3c-c9b4').find('{*}costs/{*}cost').get('value'), '150')
+        self.assertEqual(by_id(file, '33e3-dae2-fe70-22a7').find('{*}costs/{*}cost').get('value'), '280')
+        self.assertEqual(by_id(file, '2ec3-5b38-8e3c-c9b4').find('{*}costs/{*}cost').get('value'), '140')
 
     def test_askurgan_reinforcement_has_sixteen_models(self):
         file = 'Soulblight Gravelords - Library.cat'
@@ -140,11 +142,28 @@ class OfficialErrataTests(unittest.TestCase):
 
     def test_kurnoth_greatswords_follow_the_battle_profiles(self):
         # From 4 to 25 November 2026 the fork priced both at 220 by team decision.
+        # December 2026 brings the Scourge of Aqshy version down to 210 too.
         for file in ['Sylvaneth.cat', 'Sylvaneth - Lords of the Clan.cat', 'Sylvaneth - The Evergreen Hunt.cat']:
             for name, points in [('Kurnoth Hunters with Kurnoth Greatswords', '210'),
-                                 ('Kurnoth Hunters with Kurnoth Greatswords (Scourge of Aqshy)', '220')]:
+                                 ('Kurnoth Hunters with Kurnoth Greatswords (Scourge of Aqshy)', '210')]:
                 with self.subTest(file=file, name=name):
                     self.assertEqual(named(file, name).find('{*}costs/{*}cost').get('value'), points)
+
+    def test_december_2026_battle_profiles(self):
+        cost = lambda e: e.find('{*}costs/{*}cost').get('value')
+        units = [('Cities of Sigmar.cat', 'Conqueror Cogfort', '400'),
+                 ('Daughters of Khaine.cat', 'Melusai Ironscale', '170'),
+                 ('Seraphon.cat', 'Lord Kroak', '330'),
+                 ('Sylvaneth.cat', 'Alarielle the Everqueen', '660'),
+                 ('Sons of Behemat.cat', 'Ma Maegran, Chooser of the Mighty', '350')]
+        for file, name, points in units:
+            for f in (file, file.replace('.cat', '_es.cat')):
+                with self.subTest(file=f, name=name):
+                    self.assertEqual(cost(by_id(f, named(file, name).get('id'))), points)
+        # An enhancement that was free now has a cost, in both languages.
+        for f in ('Daughters of Khaine.cat', 'Daughters of Khaine_es.cat'):
+            with self.subTest(file=f):
+                self.assertEqual(cost(by_id(f, 'd60a-298e-9b66-7b30')), '20')
 
 
 if __name__ == '__main__':
