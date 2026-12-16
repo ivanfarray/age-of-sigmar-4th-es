@@ -165,6 +165,19 @@ class OfficialErrataTests(unittest.TestCase):
             with self.subTest(file=f):
                 self.assertEqual(cost(by_id(f, 'd60a-298e-9b66-7b30')), '20')
 
+    def test_december_2026_scourge_of_aqshy_rules(self):
+        effect = lambda f, id: next(c.text for c in by_id(f, id).iter()
+                                    if c.tag.endswith('characteristic') and c.get('name') == 'Effect')
+        chant = lambda f, id: next(c.text for c in by_id(f, id).iter()
+                                   if c.tag.endswith('characteristic') and c.get('name') == 'Chanting Value')
+        for f in ('Lores.cat', 'Lores_es.cat'):
+            with self.subTest(file=f):
+                self.assertIn('**^^Ward (5+)^^**', effect(f, 'f182-c3ff-e45b-7576'))  # Rock Bottom
+                self.assertEqual(chant(f, '8316-9ff7-5e3d-278f'), '4')  # Vocal Tectonics
+        self.assertTrue(effect('Slaves to Darkness.cat', 'e04f-d6fa-d3c2-0eab').startswith('Subtract 1 from the Damage'))
+        self.assertTrue(effect('Sylvaneth.cat', 'cafd-9cf1-871c-f47e').startswith('Each turn,'))
+        self.assertTrue(effect('Soulblight Gravelords.cat', '827c-8389-7db8-275a').startswith('Each turn,'))
+
 
 if __name__ == '__main__':
     unittest.main()

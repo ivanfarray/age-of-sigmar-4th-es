@@ -26,6 +26,21 @@ son traducciones propias del texto español, porque no hay fuente inglesa.
 Si vuelve a haber una fuente inglesa oficial, sustituye estos nombres por los
 suyos y conserva los IDs.
 
+## Reglas de Azote de Aqshy de diciembre de 2026 (16 de diciembre de 2026)
+
+Nuevas versiones de las reglas de facción de Azote de Aqshy de Sons of
+Behemat, Slaves to Darkness, Sylvaneth y Soulblight Gravelords. Comparadas
+entero con el fork, solo cambian cinco reglas; el resto coincide:
+
+- **Rock Bottom** (Brodd's Bellows, `Lores.cat`): **Ward (6+)** → **Ward (5+)**.
+- **Vocal Tectonics** (Brodd's Bellows): valor de cántico 5 → 4.
+- **Darkflame Pendant** (Infernal Treasures de Slaves to Darkness): de daño
+  máximo 1 a restar 1 a la característica de Damage.
+- **Glamourweave** (Relics of Nature de Sylvaneth) e **Immortal Ego** (The
+  Cursed Bloodlines de Soulblight Gravelords): la repetición es por turno, no
+  por fase. Las versiones de otras tablas (Treasures of the Warglade, Undying
+  Tyrants) no cambian.
+
 ## Battle Profiles de diciembre de 2026 (16 de diciembre de 2026)
 
 Aplicados a mano desde el PDF oficial, porque BSData ya no publica. Se han
